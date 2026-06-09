@@ -1,7 +1,7 @@
 <?php
 
-function pam_download_preprocess_page(&$variables) {
-    $variables['#attached']['library'][] = 'pam_download/style';
+function pam_download_page_attachments(array &$attachments) {
+    $attachments['#attached']['library'][] = 'pam_download/pam_download';
 }
 
 function pam_download_theme($existing, $type, $theme, $path) {

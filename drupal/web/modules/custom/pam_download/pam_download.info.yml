@@ -4,7 +4,5 @@ package: "Saintgobain"
 core_version_requirement: ^10 || ^11
 type: module
 version: "1.0"
-libraries:
-  - pam_download/pam_download_library
 dependencies:
   - drupal:block

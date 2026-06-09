@@ -1,0 +1,8 @@
+view pam_download:
+  title: "View PAM Download Form"
+  description: "View and submit PAM Download forms."
+
+administer pam_download:
+  title: "Administer PAM Download"
+  description: "Access the PAM Download administrative settings and reports."
+  restrict access: true

@@ -28,12 +28,6 @@
      * {@inheritdoc}
      */
     public function blockAccess(AccountInterface $account) {
-        $node = \Drupal::routeMatch()->getParameter('node');
-
-        if (!(is_null($node))) {
-            return AccessResult::allowedIfHasPermission($account, 'view pam_download');
-        }
-
-        return AccessResult::forbidden();
+        return AccessResult::allowedIfHasPermission($account, 'view pam_download');
     }
  }
