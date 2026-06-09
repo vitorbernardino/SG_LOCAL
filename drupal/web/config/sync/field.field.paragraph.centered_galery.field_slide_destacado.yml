@@ -1,0 +1,25 @@
+uuid: 68bbb65b-675e-42a0-9efa-f3d8b6fb536a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_slide_destacado
+    - paragraphs.paragraphs_type.centered_galery
+id: paragraph.centered_galery.field_slide_destacado
+field_name: field_slide_destacado
+entity_type: paragraph
+bundle: centered_galery
+label: 'Slide Destacado'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  min: 0
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

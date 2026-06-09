@@ -1,0 +1,20 @@
+uuid: 001c2de4-ee26-4a3c-90e7-59e12e928a80
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.aplicacoes
+  module:
+    - path
+id: taxonomy_term.aplicacoes.path
+field_name: path
+entity_type: taxonomy_term
+bundle: aplicacoes
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

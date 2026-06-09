@@ -1,0 +1,19 @@
+uuid: 6f80e4a8-29f5-4a7c-9863-1022021a25b4
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_endereco
+    - node.type.localizacoes
+id: node.localizacoes.field_endereco
+field_name: field_endereco
+entity_type: node
+bundle: localizacoes
+label: Endereço
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

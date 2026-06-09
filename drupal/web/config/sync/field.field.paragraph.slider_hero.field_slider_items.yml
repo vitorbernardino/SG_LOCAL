@@ -1,0 +1,181 @@
+uuid: 3557b31e-677a-4bcc-8ad1-628bb484e000
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_slider_items
+    - paragraphs.paragraphs_type.hero_slider_item
+    - paragraphs.paragraphs_type.slider_hero
+  module:
+    - entity_reference_revisions
+id: paragraph.slider_hero.field_slider_items
+field_name: field_slider_items
+entity_type: paragraph
+bundle: slider_hero
+label: 'Slider Items'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      hero_slider_item: hero_slider_item
+    negate: 0
+    target_bundles_drag_drop:
+      accordion_block:
+        weight: 48
+        enabled: false
+      accordion_item:
+        weight: 49
+        enabled: false
+      basic_block:
+        weight: 50
+        enabled: false
+      cards_block:
+        weight: 51
+        enabled: false
+      cards_item:
+        weight: 52
+        enabled: false
+      carousel_block:
+        weight: 53
+        enabled: false
+      categories_tab:
+        weight: 54
+        enabled: false
+      categories_tab_item:
+        weight: 59
+        enabled: false
+      centered_galery:
+        weight: 55
+        enabled: false
+      centered_galery_item:
+        weight: 56
+        enabled: false
+      channel_item:
+        weight: 57
+        enabled: false
+      comparison_tables_section:
+        weight: 58
+        enabled: false
+      contact_channels:
+        weight: 59
+        enabled: false
+      contact_item:
+        weight: 60
+        enabled: false
+      contact_sidebar:
+        weight: 61
+        enabled: false
+      form_block:
+        weight: 62
+        enabled: false
+      header_with_slider:
+        weight: 63
+        enabled: false
+      hero_slider_item:
+        weight: 64
+        enabled: true
+      highlights_block:
+        weight: 65
+        enabled: false
+      image_grid:
+        weight: 66
+        enabled: false
+      media_block:
+        weight: 67
+        enabled: false
+      overflowing_item:
+        weight: 68
+        enabled: false
+      overflowing_section:
+        weight: 69
+        enabled: false
+      page_header:
+        weight: 70
+        enabled: false
+      pam_module_detail:
+        weight: 71
+        enabled: false
+      post_block:
+        weight: 72
+        enabled: false
+      products_showcase:
+        weight: 73
+        enabled: false
+      recrut_ai_jobs:
+        weight: 79
+        enabled: false
+      repeater_block:
+        weight: 74
+        enabled: false
+      section_download:
+        weight: 75
+        enabled: false
+      shortcut_card:
+        weight: 82
+        enabled: false
+      shortcut_card_item:
+        weight: 83
+        enabled: false
+      showcase:
+        weight: 76
+        enabled: false
+      simple_header:
+        weight: 77
+        enabled: false
+      simple_info_section:
+        weight: 78
+        enabled: false
+      simple_list:
+        weight: 79
+        enabled: false
+      single_card_panel_block:
+        weight: 80
+        enabled: false
+      slider_hero:
+        weight: 81
+        enabled: false
+      step_by_step:
+        weight: 82
+        enabled: false
+      step_item:
+        weight: 83
+        enabled: false
+      suspended_banner:
+        weight: 84
+        enabled: false
+      suspended_card:
+        weight: 85
+        enabled: false
+      tab_form_subject:
+        weight: 88
+        enabled: false
+      tabbed_section:
+        weight: 86
+        enabled: false
+      tabbed_section_item:
+        weight: 87
+        enabled: false
+      temas_modulo_pam:
+        weight: 89
+        enabled: false
+      temas_modulo_pam_item:
+        weight: 90
+        enabled: false
+      testimonials:
+        weight: 91
+        enabled: false
+      tiles_section:
+        weight: 92
+        enabled: false
+      video_carousel:
+        weight: 93
+        enabled: false
+      view_block:
+        weight: 94
+        enabled: false
+field_type: entity_reference_revisions

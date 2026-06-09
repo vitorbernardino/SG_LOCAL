@@ -1,0 +1,143 @@
+<?php
+
+/**
+ * @file
+ * Functions to support theming in the SASS Starterkit subtheme.
+ */
+use Drupal\block\Entity\Block;
+use Drupal\views\ViewExecutable;
+
+// Config
+require_once 'util/util.inc';
+require_once 'util/suggestions.inc';
+require_once 'util/settings.inc';
+require_once 'util/menus.inc';
+
+// Blocks
+require_once 'templates/block/form--search-block-form/index.inc';
+require_once 'templates/block/block--saintgobanpam-redessociais/index.inc';
+require_once 'templates/block/block--saintgobanpam-enderecos/index.inc';
+require_once 'templates/block/block--saintgobanpam-contatos/index.inc';
+require_once 'templates/block/block--saintgobanpam-copyright-2/index.inc';
+require_once 'templates/block/block--saintgobanpam-formulariodeprodutos/index.inc';
+require_once 'templates/block/block--formulario-buscar-no-sitepage/index.inc';
+
+// Views
+require_once 'templates/views/views-view--cases/index.inc';
+require_once 'templates/views/views-view--vagas/index.inc';
+
+// Paragraphs
+require_once 'templates/paragraphs/paragraph--page-header/index.inc';
+require_once 'templates/paragraphs/paragraph--media-block/index.inc';
+require_once 'templates/paragraphs/paragraph--carousel-block/index.inc';
+require_once 'templates/paragraphs/paragraph--cards-block/index.inc';
+require_once 'templates/paragraphs/paragraph--post-block/index.inc';
+require_once 'templates/paragraphs/paragraph--single-card-panel-block/index.inc';
+
+// Components
+require_once 'templates/components/pager/index.inc';
+require_once 'templates/components/system-breadcrumb/index.inc';
+
+// Nodes
+require_once 'templates/node/node--cases/index.inc';
+require_once 'templates/page/page--canal-de-etica/index.inc';
+
+function saintgobanpam_preprocess_html(&$variables)
+{
+  $variables['descricao'] = theme_get_setting('descricao');
+  $variables['logo'] = saintgobanpam_get_site_logo_url() ?: '';
+
+  $node = \Drupal::routeMatch()->getParameter('node');
+  if ($node instanceof \Drupal\node\NodeInterface) {
+    $variables['alias'] = str_replace("/", "", \Drupal::service('path_alias.manager')->getAliasByPath('/node/'.$node->id()));
+  }
+}
+
+function saintgobanpam_preprocess_page(&$variables)
+{
+  $variables['is_front'] = \Drupal::service('path.matcher')->isFrontPage();
+}
+
+function saintgobanpam_preprocess_block(&$variables)
+{
+  $variables['configuration'] = $variables['elements']['#configuration'];
+  $variables['block_title'] = $variables['configuration']['label'];
+
+  if ( isset($variables['elements']['content']['#block_content'])) {
+    $variables['uuid'] = $variables['elements']['content']['#block_content']->uuid();
+  }
+
+}
+
+function saintgobanpam_preprocess_block_content(&$variables)
+{
+
+  $entity = $variables['elements']['#block_content'];
+
+  $blocks = Block::loadMultiple();
+
+  foreach ($blocks as $key => $block) {
+    $uuid = $block->getPlugin()->getDerivativeId();
+
+    if ($uuid) {
+      $block_content = \Drupal::service('entity.repository')->loadEntityByUuid('block_content', $uuid);
+
+      if ($block_content == $entity) {
+        $settings = $block->get('settings');
+        $variables['label_display'] = $settings['label_display'];
+        $variables['label'] = $settings['label'];
+      }
+    }
+  }
+}
+
+function saintgobanpam_preprocess_node(&$variables)
+{
+  $variables['allowed_stretching'] = [
+    'cases',
+    'articles'
+  ];
+
+  $node = $variables['node'];
+
+  // Check if the node type is your custom content type.
+  if ($node->getType() == 'article') {
+    // Load the user object for the node author.
+    $author = \Drupal\user\Entity\User::load($node->getOwnerId());
+
+    $variables['authorName'] = $node->get('field_author_name')->value != '' ? $node->get('field_author_name')->value :  $author->get('field_display_name')->value;
+    $variables['authorInfo'] = $node->get('field_descricao_do_autor')->value != '' ? $node->get('field_descricao_do_autor')->value : $author->get('field_user_info')->value;
+    $variables['authorOccupation'] = $node->get('field_ocupacao_do_autor')->value != '' ? $node->get('field_ocupacao_do_autor')->value : $author->get('field_user_occupation')->value;
+    $variables['authorAvatar'] = $node->get('field_foto_autor')[0] ? $node->get('field_foto_autor') : $author->get('field_user_picture');
+    $downloadFile = $node->get('field_download_do_artigo')->entity;
+
+    if($downloadFile) {
+      // $variables['downloadFile'] = $downloadFile->toUrl()->setAbsolute()->toString();
+      $file = $downloadFile->get('field_arquivo')->entity;
+      $variables['downloadFile'] = \Drupal::service('file_url_generator')->generateAbsoluteString($file->getFileUri());
+    }
+
+    $variables['created'] = \Drupal::service('date.formatter')->format($node->getCreatedTime(), 'custom', 'm \d\e Y');
+    $variables['custom_title'] =  $node->getTitle();
+  }
+
+  $variables['bundle'] = $variables['elements']['#node']->bundle();
+}
+
+function saintgobanpam_preprocess_views_view_unformatted(&$variables) {
+  $view = $variables['view'];
+  $variables['display'] = $view->getDisplay()->display;
+}
+
+function saintgobanpam_views_pre_render(ViewExecutable $view) {
+  if (empty($view->result) && isset($view->exposed_widgets)) {
+    $view->exposed_widgets = TRUE;
+  }
+}
+
+function saintgobanpam_form_alter(&$form, $form_state, $form_id) {
+  if(str_contains($form_id, 'webform_submission_produtos')) {
+      unset($form['actions']);
+      $form['elements']['flexbox']['keys']['#attributes']['placeholder'] = t('Pesquise');
+  }
+}

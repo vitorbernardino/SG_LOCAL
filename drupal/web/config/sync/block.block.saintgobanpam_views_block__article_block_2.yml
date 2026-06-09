@@ -1,0 +1,29 @@
+uuid: c8b6c4db-6607-4319-a5bc-55c0d8a1765f
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - views.view.article
+  module:
+    - system
+    - views
+  theme:
+    - saintgobanpam
+id: saintgobanpam_views_block__article_block_2
+theme: saintgobanpam
+region: content
+weight: -3
+provider: null
+plugin: 'views_block:article-block_2'
+settings:
+  id: 'views_block:article-block_2'
+  label: ''
+  label_display: visible
+  provider: views
+  views_label: ''
+  items_per_page: null
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /artigos-e-Noticias

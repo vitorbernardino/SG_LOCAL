@@ -1,0 +1,20 @@
+uuid: 2882b10c-70bb-4886-96f4-2d96fe548d7e
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_tabbed_section_tabs_to_sho
+field_name: field_tabbed_section_tabs_to_sho
+entity_type: paragraph
+type: integer
+settings:
+  unsigned: false
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

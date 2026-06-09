@@ -1,0 +1,18 @@
+uuid: 443be339-4c7e-45d8-8956-1759c5902a6a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.artigos
+id: taxonomy_term.artigos.name
+field_name: name
+entity_type: taxonomy_term
+bundle: artigos
+label: Nome
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

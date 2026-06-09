@@ -1,0 +1,20 @@
+uuid: cc256173-b6dd-4d8d-aabf-ac469b587db7
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.timeline
+  module:
+    - metatag
+id: node.timeline.metatag
+field_name: metatag
+entity_type: node
+bundle: timeline
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

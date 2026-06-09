@@ -1,0 +1,10 @@
+uuid: 614971ae-a1ce-4902-873f-581f97b96893
+langcode: pt-br
+status: true
+dependencies: {  }
+id: comparison_tables_section
+label: 'Comparison Tables Section'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

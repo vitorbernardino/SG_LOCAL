@@ -1,0 +1,30 @@
+uuid: 4256f663-f12d-4ea4-89e0-d477271f2477
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.products_showcase.field_section_id
+    - field.field.paragraph.products_showcase.field_showcase_product_title
+    - paragraphs.paragraphs_type.products_showcase
+id: paragraph.products_showcase.default
+targetEntityType: paragraph
+bundle: products_showcase
+mode: default
+content:
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_showcase_product_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

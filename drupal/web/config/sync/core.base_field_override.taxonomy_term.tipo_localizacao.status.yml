@@ -1,0 +1,22 @@
+uuid: 0c3a15b2-17a1-4c89-8fcc-07eab9ac28f1
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.tipo_localizacao
+id: taxonomy_term.tipo_localizacao.status
+field_name: status
+entity_type: taxonomy_term
+bundle: tipo_localizacao
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

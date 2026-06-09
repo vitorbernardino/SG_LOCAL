@@ -1,0 +1,52 @@
+uuid: 308be08b-f0f3-479d-a871-00d8190b3fc4
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.repeater_block.field_largura_completa
+    - field.field.paragraph.repeater_block.field_repeater
+    - field.field.paragraph.repeater_block.field_titulo_alternativo
+    - paragraphs.paragraphs_type.repeater_block
+  module:
+    - paragraphs
+id: paragraph.repeater_block.default
+targetEntityType: paragraph
+bundle: repeater_block
+mode: default
+content:
+  field_largura_completa:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_repeater:
+    type: paragraphs
+    weight: 1
+    region: content
+    settings:
+      title: Parágrafo
+      title_plural: Paragraphs
+      edit_mode: open
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
+      features:
+        collapse_edit_all: collapse_edit_all
+        duplicate: duplicate
+    third_party_settings: {  }
+  field_titulo_alternativo:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

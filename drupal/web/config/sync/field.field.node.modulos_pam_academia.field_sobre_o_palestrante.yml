@@ -1,0 +1,19 @@
+uuid: 42533c4d-4ed7-439c-9261-5c8878a5e90b
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sobre_o_palestrante
+    - node.type.modulos_pam_academia
+id: node.modulos_pam_academia.field_sobre_o_palestrante
+field_name: field_sobre_o_palestrante
+entity_type: node
+bundle: modulos_pam_academia
+label: 'Sobre o Palestrante'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

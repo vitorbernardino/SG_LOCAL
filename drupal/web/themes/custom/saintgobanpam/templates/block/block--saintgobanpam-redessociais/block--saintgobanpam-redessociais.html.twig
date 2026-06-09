@@ -1,0 +1,14 @@
+<nav{{ attributes.addClass("redes-sociais d-flex flex-column col-6 col-xl-auto") }}>
+    <p class="d-block title">{{'Siga-nos'|t}}</p>
+    <ul class="d-flex flex-wrap align-items-center">
+        {% if redes_sociais %}
+            {% for item in redes_sociais %}
+                <li class="item">
+                    <a class="item-link" href="{{item.url}}">
+                        <i class="fa-brands fa-{{ item.icone == 'facebook' ? item.icone ~ "-f" : (item.icone == 'linkedin' ? item.icone ~ "-in" : item.icone) }}"></i>
+                    </a>
+                </li>
+            {% endfor %}
+        {% endif %}
+    </ul>
+</nav>

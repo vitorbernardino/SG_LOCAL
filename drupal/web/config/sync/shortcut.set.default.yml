@@ -1,0 +1,8 @@
+uuid: 2412321b-7a1d-4a4f-bbf8-37281abbfda2
+langcode: pt-br
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: U5VlGjd_SfV0Qm_EfnaynOfc549cNscFAx48JfYoMRI
+id: default
+label: Padrão

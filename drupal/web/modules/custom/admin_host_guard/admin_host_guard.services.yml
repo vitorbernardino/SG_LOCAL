@@ -1,0 +1,13 @@
+services:
+  admin_host_guard.resolver:
+    class: Drupal\admin_host_guard\AdminHostResolver
+  admin_host_guard.path_processor:
+    class: Drupal\admin_host_guard\PathProcessor\AdminHostPathProcessor
+    arguments: ['@admin_host_guard.resolver']
+    tags:
+      - { name: path_processor_outbound, priority: -500 }
+  admin_host_guard.redirect_subscriber:
+    class: Drupal\admin_host_guard\EventSubscriber\AdminRedirectSubscriber
+    arguments: ['@admin_host_guard.resolver']
+    tags:
+      - { name: event_subscriber }

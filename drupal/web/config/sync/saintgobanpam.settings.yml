@@ -1,0 +1,115 @@
+features:
+  node_user_picture: 1
+  comment_user_picture: 1
+  comment_user_verification: 1
+  favicon: 1
+logo:
+  use_default: 0
+  path: 'public://image_2_0.png'
+favicon:
+  use_default: 1
+bootstrap_barrio_source: '0'
+bootstrap_barrio_enable_color: 0
+bootstrap_barrio_system_messages: ''
+bootstrap_barrio_table_style: ''
+bootstrap_barrio_table_hover: 0
+bootstrap_barrio_table_head: ''
+bootstrap_barrio_container: container
+bootstrap_barrio_region_clean_topbar: 0
+bootstrap_barrio_region_width_topbar: 0
+bootstrap_barrio_region_class_topbar: row
+bootstrap_barrio_region_clean_header_top: 0
+bootstrap_barrio_region_width_header_top: 0
+bootstrap_barrio_region_class_header_top: row
+bootstrap_barrio_region_clean_header_bottom: 0
+bootstrap_barrio_region_width_header_bottom: 0
+bootstrap_barrio_region_class_header_bottom: row
+bootstrap_barrio_region_clean_header_main_navigation: 0
+bootstrap_barrio_region_width_header_main_navigation: 0
+bootstrap_barrio_region_class_header_main_navigation: row
+bootstrap_barrio_region_clean_content: 1
+bootstrap_barrio_region_width_content: 0
+bootstrap_barrio_region_class_content: ''
+bootstrap_barrio_region_clean_footer: 0
+bootstrap_barrio_region_width_footer: 0
+bootstrap_barrio_region_class_footer: row
+bootstrap_barrio_sidebar_position: left
+bootstrap_barrio_content_offset: '0'
+bootstrap_barrio_sidebar_collapse: 0
+bootstrap_barrio_sidebar_first_width: '2'
+bootstrap_barrio_sidebar_first_offset: '0'
+bootstrap_barrio_sidebar_second_width: '2'
+bootstrap_barrio_sidebar_second_offset: '0'
+bootstrap_barrio_hide_node_label: 0
+bootstrap_barrio_breadcrumb_divider: ''
+bootstrap_barrio_button: 0
+bootstrap_barrio_button_type: primary
+bootstrap_barrio_button_size: ''
+bootstrap_barrio_button_outline: 0
+bootstrap_barrio_image_fluid: 0
+bootstrap_barrio_navbar_container: 0
+bootstrap_barrio_navbar_toggle: navbar-toggleable-xl
+bootstrap_barrio_navbar_top_navbar: 0
+bootstrap_barrio_navbar_top_position: ''
+bootstrap_barrio_navbar_top_color: ''
+bootstrap_barrio_navbar_top_background: ''
+bootstrap_barrio_navbar_position: ''
+bootstrap_barrio_navbar_color: ''
+bootstrap_barrio_navbar_background: ''
+bootstrap_barrio_navbar_top_class: ''
+bootstrap_barrio_navbar_class: ''
+bootstrap_barrio_navbar_offcanvas: ''
+bootstrap_barrio_navbar_flyout: 0
+bootstrap_barrio_navbar_slide: 0
+bootstrap_barrio_tabs_style: ''
+bootstrap_barrio_messages_widget: default
+bootstrap_barrio_float_label: 0
+bootstrap_barrio_checkbox: ''
+bootstrap_barrio_navbar_top_affix: 0
+bootstrap_barrio_navbar_affix: 0
+bootstrap_barrio_sidebar_first_affix: 0
+bootstrap_barrio_sidebar_second_affix: 0
+bootstrap_barrio_scroll_spy: ''
+bootstrap_barrio_google_fonts: ''
+bootstrap_barrio_bootstrap_icons: 0
+bootstrap_barrio_icons: ''
+descricao: ''
+scripts: ''
+thumbnail: {  }
+redes_sociais: 'https://www.facebook.com/saintgobaincanalizacao/, https://www.linkedin.com/company/saintgobaincanalizacao/, https://www.youtube.com/channel/UCvrC5n1ZmzFJ4eF_97O0q2g, https://www.instagram.com/sgpam.br/'
+enderecos: "<strong>Escritório Central</strong><br/>\r\nPraia de Botafogo, 440, 7º andar Botafogo - CEP 22250-040<br/>\r\nRio de Janeiro/RJ<br/><br/>\r\n<strong>Filial São Paulo</strong><br/>\r\nAv. Francisco Matarazzo, 1.400 - 1º ao 4º andar - Torre Torino CEP 05001-903<br/>\r\nSão Paulo/SP"
+bootstrap_barrio_region_clean_newsletter: 0
+bootstrap_barrio_region_width_newsletter: 0
+bootstrap_barrio_region_class_newsletter: row
+bootstrap_barrio_region_clean_footer_col_1: 0
+bootstrap_barrio_region_width_footer_col_1: 0
+bootstrap_barrio_region_class_footer_col_1: row
+bootstrap_barrio_region_clean_footer_col_2: 0
+bootstrap_barrio_region_width_footer_col_2: 0
+bootstrap_barrio_region_class_footer_col_2: row
+bootstrap_barrio_region_clean_footer_col_3: 0
+bootstrap_barrio_region_width_footer_col_3: 0
+bootstrap_barrio_region_class_footer_col_3: row
+bootstrap_barrio_region_clean_footer_col_4: 0
+bootstrap_barrio_region_width_footer_col_4: 0
+bootstrap_barrio_region_class_footer_col_4: row
+contatos: "<p>\r\n<strong>Fale com a gente</strong><br/><br/>\r\nCapitais e regiões \r\nmetropolitanas<br/>\r\n<strong>0000-0000</strong><br/><br/>\r\nOuvidoria<br/>\r\n<strong>0000-0000</strong><br/><br/>\r\nDemais localidades<br/>\r\n<strong>0000-0000</strong><br/><br/>\r\nWhatsapp<br/>\r\n<strong>0000-0000</strong><br/><br/>\r\n<a href=\"#\" class=\"d-flex align-items-center\">Mais contatos <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\">\r\n  <path d=\"M14.8656 11.6003H16.1598L15.2018 10.7301L12.6122 8.37813L12.6119 8.37791C12.5723 8.34195 12.5403 8.29839 12.5177 8.24982C12.4952 8.20124 12.4827 8.14865 12.4809 8.09515C12.4791 8.04165 12.488 7.98833 12.5072 7.93835C12.5264 7.88837 12.5554 7.84274 12.5925 7.80418L12.2366 7.46146L12.5925 7.80418C12.6297 7.76562 12.6742 7.73491 12.7234 7.71386C12.7726 7.69281 12.8256 7.68186 12.8791 7.68164C12.9326 7.68143 12.9857 7.69197 13.035 7.71263C13.0844 7.73329 13.1292 7.76365 13.1666 7.80191L13.175 7.81049L13.1838 7.81865L17.3797 11.7148C17.4171 11.7516 17.447 11.7954 17.4676 11.8438C17.4886 11.8933 17.4994 11.9465 17.4994 12.0003C17.4994 12.054 17.4886 12.1072 17.4676 12.1567C17.447 12.2051 17.4171 12.2489 17.3797 12.2857L13.1838 16.1819L13.175 16.19L13.1666 16.1986C13.1292 16.2369 13.0844 16.2672 13.035 16.2879C12.9856 16.3085 12.9326 16.3191 12.8791 16.3189C12.8256 16.3187 12.7726 16.3077 12.7234 16.2866C12.6742 16.2656 12.6297 16.2349 12.5925 16.1963C12.5554 16.1578 12.5264 16.1121 12.5072 16.0622C12.488 16.0122 12.4791 15.9589 12.4809 15.9054C12.4827 15.8519 12.4952 15.7993 12.5177 15.7507C12.5403 15.7021 12.5723 15.6586 12.6119 15.6226L12.6122 15.6224L15.2018 13.2704L16.1598 12.4003H14.8656H6.9C6.79391 12.4003 6.69217 12.3581 6.61716 12.2831C6.54214 12.2081 6.5 12.1063 6.5 12.0003C6.5 11.8942 6.54214 11.7924 6.61716 11.7174C6.69217 11.6424 6.79391 11.6003 6.9 11.6003H14.8656Z\" fill=\"#00448A\" stroke=\"#00448A\"/>\r\n</svg></a>\r\n</p>"
+bootstrap_barrio_region_clean_footer_bottom: 0
+bootstrap_barrio_region_width_footer_bottom: 0
+bootstrap_barrio_region_class_footer_bottom: row
+bootstrap_barrio_region_clean_sidebar_produtos: 0
+bootstrap_barrio_region_width_sidebar_produtos: 0
+bootstrap_barrio_region_class_sidebar_produtos: row
+site_logo_pt-br:
+  - '9921'
+site_logo_es:
+  - '9926'
+redes_sociais_pt-br: 'https://www.facebook.com/saintgobaincanalizacao/,https://www.linkedin.com/company/saintgobaincanalizacao,https://www.youtube.com/c/SaintGobainCanalizaçãoPAM,https://www.instagram.com/sgpam.br/'
+redes_sociais_es: 'https://www.facebook.com/SGPAMLATAMSUR/,https://www.linkedin.com/company/saint-gobain-pam-argentina-bolivia-chile-paraguay-y-uruguay/,https://www.instagram.com/sgpam.latamsur/'
+site_logo_es-cl:
+  - '9931'
+redes_sociais_es-cl: 'https://www.facebook.com/SGPAMLATAMSUR/,https://www.linkedin.com/company/saint-gobain-pam-argentina-bolivia-chile-paraguay-y-uruguay/,https://www.instagram.com/sgpam.latamsur/'
+bootstrap_barrio_messages_widget_toast_delay: '10000'
+site_logo_es-uy:
+  - '9936'
+redes_sociais_es-uy: ''

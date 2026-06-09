@@ -1,0 +1,22 @@
+uuid: 5cb07554-b912-4df8-bf3c-563242531ad5
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.tipo
+id: taxonomy_term.tipo.status
+field_name: status
+entity_type: taxonomy_term
+bundle: tipo
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

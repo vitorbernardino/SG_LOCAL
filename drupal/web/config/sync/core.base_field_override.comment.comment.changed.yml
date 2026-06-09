@@ -1,0 +1,18 @@
+uuid: de866880-a9b5-447b-b04f-56253ef4e615
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - comment.type.comment
+id: comment.comment.changed
+field_name: changed
+entity_type: comment
+bundle: comment
+label: Alterado
+description: 'O horário em que o comentário foi editado pela última vez.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

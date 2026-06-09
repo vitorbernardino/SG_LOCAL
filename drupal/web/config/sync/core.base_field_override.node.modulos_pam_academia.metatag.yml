@@ -1,0 +1,20 @@
+uuid: e502cb2b-b69d-427e-bc32-67c939ec1c82
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.modulos_pam_academia
+  module:
+    - metatag
+id: node.modulos_pam_academia.metatag
+field_name: metatag
+entity_type: node
+bundle: modulos_pam_academia
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

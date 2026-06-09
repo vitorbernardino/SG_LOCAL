@@ -1,0 +1,21 @@
+uuid: 8897c118-365c-49f2-983e-629f36b809de
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_upper_space
+    - paragraphs.paragraphs_type.view_block
+id: paragraph.view_block.field_upper_space
+field_name: field_upper_space
+entity_type: paragraph
+bundle: view_block
+label: 'Upper Space'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 80px
+default_value_callback: ''
+settings: {  }
+field_type: string

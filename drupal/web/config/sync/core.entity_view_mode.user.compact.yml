@@ -1,0 +1,13 @@
+uuid: 251b4fd1-7592-4720-9a6c-cc98a02c4fe3
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - user
+_core:
+  default_config_hash: 71CSAr_LNPcgu6D6jI4INl1KATkahmeyUFBETAWya8g
+id: user.compact
+label: Compacto
+description: ''
+targetEntityType: user
+cache: true

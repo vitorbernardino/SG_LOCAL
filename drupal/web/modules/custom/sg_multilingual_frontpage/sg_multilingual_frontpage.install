@@ -1,0 +1,69 @@
+<?php
+
+declare(strict_types=1);
+
+function sg_multilingual_frontpage_install(): void {
+  sg_multilingual_frontpage_migrate_legacy_site_page_keys();
+}
+
+function sg_multilingual_frontpage_update_11001(): void {
+  sg_multilingual_frontpage_migrate_legacy_site_page_keys();
+}
+
+function sg_multilingual_frontpage_uninstall(): void {
+  \Drupal::configFactory()->getEditable('sg_multilingual_frontpage.settings')->delete();
+}
+
+function sg_multilingual_frontpage_migrate_legacy_site_page_keys(): void {
+  $config_factory = \Drupal::configFactory();
+  $site_edit = $config_factory->getEditable('system.site');
+  $page = $site_edit->get('page');
+  if (!is_array($page)) {
+    return;
+  }
+  $settings_edit = $config_factory->getEditable('sg_multilingual_frontpage.settings');
+  $paths = $settings_edit->get('paths');
+  $paths = is_array($paths) ? $paths : [];
+  $paths_before = $paths;
+  $langcodes = array_keys(\Drupal::entityTypeManager()->getStorage('configurable_language')->loadMultiple());
+  $default_langcode = \Drupal::languageManager()->getDefaultLanguage()->getId();
+  $page_changed = FALSE;
+  if (isset($page['front']) && is_string($page['front']) && $page['front'] !== '' && ($paths[$default_langcode] ?? '') === '') {
+    $paths[$default_langcode] = $page['front'];
+  }
+  foreach ($page as $name => $value) {
+    if (!is_string($name) || !str_starts_with($name, 'front_') || $name === 'front') {
+      continue;
+    }
+    if (!is_string($value) || $value === '') {
+      unset($page[$name]);
+      $page_changed = TRUE;
+      continue;
+    }
+    $suffix = substr($name, strlen('front_'));
+    $matched = NULL;
+    foreach ($langcodes as $langcode) {
+      if (str_replace('-', '', $langcode) === $suffix) {
+        $matched = $langcode;
+        break;
+      }
+    }
+    if ($matched === NULL) {
+      \Drupal::logger('sg_multilingual_frontpage')->warning('Legacy system.site page key @key was removed; restore the path under Front page by language if needed.', ['@key' => $name]);
+      unset($page[$name]);
+      $page_changed = TRUE;
+      continue;
+    }
+    if (($paths[$matched] ?? '') === '') {
+      $paths[$matched] = $value;
+    }
+    unset($page[$name]);
+    $page_changed = TRUE;
+  }
+  if ($paths !== $paths_before) {
+    $settings_edit->set('paths', $paths)->save();
+  }
+  if ($page_changed) {
+    $site_edit->set('page', $page)->save();
+  }
+}

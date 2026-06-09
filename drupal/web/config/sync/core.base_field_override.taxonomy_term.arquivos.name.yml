@@ -1,0 +1,18 @@
+uuid: 055dad79-d5f4-4684-949e-a6f631958cfd
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.arquivos
+id: taxonomy_term.arquivos.name
+field_name: name
+entity_type: taxonomy_term
+bundle: arquivos
+label: Nome
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

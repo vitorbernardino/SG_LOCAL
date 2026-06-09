@@ -1,0 +1,30 @@
+uuid: a57445ad-1de6-4528-a137-bd3ecffcf6aa
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_simple_info_section_text
+    - filter.format.basic_html
+    - filter.format.full_html
+    - filter.format.plain_text
+    - filter.format.restricted_html
+    - paragraphs.paragraphs_type.simple_info_section
+  module:
+    - text
+id: paragraph.simple_info_section.field_simple_info_section_text
+field_name: field_simple_info_section_text
+entity_type: paragraph
+bundle: simple_info_section
+label: 'Simple Info Section Text'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - restricted_html
+    - full_html
+    - plain_text
+field_type: text_long

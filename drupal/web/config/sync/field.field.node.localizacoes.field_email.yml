@@ -1,0 +1,19 @@
+uuid: 8840d805-5625-4e12-8a9c-42076910b47a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_email
+    - node.type.localizacoes
+id: node.localizacoes.field_email
+field_name: field_email
+entity_type: node
+bundle: localizacoes
+label: Email
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,23 @@
+uuid: 70b9b0e9-1087-4399-9e3b-49dc434e3712
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.cases
+  module:
+    - node
+id: cases
+label: Cases
+type: 'canonical_entities:node'
+pattern: '/case/[node:title]'
+selection_criteria:
+  33e06ecc-e3cf-472d-84b1-8239430be658:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      cases: cases
+selection_logic: and
+weight: -5
+relationships: {  }

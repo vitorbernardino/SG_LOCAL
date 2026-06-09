@@ -1,0 +1,18 @@
+uuid: ff5292ab-7917-425f-bcea-4d62ed530685
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.tiles_section
+id: paragraph.tiles_section.created
+field_name: created
+entity_type: paragraph
+bundle: tiles_section
+label: 'Escrito em'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

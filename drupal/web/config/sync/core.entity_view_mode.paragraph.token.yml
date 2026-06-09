@@ -1,0 +1,11 @@
+uuid: 0a004bbf-7428-43e6-a4a5-5c25515d3aa8
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.token
+label: Token
+description: ''
+targetEntityType: paragraph
+cache: true

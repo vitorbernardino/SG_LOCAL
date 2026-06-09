@@ -1,0 +1,59 @@
+<?php
+
+/**
+ * @file
+ * This file contains functions needed to hook ScssPhp into Drupal.
+ */
+
+use Drupal\Core\Routing\RouteMatchInterface;
+
+/**
+ * Implements hook_help().
+ */
+function scss_help($route_name, RouteMatchInterface $route_match) {
+  if ($route_name === 'scss.admin') {
+    return sprintf("<p>%s</p>", t('Use this page to configure and manually compile SCSS'));
+  }
+}
+
+/**
+ * Gets the last modified of the latest-modified file in a filesystem entry.
+ *
+ * @param string $entry
+ *   The file or directory to check.
+ *
+ * @return int
+ *   The unix timestamp of the last modification date
+ */
+function scss_recursively_get_latest_modification_date($entry) {
+  $last_modification_date = 0;
+  if (is_dir($entry)) {
+    foreach (scandir($entry) as $subentry) {
+      if ($subentry === '.' || $subentry === '..') {
+        continue;
+      }
+      $subentry_last_modification_date = scss_recursively_get_latest_modification_date("{$entry}/{$subentry}");
+      if ($subentry_last_modification_date > $last_modification_date) {
+        $last_modification_date = $subentry_last_modification_date;
+      }
+    }
+  }
+  else {
+    // Ignore dates in the future; that's an error.
+    if (filemtime($entry) <= time()) {
+      $last_modification_date = filemtime($entry);
+    }
+  }
+
+  return $last_modification_date;
+}
+
+/**
+ * Sets SCSS output formatting to expanded as a failsafe.
+ */
+function scss_update_8001(&$sandbox) {
+  $config = \Drupal::configFactory()->getEditable('scss.settings');
+  if (str_contains('ScssPhp', $config->get('output_formatting'))) {
+    $config->set('output_formatting', 'expanded');
+  }
+}

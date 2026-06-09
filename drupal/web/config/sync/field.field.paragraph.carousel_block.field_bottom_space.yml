@@ -1,0 +1,21 @@
+uuid: 1fa29c9a-2374-4424-ab49-f7b59508f70a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_bottom_space
+    - paragraphs.paragraphs_type.carousel_block
+id: paragraph.carousel_block.field_bottom_space
+field_name: field_bottom_space
+entity_type: paragraph
+bundle: carousel_block
+label: 'Bottom Space'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 80px
+default_value_callback: ''
+settings: {  }
+field_type: string

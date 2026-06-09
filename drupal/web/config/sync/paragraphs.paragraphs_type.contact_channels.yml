@@ -1,0 +1,10 @@
+uuid: 0a8a3e10-6e89-4adb-bc94-1ff1d2b563da
+langcode: pt-br
+status: true
+dependencies: {  }
+id: contact_channels
+label: 'Contact Channels'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

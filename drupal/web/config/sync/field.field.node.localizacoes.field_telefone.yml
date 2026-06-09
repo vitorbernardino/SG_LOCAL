@@ -1,0 +1,19 @@
+uuid: d3b35f3a-be9a-4783-af0a-05b8235760cc
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_telefone
+    - node.type.localizacoes
+id: node.localizacoes.field_telefone
+field_name: field_telefone
+entity_type: node
+bundle: localizacoes
+label: Telefone
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

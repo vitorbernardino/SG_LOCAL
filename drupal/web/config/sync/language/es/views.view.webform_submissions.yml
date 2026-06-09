@@ -1,0 +1,21 @@
+display:
+  default:
+    display_options:
+      fields:
+        remote_addr:
+          label: 'Direccion(es) IP'
+  embed_administer:
+    display_options:
+      fields:
+        remote_addr:
+          label: 'Direccion(es) IP'
+  embed_manage:
+    display_options:
+      fields:
+        remote_addr:
+          label: 'Direccion(es) IP'
+  embed_review:
+    display_options:
+      fields:
+        remote_addr:
+          label: 'Direccion(es) IP'

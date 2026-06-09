@@ -1,0 +1,10 @@
+uuid: a9e5b2f8-fa78-4bbe-bc88-79e3462166d5
+langcode: pt-br
+status: true
+dependencies: {  }
+id: header_with_slider
+label: 'Header with Slider'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,18 @@
+uuid: d2c63d0d-fa49-442e-8948-72208e200a21
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.testimonials
+id: node.testimonials.title
+field_name: title
+entity_type: node
+bundle: testimonials
+label: 'Título do Depoimento'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

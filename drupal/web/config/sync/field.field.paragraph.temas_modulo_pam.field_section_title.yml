@@ -1,0 +1,19 @@
+uuid: 8b9b0233-4714-4efc-8596-394ed5ef2bbc
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_section_title
+    - paragraphs.paragraphs_type.temas_modulo_pam
+id: paragraph.temas_modulo_pam.field_section_title
+field_name: field_section_title
+entity_type: paragraph
+bundle: temas_modulo_pam
+label: 'Section Title'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

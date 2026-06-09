@@ -1,0 +1,10 @@
+pam_download:
+  dependencies:
+    - core/jquery
+    - core/drupal
+  js:
+    assets/js/jquery.inputmask.min.js: {}
+    assets/js/scripts.js: {}
+  css:
+    theme:
+      assets/css/main.css: {}

@@ -1,0 +1,33 @@
+uuid: fe542258-1e73-4278-8431-9408a50d2c25
+langcode: pt-br
+status: true
+dependencies: {  }
+id: GTM-P6FNJKSG.66bb3e4bd6c073.87657401
+label: GTM-P6FNJKSG
+weight: 0
+tag_container_ids:
+  - GTM-P6FNJKSG
+advanced_settings:
+  consent_mode: false
+  gtm:
+    GTM-P6FNJKSG:
+      data_layer: dataLayer
+      include_classes: false
+      allowlist_classes: ''
+      blocklist_classes: ''
+      include_environment: false
+      environment_id: ''
+      environment_token: ''
+dimensions_metrics: {  }
+conditions: {  }
+events:
+  custom: {  }
+  generate_lead:
+    value: ''
+    currency: ''
+  sign_up:
+    method: CMS
+  login:
+    method: CMS
+  webform_purchase: {  }
+  search: {  }

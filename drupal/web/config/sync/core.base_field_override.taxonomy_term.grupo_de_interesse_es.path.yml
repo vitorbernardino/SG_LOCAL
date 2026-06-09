@@ -1,0 +1,20 @@
+uuid: 1c2dc9c4-b43d-4d7d-99ed-e99ad1a4827d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.grupo_de_interesse_es
+  module:
+    - path
+id: taxonomy_term.grupo_de_interesse_es.path
+field_name: path
+entity_type: taxonomy_term
+bundle: grupo_de_interesse_es
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

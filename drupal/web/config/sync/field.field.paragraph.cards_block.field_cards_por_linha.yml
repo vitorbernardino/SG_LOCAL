@@ -1,0 +1,25 @@
+uuid: 1d2b5e0f-17ca-49b1-83d7-b6347199ae9a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_cards_por_linha
+    - paragraphs.paragraphs_type.cards_block
+id: paragraph.cards_block.field_cards_por_linha
+field_name: field_cards_por_linha
+entity_type: paragraph
+bundle: cards_block
+label: 'Cards por linha'
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  min: 1
+  max: 6
+  prefix: ''
+  suffix: ''
+field_type: integer

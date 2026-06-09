@@ -1,0 +1,20 @@
+uuid: 843948db-0dff-4422-b7d2-b221a3742274
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - media
+    - paragraphs
+id: paragraph.field_tabbed_item_content_media
+field_name: field_tabbed_item_content_media
+entity_type: paragraph
+type: entity_reference
+settings:
+  target_type: media
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

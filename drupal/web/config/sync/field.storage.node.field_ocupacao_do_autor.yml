@@ -1,0 +1,21 @@
+uuid: 1329648b-eb7b-455e-b64e-9404b873db26
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_ocupacao_do_autor
+field_name: field_ocupacao_do_autor
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

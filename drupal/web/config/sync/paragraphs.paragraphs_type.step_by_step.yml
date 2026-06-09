@@ -1,0 +1,10 @@
+uuid: f7e9ba18-15d3-4aca-be0a-05ebb3d16aa7
+langcode: pt-br
+status: true
+dependencies: {  }
+id: step_by_step
+label: 'Step By Step'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

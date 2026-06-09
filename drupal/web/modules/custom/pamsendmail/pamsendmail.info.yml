@@ -1,0 +1,7 @@
+name: "PAM Custom SMTP Module"
+type: module
+description: "A custom module to send emails using SMTP authentication."
+core_version_requirement: ^10 || ^11
+package: "Saintgobain"
+dependencies:
+  - smtp:smtp

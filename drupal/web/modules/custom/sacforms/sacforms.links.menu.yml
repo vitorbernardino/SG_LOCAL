@@ -1,0 +1,27 @@
+sacformsother.report_link:
+  title: Pam SAC Forms "Other" Subscriptions List
+  description: View Pam SAC Forms Subscriptions list
+  route_name: sacformsother.reports
+  parent: system.admin_reports
+  weight: -5
+
+sacformsdoubts.report_link:
+  title: Pam SAC Forms "Doubts" Subscriptions List
+  description: View Pam SAC Forms Subscriptions list
+  route_name: sacformsdoubts.reports
+  parent: system.admin_reports
+  weight: -5
+
+sacformsquote.report_link:
+  title: Pam SAC Forms "Quotes" Subscriptions List
+  description: View Pam SAC Forms Subscriptions list
+  route_name: sacformsquote.reports
+  parent: system.admin_reports
+  weight: -5
+
+sacformspartner.report_link:
+  title: Pam SAC Forms "Partner" Subscriptions List
+  description: View Pam SAC Forms Subscriptions list
+  route_name: sacformspartner.reports
+  parent: system.admin_reports
+  weight: -5

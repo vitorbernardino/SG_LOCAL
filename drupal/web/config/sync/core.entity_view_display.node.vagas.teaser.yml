@@ -1,0 +1,44 @@
+uuid: a8acc2c6-7273-4081-9b9f-528936aa8a73
+langcode: pt-br
+status: false
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.vagas.field_area
+    - field.field.node.vagas.field_cidade
+    - field.field.node.vagas.field_conteudo
+    - field.field.node.vagas.field_contrato
+    - field.field.node.vagas.field_estado
+    - field.field.node.vagas.field_nivel
+    - field.field.node.vagas.field_pais
+    - field.field.node.vagas.field_restricoes
+    - field.field.node.vagas.field_subtitulo
+    - node.type.vagas
+  module:
+    - user
+id: node.vagas.teaser
+targetEntityType: node
+bundle: vagas
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+  sharing_buttons:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_area: true
+  field_cidade: true
+  field_conteudo: true
+  field_contrato: true
+  field_estado: true
+  field_nivel: true
+  field_pais: true
+  field_restricoes: true
+  field_subtitulo: true
+  langcode: true

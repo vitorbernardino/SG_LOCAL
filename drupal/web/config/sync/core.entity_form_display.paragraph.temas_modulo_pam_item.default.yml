@@ -1,0 +1,49 @@
+uuid: 9aa1d468-ce90-41ec-a333-2b9a635f351a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.temas_modulo_pam_item.field_item_order
+    - field.field.paragraph.temas_modulo_pam_item.field_modulos_pam_icone
+    - field.field.paragraph.temas_modulo_pam_item.field_tema_pam_descricao
+    - field.field.paragraph.temas_modulo_pam_item.field_tema_pam_title
+    - paragraphs.paragraphs_type.temas_modulo_pam_item
+id: paragraph.temas_modulo_pam_item.default
+targetEntityType: paragraph
+bundle: temas_modulo_pam_item
+mode: default
+content:
+  field_item_order:
+    type: number
+    weight: 3
+    region: content
+    settings:
+      placeholder: ''
+    third_party_settings: {  }
+  field_modulos_pam_icone:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_tema_pam_descricao:
+    type: string_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_tema_pam_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

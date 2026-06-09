@@ -1,0 +1,36 @@
+uuid: 45162cd9-99ec-488a-ad30-233358c4ee44
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - filter.format.basic_html
+    - filter.format.webform_default
+  module:
+    - comment
+    - contact
+    - filter
+    - media
+    - pamacademyform
+    - pamcomplaint
+    - pamservicerequest
+    - search
+    - system
+_core:
+  default_config_hash: I44QAB4es39lNzMQWiJLq2dfjX7VRSOzT_5KzAcUq_M
+id: authenticated
+label: 'Usuário autenticado'
+weight: 1
+is_admin: false
+permissions:
+  - 'access comments'
+  - 'access content'
+  - 'access site-wide contact form'
+  - 'post comments'
+  - 'search content'
+  - 'skip comment approval'
+  - 'use text format basic_html'
+  - 'use text format webform_default'
+  - 'view media'
+  - 'view pamacademyform'
+  - 'view pamcomplaint'
+  - 'view pamservicerequest'

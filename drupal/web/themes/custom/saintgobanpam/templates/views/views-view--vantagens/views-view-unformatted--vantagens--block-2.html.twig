@@ -1,0 +1,19 @@
+{% for row in rows %}
+  {%
+    set row_classes = [
+      'item card--panel '~view.id()~'-item--'~display.id,
+      default_row_class ? 'views-row',
+    ]
+  %}
+  <article{{ row.attributes.addClass(row_classes) }}>
+    <div class="icon">
+      {{ row.content['#row']._entity.field_icone_da_vantagem.value | raw }}
+    </div>
+    <h1 class="vantagens-item-title">
+      {{ row.content['#row']._entity.title.value }}
+    </h1>
+    <p class="vantagens-item-text">
+      {{ row.content['#row']._entity.field_detalhe_da_vantagem.value }}
+    </p>
+  </article>
+{% endfor %}

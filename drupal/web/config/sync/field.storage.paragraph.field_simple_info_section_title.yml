@@ -1,0 +1,21 @@
+uuid: 8a4099b5-5a3c-4e2a-932a-fff14e49bd5b
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_simple_info_section_title
+field_name: field_simple_info_section_title
+entity_type: paragraph
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

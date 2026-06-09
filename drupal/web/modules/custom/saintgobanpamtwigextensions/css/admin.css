@@ -1,0 +1,4 @@
+.ck.ck-toolbar.ck-toolbar_grouping > .ck-toolbar__items {
+  width: 0 !important;
+  flex-wrap: wrap !important;
+}

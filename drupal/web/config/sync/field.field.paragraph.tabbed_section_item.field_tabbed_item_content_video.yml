@@ -1,0 +1,19 @@
+uuid: bb3dd41a-b836-4fa8-a9e0-035bad93f671
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_tabbed_item_content_video
+    - paragraphs.paragraphs_type.tabbed_section_item
+id: paragraph.tabbed_section_item.field_tabbed_item_content_video
+field_name: field_tabbed_item_content_video
+entity_type: paragraph
+bundle: tabbed_section_item
+label: 'Tabbed Item Content Video'
+description: "You only need the video id to embed it, the video id can be obtained from the video url on YouTube.\r\nEx: \r\nhttps://www.youtube.com/watch?v=lJIrF4YjHfQ\r\nin this url the id would be <strong> lJIrF4YjHfQ </strong> "
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

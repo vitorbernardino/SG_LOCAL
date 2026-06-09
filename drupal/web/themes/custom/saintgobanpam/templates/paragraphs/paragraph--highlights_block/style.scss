@@ -1,0 +1,67 @@
+.paragraph--type--highlights-block {
+  height: 451px;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  &__container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    gap: 16px;
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    border-radius: 8px;
+    padding: 24px 24px 20px 24px;
+    width: 466px;
+    height: 244px;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    &:only-of-type {
+      width: 100%;
+    }
+  }
+
+  &__title {
+    font-family: "Ubuntu" !important;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 36px;
+    color: #fff;
+    margin-bottom: 8px;
+  }
+
+  &__link {
+    font-family: "Roboto" !important;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 20px;
+    color: #feb258;
+  }
+}
+
+@media (max-width: 768px) {
+  .paragraph--type--highlights-block {
+    height: unset;
+    &__container {
+      flex-wrap: wrap;
+      padding-top: 56px;
+      padding-bottom: 56px;
+    }
+
+    &__item {
+      height: 136px;
+    }
+
+    &__title {
+      font-size: 20px;
+      line-height: 28px;
+    }
+  }
+}

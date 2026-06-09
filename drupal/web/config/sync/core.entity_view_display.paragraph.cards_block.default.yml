@@ -1,0 +1,72 @@
+uuid: 8d3026f1-d9e6-48d5-a97e-ddfbafc99d09
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.cards_block.field_cards
+    - field.field.paragraph.cards_block.field_cards_por_linha
+    - field.field.paragraph.cards_block.field_centralizar_conteudo
+    - field.field.paragraph.cards_block.field_group_cards
+    - field.field.paragraph.cards_block.field_imagem
+    - field.field.paragraph.cards_block.field_largura_completa
+    - field.field.paragraph.cards_block.field_section_id
+    - field.field.paragraph.cards_block.field_titulo_alternativo
+    - paragraphs.paragraphs_type.cards_block
+  module:
+    - entity_reference_revisions
+    - image
+id: paragraph.cards_block.default
+targetEntityType: paragraph
+bundle: cards_block
+mode: default
+content:
+  field_cards:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_group_cards:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_imagem:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_titulo_alternativo:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_cards_por_linha: true
+  field_centralizar_conteudo: true
+  field_largura_completa: true

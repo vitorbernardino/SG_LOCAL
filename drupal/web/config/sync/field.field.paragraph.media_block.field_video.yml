@@ -1,0 +1,19 @@
+uuid: db8b3fc7-9886-45c4-a9fe-4fc90340371a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_video
+    - paragraphs.paragraphs_type.media_block
+id: paragraph.media_block.field_video
+field_name: field_video
+entity_type: paragraph
+bundle: media_block
+label: Video
+description: 'É necessário apenas o ID do vídeo, EX:  https://www.youtube.com/watch?v=LmaikvEdCr8    ->  LmaikvEdCr8'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

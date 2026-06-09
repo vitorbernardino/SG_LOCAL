@@ -1,0 +1,29 @@
+uuid: 7c54b0a5-80f7-4b29-82ea-1ee4262ca65e
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_categoria
+    - node.type.cases
+    - taxonomy.vocabulary.tipo
+id: node.cases.field_categoria
+field_name: field_categoria
+entity_type: node
+bundle: cases
+label: Categoria
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      tipo: tipo
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: segmentos
+field_type: entity_reference

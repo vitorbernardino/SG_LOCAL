@@ -1,0 +1,49 @@
+uuid: 5f59d60f-18c9-4cac-a5c0-a95b06ff575d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_view
+    - node.type.page
+  module:
+    - viewfield
+id: node.page.field_view
+field_name: field_view
+entity_type: node
+bundle: page
+label: View
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  force_default: false
+  allowed_views:
+    files: files
+    article: article
+    block_content: block_content
+    who_s_online: who_s_online
+    cases: cases
+    comment: comment
+    comments_recent: comments_recent
+    content: content
+    content_recent: content_recent
+    downloads: downloads
+    governancas: governancas
+    who_s_new: who_s_new
+    user_admin_people: user_admin_people
+    frontpage: frontpage
+    webform_submissions: webform_submissions
+    taxonomy_term: taxonomy_term
+    timeline: timeline
+    watchdog: watchdog
+  allowed_display_types:
+    block: block
+    page: page
+    feed: '0'
+    embed: '0'
+    default: '0'
+  handler: 'default:view'
+  handler_settings: {  }
+field_type: viewfield

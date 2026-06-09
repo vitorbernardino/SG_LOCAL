@@ -1,0 +1,117 @@
+{#
+/**
+ * @file
+ * Default theme implementation to display a paragraph.
+ *
+ * Available variables:
+ * - paragraph: Full paragraph entity.
+ *   Only method names starting with "get", "has", or "is" and a few common
+ *   methods such as "id", "label", and "bundle" are available. For example:
+ *   - paragraph.getCreatedTime() will return the paragraph creation timestamp.
+ *   - paragraph.id(): The paragraph ID.
+ *   - paragraph.bundle(): The type of the paragraph, for example, "image" or "text".
+ *   - paragraph.getOwnerId(): The user ID of the paragraph author.
+ *   See Drupal\paragraphs\Entity\Paragraph for a full list of public properties
+ *   and methods for the paragraph object.
+ * - content: All paragraph items. Use {{ content }} to print them all,
+ *   or print a subset such as {{ content.field_example }}. Use
+ *   {{ content|without('field_example') }} to temporarily suppress the printing
+ *   of a given child element.
+ * - attributes: HTML attributes for the containing element.
+ *   The attributes.class element may contain one or more of the following
+ *   classes:
+ *   - paragraphs: The current template type (also known as a "theming hook").
+ *   - paragraphs--type-[type]: The current paragraphs type. For example, if the paragraph is an
+ *     "Image" it would result in "paragraphs--type--image". Note that the machine
+ *     name will often be in a short form of the human readable label.
+ *   - paragraphs--view-mode--[view_mode]: The View Mode of the paragraph; for example, a
+ *     preview would result in: "paragraphs--view-mode--preview", and
+ *     default: "paragraphs--view-mode--default".
+ * - view_mode: View mode; for example, "preview" or "full".
+ * - logged_in: Flag for authenticated user status. Will be true when the
+ *   current user is a logged-in member.
+ * - is_admin: Flag for admin user status. Will be true when the current user
+ *   is an administrator.
+ *
+ * @see template_preprocess_paragraph()
+ *
+ * @ingroup themeable
+ */
+#}
+{{ attach_library('saintgobanpam/paragraph--carousel-block') }}
+{%
+  set classes = [
+    paragraph.bundle|clean_class,
+    "block-" ~ paragraph.uuid.value,
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+    not paragraph.isPublished() ? 'paragraph--unpublished',
+    paragraph.field_detalhe_de_fundo.value ? 'active-bg-' ~ paragraph.uuid.value  : ''
+  ]
+%}
+{% block paragraph %}
+	<section{{attributes.addClass(classes)}}
+      {% if paragraph.field_imagem.entity.uri.value %}
+		    style="background-image: url({{ file_url(paragraph.field_imagem.entity.uri.value)  }})"
+      {% endif %}
+    	data-block-type="{{paragraph.bundle|clean_class}}"
+    	data-block-id="{{paragraph.uuid.value}}"
+      >
+        <div class="container{% if paragraph.field_largura_completa.value %}-fluid {% endif %} {{paragraph.field_lighten_title.value == 1 ? 'light' : '' }} container-padding-{{paragraph.uuid.value}}">
+			{% if paragraph.field_carousel_arrows.value %}
+				<nav class="carousel-block-nav d-none d-md-flex align-items-center flex-wrap justify-content-end">
+					<button class="d-flex align-items-center justify-content-center block-{{paragraph.uuid.value}}-prev"><i class="fa-solid fa-angle-left"></i></button>
+					<button class="d-flex align-items-center justify-content-center block-{{paragraph.uuid.value}}-next"><i class="fa-solid fa-angle-right"></i></button>
+				</nav>
+			{% endif %}
+
+            {% block content %}
+				{{content.field_titulo_alternativo}}
+				{{content.field_subtitulo}}
+				<div class="carousel"
+					data-block-id="{{ paragraph.uuid.value }}"
+					data-arrows="{{ paragraph.field_carousel_arrows.value ? 1 : 0 }}"
+					data-dots="{{ paragraph.field_carousel_dots.value ? 1 : 0 }}"
+					data-infinite="{{ paragraph.field_carousel_infinite.value ? 1 : 0 }}"
+					data-autoplay="{{ paragraph.field_carousel_autoplay.value ? 1 : 0 }}"
+					data-center-mode="{{ paragraph.field_carousel_center_mode.value ? 1 : 0 }}"
+					data-adaptive-height="{{ paragraph.field_carousel_adaptive_height.value ? 1 : 0 }}"
+					{% if paragraph.field_carousel_slides_to_show.value %}data-slides-to-show="{{ paragraph.field_carousel_slides_to_show.value }}"{% endif %}
+				>
+					{% if content.field_view['#items'] %}
+						{{content.field_view}}
+					{% elseif content.field_conteudo['#items'] %}
+						{{content.field_conteudo}}
+					{% endif %}
+				</div>
+            {% endblock %}
+            {% if content.field_cta and content.field_cta['#items'] %}
+              <div class="d-flex mt-5 align-items-center justify-content-center">
+                  <a title="{{content.field_cta['#items'].title}}" href="{{handle_cta_uri(content.field_cta['#items'].0.uri)}}" class="btn col-12 col-md-auto text-center justify-content-center align-items-center cta-item">{{content.field_cta['#items'].title}}</a>
+              </div>
+            {% endif %}
+        </div>
+		
+	</section>
+	<style>
+
+    .active-bg-{{paragraph.uuid.value}} {
+      background-image: url('{{ base_path }}{{ directory }}/assets/img/carousel-bg.png');
+      background-repeat: no-repeat;
+      background-position: top right;
+    }
+
+		.container-padding-{{paragraph.uuid.value}} {
+			padding-top: {{paragraph.field_mobile_upper_space.value ? paragraph.field_mobile_upper_space.value : '48px'}} !important;
+			padding-bottom: {{paragraph.field_mobile_bottom_space.value ? paragraph.field_mobile_bottom_space.value : '56px'}} !important;
+		}
+
+		@media (min-width: 768px) {
+			.container-padding-{{paragraph.uuid.value}} {
+				padding-top: {{paragraph.field_upper_space.value ? paragraph.field_upper_space.value : '90px'}} !important;
+				padding-bottom: {{paragraph.field_bottom_space.value ? paragraph.field_bottom_space.value : '90px'}} !important;
+			}
+		}
+  	</style>
+{% endblock paragraph %}

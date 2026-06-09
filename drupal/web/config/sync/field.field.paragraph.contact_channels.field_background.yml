@@ -1,0 +1,29 @@
+uuid: ce648cba-16be-4b33-a8ed-be79fefcbba0
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_background
+    - media.type.image
+    - paragraphs.paragraphs_type.contact_channels
+id: paragraph.contact_channels.field_background
+field_name: field_background
+entity_type: paragraph
+bundle: contact_channels
+label: Background
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

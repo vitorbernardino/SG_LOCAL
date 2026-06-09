@@ -1,0 +1,5 @@
+services:
+  saintgobanpamlanguageswitch.twig:
+    class: Drupal\saintgobanpamlanguageswitch\Utils
+    tags:
+      - { name: twig.extension }    

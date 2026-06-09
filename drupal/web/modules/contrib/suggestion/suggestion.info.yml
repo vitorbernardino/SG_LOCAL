@@ -1,0 +1,10 @@
+name: Suggestion
+description: Auto-complete search suggestions.
+type: module
+configure: suggestion.admin
+core_version_requirement: ^10.2 || ^11
+
+# Information added by Drupal.org packaging script on 2024-10-27
+version: '4.1.2'
+project: 'suggestion'
+datestamp: 1730054725

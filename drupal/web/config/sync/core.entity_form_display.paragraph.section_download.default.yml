@@ -1,0 +1,51 @@
+uuid: 82f31057-36a6-47de-a2e1-c1a43728044f
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.section_download.field_card_horizontal
+    - field.field.paragraph.section_download.field_download_type
+    - field.field.paragraph.section_download.field_section_id
+    - field.field.paragraph.section_download.field_section_title
+    - paragraphs.paragraphs_type.section_download
+id: paragraph.section_download.default
+targetEntityType: paragraph
+bundle: section_download
+mode: default
+content:
+  field_card_horizontal:
+    type: boolean_checkbox
+    weight: 3
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_download_type:
+    type: entity_reference_autocomplete
+    weight: 1
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_section_id:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_section_title:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

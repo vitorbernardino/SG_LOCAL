@@ -1,0 +1,15 @@
+migrate_module.insert_node:
+  path: "/custom-insert/{content}"
+  defaults:
+    _controller: '\Drupal\migrate_module\Controller\CustomInsertController::insertNode'
+    _title: "Custom Insert"
+  requirements:
+    _permission: "access content"
+
+migrate_module.remove_node:
+  path: "/custom-remove-item/{nid}"
+  defaults:
+    _controller: '\Drupal\migrate_module\Controller\CustomInsertController::removeNode'
+    _title: "Custom Remove"
+  requirements:
+    _permission: "access content"

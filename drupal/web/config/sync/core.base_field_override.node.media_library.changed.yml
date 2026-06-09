@@ -1,0 +1,18 @@
+uuid: 5fb70eb3-18f3-4bc3-a786-3ff9bf41fa4c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.media_library
+id: node.media_library.changed
+field_name: changed
+entity_type: node
+bundle: media_library
+label: Alterado
+description: 'A hora em que node foi editado pela última vez.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

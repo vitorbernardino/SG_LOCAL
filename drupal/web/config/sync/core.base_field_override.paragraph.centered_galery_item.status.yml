@@ -1,0 +1,22 @@
+uuid: 6ac8e40c-aa75-4dd2-9fb7-b1743b5fbd5d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.centered_galery_item
+id: paragraph.centered_galery_item.status
+field_name: status
+entity_type: paragraph
+bundle: centered_galery_item
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

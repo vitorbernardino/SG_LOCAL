@@ -1,0 +1,20 @@
+uuid: 3626ea53-3897-4e9e-a66e-119be61f922c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.servicos
+  module:
+    - path
+id: taxonomy_term.servicos.path
+field_name: path
+entity_type: taxonomy_term
+bundle: servicos
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

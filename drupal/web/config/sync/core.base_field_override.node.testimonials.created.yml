@@ -1,0 +1,18 @@
+uuid: 0740defb-568c-410c-a76b-34f926d51a7d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.testimonials
+id: node.testimonials.created
+field_name: created
+entity_type: node
+bundle: testimonials
+label: 'Escrito em'
+description: 'The date and time that the content was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

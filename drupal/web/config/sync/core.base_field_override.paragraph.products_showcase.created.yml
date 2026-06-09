@@ -1,0 +1,18 @@
+uuid: d073dd62-c4f1-419a-833b-ca75cbe37888
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.products_showcase
+id: paragraph.products_showcase.created
+field_name: created
+entity_type: paragraph
+bundle: products_showcase
+label: 'Escrito em'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

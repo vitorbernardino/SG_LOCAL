@@ -1,0 +1,41 @@
+#block-saintgobanpam-contatos {
+    font-weight: 400;
+    @include toRem(font-size, 14);
+    strong, b, a.d-flex {
+        color: color(secondary, base);
+        font-weight: bold;
+        @include toRem(font-size, 16);
+        font-family: "Ubuntu",sans-serif;
+    }   
+    .text {
+        @media screen and (max-width: $screen-xl-min) {
+            display: flex;
+            align-items: flex-start;
+            flex-flow: row wrap;
+            gap: 0 28px;
+            > p {
+                flex: 0 0 calc(50% - 28px);
+                &:first-of-type {
+                    flex: 0 0 100%;
+                }
+                span {
+                    &:first-of-type {
+                        &:not(:only-child) {
+                            @include toRem(font-size, 12);
+                        }
+                    }
+                }
+            }
+        }
+    }
+    > p {
+        @media screen and (max-width: $screen-xl-min) {
+            width: 50%;
+            flex: 0 0 auto;
+            &:last-of-type,
+            &:first-of-type {
+                width: 100%;
+            }
+        }
+    }
+}

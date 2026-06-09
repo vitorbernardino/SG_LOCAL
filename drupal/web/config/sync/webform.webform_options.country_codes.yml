@@ -1,0 +1,14 @@
+uuid: 4c8cfb7b-33b0-4e24-8cf4-44f7b02a0fa3
+langcode: pt-br
+status: true
+dependencies:
+  enforced:
+    module:
+      - webform
+_core:
+  default_config_hash: adQ16YGDPk7QfUKrfrC35o2sKdHEozdNtdpiH7CftQQ
+id: country_codes
+label: 'Códigos de países'
+category: Geográfico
+likert: false
+options: ''

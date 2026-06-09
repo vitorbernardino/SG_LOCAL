@@ -1,0 +1,19 @@
+uuid: ab06dee3-0184-4a40-b421-0a56d630095c
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - key_value_field
+    - paragraphs
+id: paragraph.field_left_table_values
+field_name: field_left_table_values
+entity_type: paragraph
+type: key_value_field
+settings: {  }
+module: key_value_field
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

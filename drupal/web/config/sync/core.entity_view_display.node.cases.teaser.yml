@@ -1,0 +1,66 @@
+uuid: c5458828-859a-4113-b4cd-a9a56728a91e
+langcode: pt-br
+status: false
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.cases.body
+    - field.field.node.cases.field_categoria
+    - field.field.node.cases.field_centered_galery
+    - field.field.node.cases.field_data
+    - field.field.node.cases.field_depoimentos
+    - field.field.node.cases.field_image
+    - field.field.node.cases.field_local
+    - field.field.node.cases.field_page_header
+    - field.field.node.cases.field_subcategoria
+    - field.field.node.cases.field_tags
+    - image.style.medium
+    - node.type.cases
+  module:
+    - image
+    - text
+    - user
+id: node.cases.teaser
+targetEntityType: node
+bundle: cases
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: content
+      image_style: medium
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+  sharing_buttons:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_categoria: true
+  field_centered_galery: true
+  field_data: true
+  field_depoimentos: true
+  field_local: true
+  field_page_header: true
+  field_subcategoria: true
+  field_tags: true
+  langcode: true

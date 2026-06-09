@@ -1,0 +1,18 @@
+uuid: c9fb9b7b-c67d-48c9-9963-328de401be62
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - block_content.type.page_header
+id: block_content.page_header.info
+field_name: info
+entity_type: block_content
+bundle: page_header
+label: 'Descrição do bloco'
+description: 'Uma breve descrição do bloco.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

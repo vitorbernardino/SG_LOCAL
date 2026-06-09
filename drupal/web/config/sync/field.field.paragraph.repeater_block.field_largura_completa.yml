@@ -1,0 +1,21 @@
+uuid: 503fb69d-8460-4423-ad31-e4815d0f10d1
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_largura_completa
+    - paragraphs.paragraphs_type.repeater_block
+id: paragraph.repeater_block.field_largura_completa
+field_name: field_largura_completa
+entity_type: paragraph
+bundle: repeater_block
+label: 'Largura completa'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

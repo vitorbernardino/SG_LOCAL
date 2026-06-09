@@ -1,0 +1,8 @@
+uuid: b571e830-cf79-4c04-ae9d-f6e0df3a1b14
+langcode: es-cl
+status: true
+dependencies: {  }
+id: footer-cl
+label: 'Rodapé Chile'
+description: ''
+locked: false

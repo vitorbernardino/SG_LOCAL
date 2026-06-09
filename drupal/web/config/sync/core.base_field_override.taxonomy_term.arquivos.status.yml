@@ -1,0 +1,22 @@
+uuid: 15f990e4-2c2b-4c20-a56a-47ecda4ff799
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.arquivos
+id: taxonomy_term.arquivos.status
+field_name: status
+entity_type: taxonomy_term
+bundle: arquivos
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

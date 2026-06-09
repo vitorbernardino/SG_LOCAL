@@ -1,0 +1,9 @@
+uuid: 8db837f1-6455-4e0d-94a3-26b46d2990af
+langcode: pt-br
+status: true
+dependencies: {  }
+name: Estado
+vid: estado
+description: null
+weight: 0
+new_revision: false

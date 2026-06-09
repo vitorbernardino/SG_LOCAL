@@ -1,0 +1,33 @@
+uuid: f39d9337-9a11-46ec-b8a5-0e3191298ec5
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - system.menu.atalhos-navigation
+  module:
+    - language
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_atalhosheader
+theme: saintgobanpam
+region: header_top
+weight: 0
+provider: null
+plugin: 'system_menu_block:atalhos-navigation'
+settings:
+  id: 'system_menu_block:atalhos-navigation'
+  label: 'Atalhos Header'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: null
+  expand_all_items: false
+visibility:
+  language:
+    id: language
+    negate: false
+    context_mapping:
+      language: '@language.current_language_context:language_interface'
+    langcodes:
+      pt-br: pt-br

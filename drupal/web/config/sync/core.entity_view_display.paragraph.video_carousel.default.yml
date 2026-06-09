@@ -1,0 +1,32 @@
+uuid: 7614ff3c-62bc-4680-b80c-2818a041ccae
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.video_carousel.field_largura_completa
+    - field.field.paragraph.video_carousel.field_titulo_alternativo
+    - field.field.paragraph.video_carousel.field_video_id
+    - paragraphs.paragraphs_type.video_carousel
+id: paragraph.video_carousel.default
+targetEntityType: paragraph
+bundle: video_carousel
+mode: default
+content:
+  field_titulo_alternativo:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_video_id:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_largura_completa: true

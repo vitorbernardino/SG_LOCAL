@@ -1,0 +1,22 @@
+uuid: ddb95ffa-3c1a-4c6d-b39f-d6804619f72b
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.articulos
+id: node.articulos.status
+field_name: status
+entity_type: node
+bundle: articulos
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

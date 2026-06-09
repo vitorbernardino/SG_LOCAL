@@ -1,0 +1,18 @@
+uuid: c12beda8-5a33-4909-85d3-135d335bdb8a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - media.type.remote_video
+id: media.remote_video.created
+field_name: created
+entity_type: media
+bundle: remote_video
+label: 'Escrito em'
+description: 'A hora que o item de mídia foi criado.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: 'Drupal\media\Entity\Media::getRequestTime'
+settings: {  }
+field_type: created

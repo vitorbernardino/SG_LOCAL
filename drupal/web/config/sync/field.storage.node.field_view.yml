@@ -1,0 +1,21 @@
+uuid: 7b8cd004-9b62-4672-8315-1b2e9b488479
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - node
+    - viewfield
+    - views
+id: node.field_view
+field_name: field_view
+entity_type: node
+type: viewfield
+settings:
+  target_type: view
+module: viewfield
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

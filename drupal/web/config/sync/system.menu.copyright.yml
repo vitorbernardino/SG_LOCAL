@@ -1,0 +1,8 @@
+uuid: aa51b490-5aaa-4fb4-b179-647ddd909c58
+langcode: pt-br
+status: true
+dependencies: {  }
+id: copyright
+label: Copyright
+description: ''
+locked: false

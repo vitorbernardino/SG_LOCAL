@@ -1,0 +1,29 @@
+uuid: ca28acf9-4476-4731-8a48-cf4d9e42dd99
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_second_highlight_card_back
+    - media.type.image
+    - paragraphs.paragraphs_type.highlights_block
+id: paragraph.highlights_block.field_second_highlight_card_back
+field_name: field_second_highlight_card_back
+entity_type: paragraph
+bundle: highlights_block
+label: 'Second Highlight Card Background'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

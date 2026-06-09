@@ -1,0 +1,20 @@
+uuid: dec6efe5-ab48-41ff-a9f0-867e9e5cf076
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.media_library
+  module:
+    - path
+id: node.media_library.path
+field_name: path
+entity_type: node
+bundle: media_library
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

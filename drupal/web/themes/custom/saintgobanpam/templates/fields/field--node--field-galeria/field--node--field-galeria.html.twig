@@ -1,0 +1,19 @@
+{{ attach_library('saintgobanpam/field--node--field-galeria') }}
+
+<div class="carousel gallery">
+    {% for item in items %}
+        <article{{ item.attributes.addClass("item field--node--field-galeria") }}>
+            <div class="img">
+                {{ item.content }}
+            </div>
+            
+            <p class="caption d-none">
+                {% if item.content['#item'].alt %}
+                    {{ item.content['#item'].alt }}
+                {% elseif item.content['#item'].title %}
+                    {{item.content['#item'].title}}
+                {% endif %}
+            </p>
+        </article>
+    {% endfor %}
+</div>

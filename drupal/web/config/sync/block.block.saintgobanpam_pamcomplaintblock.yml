@@ -1,0 +1,25 @@
+uuid: 07426938-790f-4606-9241-d4b5538c72a0
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - pamcomplaint
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_pamcomplaintblock
+theme: saintgobanpam
+region: content
+weight: -15
+provider: null
+plugin: pamcomplaint_block
+settings:
+  id: pamcomplaint_block
+  label: 'PAM Complaint Block'
+  label_display: visible
+  provider: pamcomplaint
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /canal-de-denuncia

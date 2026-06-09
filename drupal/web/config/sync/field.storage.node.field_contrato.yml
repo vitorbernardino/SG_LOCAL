@@ -1,0 +1,36 @@
+uuid: 9de64430-19c6-4457-8def-a368f815befa
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_contrato
+field_name: field_contrato
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: clt
+      label: CLT
+    -
+      value: pj
+      label: PJ
+    -
+      value: freelance
+      label: Freelance
+    -
+      value: indeterminado
+      label: Indeterminado
+    -
+      value: temporario
+      label: Temporário
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

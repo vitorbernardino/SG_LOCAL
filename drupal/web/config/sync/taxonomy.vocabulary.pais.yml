@@ -1,0 +1,9 @@
+uuid: 414f4b3e-a8f0-400f-a578-619d20845b23
+langcode: pt-br
+status: true
+dependencies: {  }
+name: País
+vid: pais
+description: null
+weight: 0
+new_revision: false

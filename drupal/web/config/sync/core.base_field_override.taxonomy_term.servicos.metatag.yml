@@ -1,0 +1,20 @@
+uuid: d67b2d10-89d3-44b6-b28b-7bd3edba30f3
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.servicos
+  module:
+    - metatag
+id: taxonomy_term.servicos.metatag
+field_name: metatag
+entity_type: taxonomy_term
+bundle: servicos
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

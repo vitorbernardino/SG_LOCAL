@@ -1,0 +1,26 @@
+uuid: 000878b9-a533-4b81-98af-86730f195a26
+langcode: pt-br
+status: true
+dependencies:
+  enforced:
+    module:
+      - responsive_image
+_core:
+  default_config_hash: H3gjFlhgZXCVkzP_u0Nzo3HGVu2JtYEEoD4U6fUO6D0
+name: max_2600x2600
+label: 'Máx 2600x2600'
+effects:
+  9b311dd1-0351-45a1-9500-cd069e4670cb:
+    uuid: 9b311dd1-0351-45a1-9500-cd069e4670cb
+    id: image_scale
+    weight: 3
+    data:
+      width: 2600
+      height: 2600
+      upscale: false
+  90d2bdff-7550-4684-8f7b-54625ae35361:
+    uuid: 90d2bdff-7550-4684-8f7b-54625ae35361
+    id: image_convert
+    weight: 2
+    data:
+      extension: webp

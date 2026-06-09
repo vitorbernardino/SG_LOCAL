@@ -1,0 +1,21 @@
+uuid: 5a5b8baf-d2a4-4393-b83f-3d1ffe189b4f
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_carousel_autoplay
+    - paragraphs.paragraphs_type.carousel_block
+id: paragraph.carousel_block.field_carousel_autoplay
+field_name: field_carousel_autoplay
+entity_type: paragraph
+bundle: carousel_block
+label: Autoplay
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

@@ -1,0 +1,22 @@
+uuid: a6d5dd75-d9d5-4d76-9fc7-5a52d7846166
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.estado
+id: taxonomy_term.estado.status
+field_name: status
+entity_type: taxonomy_term
+bundle: estado
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

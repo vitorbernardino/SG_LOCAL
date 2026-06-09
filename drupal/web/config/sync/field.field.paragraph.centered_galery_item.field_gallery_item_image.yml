@@ -1,0 +1,29 @@
+uuid: 4f912214-bdb6-4e73-8d0e-b0e3295ca166
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_gallery_item_image
+    - media.type.image
+    - paragraphs.paragraphs_type.centered_galery_item
+id: paragraph.centered_galery_item.field_gallery_item_image
+field_name: field_gallery_item_image
+entity_type: paragraph
+bundle: centered_galery_item
+label: 'Gallery Item Image'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

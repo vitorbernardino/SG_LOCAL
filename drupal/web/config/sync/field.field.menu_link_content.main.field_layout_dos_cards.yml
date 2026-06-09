@@ -1,0 +1,21 @@
+uuid: 6b89ee65-0260-4516-b585-800cc3328e3a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.menu_link_content.field_layout_dos_cards
+    - system.menu.main
+  module:
+    - options
+id: menu_link_content.main.field_layout_dos_cards
+field_name: field_layout_dos_cards
+entity_type: menu_link_content
+bundle: main
+label: 'Layout dos cards'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

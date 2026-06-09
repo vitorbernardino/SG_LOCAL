@@ -1,0 +1,23 @@
+uuid: 0eb23299-570e-4099-be7b-732c16da7ff2
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_full_background
+    - paragraphs.paragraphs_type.showcase
+id: paragraph.showcase.field_full_background
+field_name: field_full_background
+entity_type: paragraph
+bundle: showcase
+label: 'Full Background'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

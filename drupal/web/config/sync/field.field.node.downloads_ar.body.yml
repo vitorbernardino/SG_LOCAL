@@ -1,0 +1,24 @@
+uuid: b312ebd2-f50e-4e92-9bcc-f12303b72fd9
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.downloads_ar
+  module:
+    - text
+id: node.downloads_ar.body
+field_name: body
+entity_type: node
+bundle: downloads_ar
+label: Body
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

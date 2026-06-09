@@ -1,0 +1,73 @@
+{% for row in rows %}
+  {%
+    set row_classes = [
+      'item card--panel '~view.id()~'-item--'~display.id,
+      default_row_class ? 'views-row',
+    ]
+
+  %}
+  {%
+    set months = [
+      'Jan',
+      'Fev',
+      'Mar',
+      'Abr',
+      'Mai',
+      'Jun',
+      'Jul',
+      'Ago',
+      'Set',
+      'Out',
+      'Nov',
+      'Dez',
+    ]
+  %}
+  <article{{ row.attributes.addClass(row_classes) }}>
+
+    <h2 class="pam-modules__category {{row.content['#row']._entity.field_status.value == 'inscricoes_abertas' ? 'available' : 'sold-out'}}">
+      {{ row.content['#row']._entity.field_status.value == 'inscricoes_abertas' ? 'Inscrições abertas' : 'Vagas esgotadas'  }}
+    </h2>
+
+    <h1 class="pam-modules__title">
+      {{ row.content['#row']._entity.title.value }}
+    </h1>
+
+    <div class="pam-modules__info-list">
+      <div class="pam-modules__info">
+        <svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M15 11C15 11.7956 14.6839 12.5587 14.1213 13.1213C13.5587 13.6839 12.7956 14 12 14C11.2044 14 10.4413 13.6839 9.87868 13.1213C9.31607 12.5587 9 11.7956 9 11C9 10.2044 9.31607 9.44129 9.87868 8.87868C10.4413 8.31607 11.2044 8 12 8C12.7956 8 13.5587 8.31607 14.1213 8.87868C14.6839 9.44129 15 10.2044 15 11Z" stroke="#E14705" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M19.5 11C19.5 18.142 12 22.25 12 22.25C12 22.25 4.5 18.142 4.5 11C4.5 9.01088 5.29018 7.10322 6.6967 5.6967C8.10322 4.29018 10.0109 3.5 12 3.5C13.9891 3.5 15.8968 4.29018 17.3033 5.6967C18.7098 7.10322 19.5 9.01088 19.5 11Z" stroke="#E14705" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        {{ row.content['#row']._entity.field_modalidade.value | capitalize }}
+      </div>
+      <div class="pam-modules__info">
+        <svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6.75 3.5V5.75M17.25 3.5V5.75M3 19.25V8C3 7.40326 3.23705 6.83097 3.65901 6.40901C4.08097 5.98705 4.65326 5.75 5.25 5.75H18.75C19.3467 5.75 19.919 5.98705 20.341 6.40901C20.7629 6.83097 21 7.40326 21 8V19.25M3 19.25C3 19.8467 3.23705 20.419 3.65901 20.841C4.08097 21.2629 4.65326 21.5 5.25 21.5H18.75C19.3467 21.5 19.919 21.2629 20.341 20.841C20.7629 20.419 21 19.8467 21 19.25M3 19.25V11.75C3 11.1533 3.23705 10.581 3.65901 10.159C4.08097 9.73705 4.65326 9.5 5.25 9.5H18.75C19.3467 9.5 19.919 9.73705 20.341 10.159C20.7629 10.581 21 11.1533 21 11.75V19.25M12 13.25H12.008V13.258H12V13.25ZM12 15.5H12.008V15.508H12V15.5ZM12 17.75H12.008V17.758H12V17.75ZM9.75 15.5H9.758V15.508H9.75V15.5ZM9.75 17.75H9.758V17.758H9.75V17.75ZM7.5 15.5H7.508V15.508H7.5V15.5ZM7.5 17.75H7.508V17.758H7.5V17.75ZM14.25 13.25H14.258V13.258H14.25V13.25ZM14.25 15.5H14.258V15.508H14.25V15.5ZM14.25 17.75H14.258V17.758H14.25V17.75ZM16.5 13.25H16.508V13.258H16.5V13.25ZM16.5 15.5H16.508V15.508H16.5V15.5Z" stroke="#E14705" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        {{format_date_br(row.content['#row']._entity.field_data_de_inicio.value,'j') ~ ' ' ~ months[format_date_br(row.content['#row']._entity.field_data_de_inicio.value,'n') - 1 ] ~ ' ' ~ format_date_br(row.content['#row']._entity.field_data_de_inicio.value,'Y')}}
+        {# {{format_date_br(row.content['#row']._entity.field_data_de_inicio.value,'j m Y')}} #}
+      </div>
+      <div class="pam-modules__info">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 6V12H16.5M21 12C21 13.1819 20.7672 14.3522 20.3149 15.4442C19.8626 16.5361 19.1997 17.5282 18.364 18.364C17.5282 19.1997 16.5361 19.8626 15.4442 20.3149C14.3522 20.7672 13.1819 21 12 21C10.8181 21 9.64778 20.7672 8.55585 20.3149C7.46392 19.8626 6.47177 19.1997 5.63604 18.364C4.80031 17.5282 4.13738 16.5361 3.68508 15.4442C3.23279 14.3522 3 13.1819 3 12C3 9.61305 3.94821 7.32387 5.63604 5.63604C7.32387 3.94821 9.61305 3 12 3C14.3869 3 16.6761 3.94821 18.364 5.63604C20.0518 7.32387 21 9.61305 21 12Z" stroke="#E14705" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        {{ row.content['#row']._entity.field_hora_do_inicio.value | date("H")}} e {{ row.content['#row']._entity.field_hora_do_inicio.value | date("i")}}h
+      </div>
+
+      <a class="pam-modules__link" href="{{ path('entity.node.canonical', {'node': row.content['#row']._entity.nid[0].value}) }}">
+        <svg width="32" height="33" viewBox="0 0 32 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g clip-path="url(#clip0_4169_27131)">
+            <rect x="-0.5" y="-0.5" width="31" height="31" transform="matrix(4.37114e-08 -1 -1 -4.37114e-08 31 31.5)" fill="#E14705"/>
+            <rect x="-0.5" y="-0.5" width="31" height="31" transform="matrix(4.37114e-08 -1 -1 -4.37114e-08 31 31.5)" stroke="#E14705"/>
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M20.2801 17.0292C20.4205 16.8886 20.4994 16.6979 20.4994 16.4992C20.4994 16.3004 20.4205 16.1098 20.2801 15.9692L12.7801 8.46918C12.6379 8.33669 12.4499 8.26457 12.2556 8.268C12.0613 8.27143 11.8759 8.35014 11.7385 8.48755C11.6011 8.62497 11.5223 8.81035 11.5189 9.00465C11.5155 9.19896 11.5876 9.387 11.7201 9.52918L18.6901 16.4992L11.7201 23.4692C11.5876 23.6114 11.5155 23.7994 11.5189 23.9937C11.5223 24.188 11.6011 24.3734 11.7385 24.5108C11.8759 24.6482 12.0613 24.7269 12.2556 24.7304C12.4499 24.7338 12.6379 24.6617 12.7801 24.5292L20.2801 17.0292Z" fill="white" stroke="white"/>
+          </g>
+          <defs>
+            <clipPath id="clip0_4169_27131">
+            <rect width="32" height="32" fill="white" transform="translate(0 0.5)"/>
+            </clipPath>
+          </defs>
+        </svg>
+      </a>
+    </div>
+  </article>
+{% endfor %}

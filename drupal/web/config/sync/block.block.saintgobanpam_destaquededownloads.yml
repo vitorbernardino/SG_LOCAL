@@ -1,0 +1,28 @@
+uuid: cbf69d26-1920-41b5-9a65-be404fa47016
+langcode: pt-br
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:8cce0fcc-dfe0-4317-846d-75e1868db69e'
+  module:
+    - block_content
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_destaquededownloads
+theme: saintgobanpam
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:8cce0fcc-dfe0-4317-846d-75e1868db69e'
+settings:
+  id: 'block_content:8cce0fcc-dfe0-4317-846d-75e1868db69e'
+  label: 'Destaque de Downloads'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /downloads

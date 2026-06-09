@@ -1,0 +1,21 @@
+uuid: 599c1168-d35e-48dd-ae39-7b2e77d70556
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_image_max_height
+    - paragraphs.paragraphs_type.media_block
+id: paragraph.media_block.field_image_max_height
+field_name: field_image_max_height
+entity_type: paragraph
+bundle: media_block
+label: 'Image Max Height'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: unset
+default_value_callback: ''
+settings: {  }
+field_type: string

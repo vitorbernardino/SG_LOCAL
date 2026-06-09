@@ -1,0 +1,20 @@
+uuid: ce6ee1e8-3490-432a-a665-e0385255f0ac
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.grupos_de_interesse
+  module:
+    - metatag
+id: taxonomy_term.grupos_de_interesse.metatag
+field_name: metatag
+entity_type: taxonomy_term
+bundle: grupos_de_interesse
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

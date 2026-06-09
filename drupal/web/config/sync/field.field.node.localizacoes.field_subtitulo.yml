@@ -1,0 +1,19 @@
+uuid: 6b8b22a3-4597-42ba-ab28-ec3ca5d2b092
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_subtitulo
+    - node.type.localizacoes
+id: node.localizacoes.field_subtitulo
+field_name: field_subtitulo
+entity_type: node
+bundle: localizacoes
+label: Subtitulo
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

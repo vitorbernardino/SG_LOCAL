@@ -1,0 +1,39 @@
+uuid: 088a2615-aa74-4de2-8d04-02158532653f
+langcode: pt-br
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:1ae3fc9a-a74e-4dc6-9c91-e12f4fef8ac5'
+  module:
+    - block_content
+    - system
+    - user
+  theme:
+    - saintgobanpam
+id: saintgobanpam_formulariodeprodutos
+theme: saintgobanpam
+region: content
+weight: -17
+provider: null
+plugin: 'block_content:1ae3fc9a-a74e-4dc6-9c91-e12f4fef8ac5'
+settings:
+  id: 'block_content:1ae3fc9a-a74e-4dc6-9c91-e12f4fef8ac5'
+  label: 'Formulário de Produtos'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /produtos
+  user_role:
+    id: user_role
+    negate: false
+    context_mapping:
+      user: '@user.current_user_context:current_user'
+    roles:
+      anonymous: anonymous
+      authenticated: authenticated
+      content_editor: content_editor
+      administrator: administrator

@@ -1,0 +1,40 @@
+uuid: 5cc04475-c90e-4342-b897-1a23a7ad7782
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.timeline_2.body
+    - field.field.node.timeline_2.field_imagem
+    - field.field.node.timeline_2.field_subtitulo
+    - node.type.timeline_2
+  module:
+    - text
+    - user
+id: node.timeline_2.teaser
+targetEntityType: node
+bundle: timeline_2
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+  sharing_buttons:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_imagem: true
+  field_subtitulo: true
+  langcode: true

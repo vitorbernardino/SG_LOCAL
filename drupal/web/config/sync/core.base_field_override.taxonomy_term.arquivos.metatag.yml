@@ -1,0 +1,20 @@
+uuid: cb0f9ee0-4ff0-497d-96fd-d9534065c576
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.arquivos
+  module:
+    - metatag
+id: taxonomy_term.arquivos.metatag
+field_name: metatag
+entity_type: taxonomy_term
+bundle: arquivos
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

@@ -1,0 +1,22 @@
+uuid: 93b9c239-d265-48e3-bd02-85f89c7b4f94
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.servicos
+id: node.servicos.sticky
+field_name: sticky
+entity_type: node
+bundle: servicos
+label: 'Destacado no topo da página'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

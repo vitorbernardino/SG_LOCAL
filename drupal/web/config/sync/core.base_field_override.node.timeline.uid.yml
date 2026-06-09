@@ -1,0 +1,20 @@
+uuid: a106b312-25e9-4922-bc44-8ad79a830da1
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.timeline
+id: node.timeline.uid
+field_name: uid
+entity_type: node
+bundle: timeline
+label: 'Escrito por'
+description: 'O nome de usuário do autor do conteúdo.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: 'Drupal\node\Entity\Node::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

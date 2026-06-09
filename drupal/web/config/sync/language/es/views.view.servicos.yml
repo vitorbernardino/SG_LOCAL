@@ -1,0 +1,11 @@
+display:
+  default:
+    display_options:
+      fields:
+        view_node:
+          text: 'Ver Servicio'
+  block_2:
+    display_options:
+      fields:
+        view_node:
+          text: 'Ver Servicio'

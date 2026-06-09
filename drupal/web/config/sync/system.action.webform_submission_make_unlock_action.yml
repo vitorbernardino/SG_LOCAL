@@ -1,0 +1,13 @@
+uuid: 611fd419-ce9f-4bf9-8445-64b200949c2f
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - webform
+_core:
+  default_config_hash: begZ0-RmTzO_zDAwEKA2lKvtGYw1vbFOzbQOJzUbZX0
+id: webform_submission_make_unlock_action
+label: 'Destravar submissão'
+type: webform_submission
+plugin: webform_submission_make_unlock_action
+configuration: {  }

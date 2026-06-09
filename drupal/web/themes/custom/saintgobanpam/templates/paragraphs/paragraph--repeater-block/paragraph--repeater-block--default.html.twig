@@ -1,0 +1,105 @@
+{#
+/**
+ * @file
+ * Default theme implementation to display a paragraph.
+ *
+ * Available variables:
+ * - paragraph: Full paragraph entity.
+ *   Only method names starting with "get", "has", or "is" and a few common
+ *   methods such as "id", "label", and "bundle" are available. For example:
+ *   - paragraph.getCreatedTime() will return the paragraph creation timestamp.
+ *   - paragraph.id(): The paragraph ID.
+ *   - paragraph.bundle(): The type of the paragraph, for example, "image" or "text".
+ *   - paragraph.getOwnerId(): The user ID of the paragraph author.
+ *   See Drupal\paragraphs\Entity\Paragraph for a full list of public properties
+ *   and methods for the paragraph object.
+ * - content: All paragraph items. Use {{ content }} to print them all,
+ *   or print a subset such as {{ content.field_example }}. Use
+ *   {{ content|without('field_example') }} to temporarily suppress the printing
+ *   of a given child element.
+ * - attributes: HTML attributes for the containing element.
+ *   The attributes.class element may contain one or more of the following
+ *   classes:
+ *   - paragraphs: The current template type (also known as a "theming hook").
+ *   - paragraphs--type-[type]: The current paragraphs type. For example, if the paragraph is an
+ *     "Image" it would result in "paragraphs--type--image". Note that the machine
+ *     name will often be in a short form of the human readable label.
+ *   - paragraphs--view-mode--[view_mode]: The View Mode of the paragraph; for example, a
+ *     preview would result in: "paragraphs--view-mode--preview", and
+ *     default: "paragraphs--view-mode--default".
+ * - view_mode: View mode; for example, "preview" or "full".
+ * - logged_in: Flag for authenticated user status. Will be true when the
+ *   current user is a logged-in member.
+ * - is_admin: Flag for admin user status. Will be true when the current user
+ *   is an administrator.
+ *
+ * @see template_preprocess_paragraph()
+ *
+ * @ingroup themeable
+ */
+#}
+{%
+  set classes = [
+    paragraph.bundle|clean_class,
+    "block-" ~ paragraph.uuid.value,
+    'bg-class-controler-' ~ paragraph.uuid.value,
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+    not paragraph.isPublished() ? 'paragraph--unpublished'
+  ]
+%}
+{% block paragraph %}
+	<section{{attributes.addClass(classes)}} data-block-type="{{paragraph.bundle|clean_class}}" data-block-id="{{paragraph.uuid.value}}">
+		<div class="container{% if paragraph.field_largura_completa.value %}-fluid {% endif %} container-padding-{{paragraph.uuid.value}}">
+			{% block content %}
+        {{content.field_titulo_alternativo}}
+				<div class="d-flex align-items-stretch flex-fill items">
+					{% for item in content.field_repeater['#items'] %}
+						{% set node = item.entity %}
+						<article data-type="{{ node.bundle() }}" class="item">
+              <div class="inner">
+
+                {% if node.bundle() == 'testimonials' %}
+                  <div class="d-flex flex-column">
+                    <h3 class="title">{{node.field_titulo.0.value}}</h3>
+                    <div class="text">
+                      {{node.field_texto.0.value|raw}}
+                    </div>
+                    <img src="https://img.youtube.com/vi/{{ node.field_video.0.value }}/default.jpg" loading="lazy" class="thumbnail img-fluid d-block d-md-none"/>
+                  </div>
+                  <a class="d-block m-auto yu2fvl" href="javascript:void(0)" data-id="{{ node.field_video.0.value }}">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="102" height="69" viewbox="0 0 102 69" fill="none">
+                      <g filter="url(#filter0_d_2105_43622)">
+                        <rect x="4" width="94" height="60.4806" rx="8" fill="#C30B0B"/>
+                        <rect x="4.36446" y="0.364458" width="93.2711" height="59.7517" rx="7.63554" stroke="#C30B0B" stroke-width="0.728916"/>
+                      </g>
+                      <path d="M66.0338 32.1053C67.6101 31.1952 67.6101 28.92 66.0338 28.0099L43.3419 14.9088C41.7656 13.9987 39.7952 15.1363 39.7952 16.9564L39.7952 43.1587C39.7952 44.9789 41.7656 46.1165 43.3419 45.2064L66.0338 32.1053Z" fill="url(#paint0_linear_2105_43622)" stroke="#F1F3F6" stroke-width="0.728916"/>
+                      <defs>
+                        <filter id="filter0_d_2105_43622" x="0" y="0" width="102" height="68.4805" filterunits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                          <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                          <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+                          <feOffset dy="4"/>
+                          <feGaussianBlur stddeviation="2"/>
+                          <feComposite in2="hardAlpha" operator="out"/>
+                          <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+                          <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2105_43622"/>
+                          <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_2105_43622" result="shape"/>
+                        </filter>
+                        <linearGradient id="paint0_linear_2105_43622" x1="49.5415" y1="10.9297" x2="49.5415" y2="49.1855" gradientunits="userSpaceOnUse">
+                          <stop stop-color="#EAEAEA"/>
+                          <stop offset="1" stop-color="white"/>
+                        </linearGradient>
+                      </defs>
+                    </svg>
+                    <img loading="lazy" src="{{file_url(node.field_imagem.entity.uri.value)}}" >
+                  </a>
+                {% endif %}
+              </div>
+						</article>
+					{% endfor %}
+				</div>
+			{% endblock %}
+		</div>
+	</section>
+{% endblock paragraph %}

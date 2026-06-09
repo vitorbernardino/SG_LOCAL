@@ -1,0 +1,18 @@
+uuid: 929af66e-b6f1-42bc-9f04-ac7b2631fc9f
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.softwares
+id: node.softwares.changed
+field_name: changed
+entity_type: node
+bundle: softwares
+label: Alterado
+description: 'A hora em que node foi editado pela última vez.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

@@ -1,0 +1,8 @@
+uuid: 52033293-6ca8-445d-997d-d8af2eccf824
+langcode: pt-br
+status: true
+dependencies: {  }
+id: rodape-extras
+label: 'Rodapé Extras'
+description: ''
+locked: false

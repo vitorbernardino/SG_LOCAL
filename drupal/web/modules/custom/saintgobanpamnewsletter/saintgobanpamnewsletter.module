@@ -1,0 +1,43 @@
+<?php 
+
+use Drupal\taxonomy\Entity\Term;
+
+function saintgobanpamnewsletter_preprocess_page(&$variables) {
+  $variables['#attached']['library'][] = 'saintgobanpamnewsletter/style';
+}
+
+function saintgobanpamnewsletter_theme($existing, $type, $theme, $path) {
+  return [
+    'saintgobanpamnewsletter' => [
+      'variables' => [
+        'titulo' => null,
+        'texto' => null,
+        'webform_id' => null,
+        'image' => null
+      ],    
+    ],
+  ];
+}
+
+function saintgobanpamnewsletter_preprocess_block__saintgobanpamnewsletter_block(&$variables) {
+  $vid = "grupos_de_interesse";
+  $name = "Grupos de Interesse";
+  
+  $vocabularies = \Drupal\taxonomy\Entity\Vocabulary::loadMultiple();
+  
+  if (!$vocabularies[$vid]) {
+    $vocabulary = \Drupal\taxonomy\Entity\Vocabulary::create(array(
+          'vid' => $vid,
+          'description' => '',
+          'name' => $name,
+    ))->save();
+    
+    $categories = ['term 1', 'term 2', 'term 3', 'term 4'];
+      foreach ($categories as $category) {
+      $term = \Drupal::entityTypeManager()->getStorage('taxonomy_term')->create([
+        'name' => $category,
+        'vid' => $vid,
+      ])->save();
+    }
+  }
+}

@@ -1,0 +1,19 @@
+uuid: e0e51d29-a5d4-41c4-9d7e-1921920e3865
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_pam_module_start_time
+    - paragraphs.paragraphs_type.pam_module_detail
+id: paragraph.pam_module_detail.field_pam_module_start_time
+field_name: field_pam_module_start_time
+entity_type: paragraph
+bundle: pam_module_detail
+label: 'Pam Module Start Time '
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: timestamp

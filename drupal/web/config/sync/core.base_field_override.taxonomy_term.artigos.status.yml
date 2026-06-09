@@ -1,0 +1,22 @@
+uuid: cf4f78d7-a9b8-45c4-81f2-2297f03e70dc
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.artigos
+id: taxonomy_term.artigos.status
+field_name: status
+entity_type: taxonomy_term
+bundle: artigos
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

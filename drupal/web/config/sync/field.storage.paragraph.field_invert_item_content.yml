@@ -1,0 +1,18 @@
+uuid: 3fa8c21b-1d09-4859-aafc-369189e3557e
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_invert_item_content
+field_name: field_invert_item_content
+entity_type: paragraph
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

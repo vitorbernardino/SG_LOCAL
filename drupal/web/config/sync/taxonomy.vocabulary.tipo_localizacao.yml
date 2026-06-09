@@ -1,0 +1,9 @@
+uuid: 2377f49c-8a2c-4943-94c5-3ca467f47ecb
+langcode: und
+status: true
+dependencies: {  }
+name: 'Tipo Localização'
+vid: tipo_localizacao
+description: null
+weight: 0
+new_revision: false

@@ -1,0 +1,6 @@
+pam_download.report_link:
+  title: PAM Download Subscriptions List
+  description: View PAM Download Form Subscriptions list
+  route_name: pam_download.reports
+  parent: system.admin_reports
+  weight: -5

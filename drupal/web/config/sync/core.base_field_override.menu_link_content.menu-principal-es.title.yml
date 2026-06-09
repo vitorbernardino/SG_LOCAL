@@ -1,0 +1,18 @@
+uuid: 07704716-0fcc-4c67-be8f-087c3fa395c4
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - system.menu.menu-principal-es
+id: menu_link_content.menu-principal-es.title
+field_name: title
+entity_type: menu_link_content
+bundle: menu-principal-es
+label: 'Título do link do menu'
+description: 'O texto a ser usado para este link no menu.'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

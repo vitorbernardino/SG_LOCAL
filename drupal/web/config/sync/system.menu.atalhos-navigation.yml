@@ -1,0 +1,8 @@
+uuid: 5c5088dc-b1b2-4e91-bfbe-1f3f29560fc7
+langcode: pt-br
+status: true
+dependencies: {  }
+id: atalhos-navigation
+label: 'Atalhos Header'
+description: ''
+locked: false

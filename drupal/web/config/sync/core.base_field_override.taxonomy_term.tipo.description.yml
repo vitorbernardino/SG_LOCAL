@@ -1,0 +1,21 @@
+uuid: 54c934c8-38a6-4bed-b8da-f200907d7183
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.tipo
+  module:
+    - text
+id: taxonomy_term.tipo.description
+field_name: description
+entity_type: taxonomy_term
+bundle: tipo
+label: Descrição
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

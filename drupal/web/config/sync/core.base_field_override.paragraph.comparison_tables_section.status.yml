@@ -1,0 +1,22 @@
+uuid: 7abb3b16-0b14-400f-a5b4-62840eeb7fa0
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.comparison_tables_section
+id: paragraph.comparison_tables_section.status
+field_name: status
+entity_type: paragraph
+bundle: comparison_tables_section
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

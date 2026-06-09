@@ -1,0 +1,21 @@
+uuid: 7c3c7dc6-0feb-4184-8d59-8e93ebecb290
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.pais
+  module:
+    - text
+id: taxonomy_term.pais.description
+field_name: description
+entity_type: taxonomy_term
+bundle: pais
+label: Descrição
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

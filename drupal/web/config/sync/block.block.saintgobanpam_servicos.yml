@@ -1,0 +1,28 @@
+uuid: 36d800a4-e278-4853-a6ff-1613d519756f
+langcode: pt-br
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:7322f75d-dbc2-49a6-9304-da34fa023473'
+  module:
+    - block_content
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_servicos
+theme: saintgobanpam
+region: content
+weight: -20
+provider: null
+plugin: 'block_content:7322f75d-dbc2-49a6-9304-da34fa023473'
+settings:
+  id: 'block_content:7322f75d-dbc2-49a6-9304-da34fa023473'
+  label: Serviços
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/case/*'

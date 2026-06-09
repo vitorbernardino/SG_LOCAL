@@ -1,0 +1,26 @@
+uuid: 4bc0ae87-fef9-4116-9f82-2e8e10c746b6
+langcode: pt-br
+status: true
+dependencies:
+  enforced:
+    module:
+      - responsive_image
+_core:
+  default_config_hash: 5_u-TI6Qt78YQWl3DxbMBYKuCScEXKSeXTm8Jyl3eds
+name: max_650x650
+label: 'Máx 650x650'
+effects:
+  949c201a-77f5-48f6-ba00-be91eb1aad47:
+    uuid: 949c201a-77f5-48f6-ba00-be91eb1aad47
+    id: image_scale
+    weight: 1
+    data:
+      width: 650
+      height: 650
+      upscale: false
+  b9deef39-ffdd-486d-9fef-b8837a04e2e6:
+    uuid: b9deef39-ffdd-486d-9fef-b8837a04e2e6
+    id: image_convert
+    weight: 2
+    data:
+      extension: webp

@@ -1,0 +1,69 @@
+uuid: 053afd9e-2fc5-4ad5-a98a-aace240388c8
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.page_header.field_adicionar_mascara
+    - field.field.paragraph.page_header.field_custom_breadcrumbs
+    - field.field.paragraph.page_header.field_imagem
+    - field.field.paragraph.page_header.field_largura_completa
+    - field.field.paragraph.page_header.field_resumo
+    - field.field.paragraph.page_header.field_titulo
+    - image.style.thumbnail
+    - paragraphs.paragraphs_type.page_header
+  module:
+    - image
+id: paragraph.page_header.default
+targetEntityType: paragraph
+bundle: page_header
+mode: default
+content:
+  field_adicionar_mascara:
+    type: boolean_checkbox
+    weight: 3
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_custom_breadcrumbs:
+    type: string_textfield
+    weight: 4
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_imagem:
+    type: image_image
+    weight: 2
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_largura_completa:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_resumo:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_titulo:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

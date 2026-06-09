@@ -1,0 +1,22 @@
+uuid: f3c7ef0f-fb5c-47c0-8543-830e74cb4516
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.localizacoes
+id: node.localizacoes.promote
+field_name: promote
+entity_type: node
+bundle: localizacoes
+label: 'Promovido para a página inicial'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

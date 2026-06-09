@@ -1,0 +1,10 @@
+uuid: 89192b9c-d1cb-4210-833d-aa3e87d6dce8
+langcode: pt-br
+status: true
+dependencies: {  }
+id: shortcut_card
+label: 'Shortcut Card'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,19 @@
+uuid: 77f2c56a-4613-4e3c-99c3-cafb517f8960
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_gallery_item_description
+field_name: field_gallery_item_description
+entity_type: paragraph
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

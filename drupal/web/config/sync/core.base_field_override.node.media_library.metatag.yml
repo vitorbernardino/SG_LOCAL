@@ -1,0 +1,20 @@
+uuid: e6cc8e19-df84-40d3-9e46-8c02fd6e9085
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.media_library
+  module:
+    - metatag
+id: node.media_library.metatag
+field_name: metatag
+entity_type: node
+bundle: media_library
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

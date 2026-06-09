@@ -1,0 +1,19 @@
+uuid: d4e575ef-2d53-430f-8149-4dc5225289c4
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_section_id
+    - paragraphs.paragraphs_type.step_by_step
+id: paragraph.step_by_step.field_section_id
+field_name: field_section_id
+entity_type: paragraph
+bundle: step_by_step
+label: 'Section ID'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,20 @@
+uuid: ad7db091-1fe0-4e3e-adff-7e23eb0f85eb
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.testimonials
+id: node.testimonials.menu_link
+field_name: menu_link
+entity_type: node
+bundle: testimonials
+label: 'Link de menu'
+description: 'Link de menu computado para o node (disponível apenas durante a gravação do node).'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

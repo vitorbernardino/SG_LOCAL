@@ -1,0 +1,10 @@
+uuid: 9c43b569-85f0-4a10-b723-149efb73f80c
+langcode: pt-br
+status: true
+dependencies: {  }
+id: simple_list
+label: 'Simple List'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

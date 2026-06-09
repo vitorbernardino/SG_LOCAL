@@ -1,0 +1,15 @@
+
+<section class="saintgobanpamnewsletter">
+    <div class="container">
+        <h2 class="d-block title">{{titulo}}</h2>
+        <p class="d-block text">{{texto}}</p>
+        {% if get_query_args('sucesso') %}
+            <p class="d-block text pt-1 pb-1 success text-center">Cadastro efetuado com sucesso!</p>
+        {% endif %}
+        {{webform_id}}
+    </div>
+
+    {% if image %}
+        <img class="img-fluid background" src="{{image}}" loading="lazy" />
+    {% endif %}
+</section>

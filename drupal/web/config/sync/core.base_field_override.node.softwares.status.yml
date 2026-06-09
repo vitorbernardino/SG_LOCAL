@@ -1,0 +1,22 @@
+uuid: e648d3ea-25c6-40c7-87a8-96a32b18882d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.softwares
+id: node.softwares.status
+field_name: status
+entity_type: node
+bundle: softwares
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

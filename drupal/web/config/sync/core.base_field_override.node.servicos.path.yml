@@ -1,0 +1,20 @@
+uuid: c7bf2dbe-bf34-4734-a12d-9fb68c21762b
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.servicos
+  module:
+    - path
+id: node.servicos.path
+field_name: path
+entity_type: node
+bundle: servicos
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

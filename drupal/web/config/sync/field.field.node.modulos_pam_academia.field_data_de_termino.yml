@@ -1,0 +1,21 @@
+uuid: f699b958-5456-425d-9e5d-28d400532646
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_data_de_termino
+    - node.type.modulos_pam_academia
+  module:
+    - datetime
+id: node.modulos_pam_academia.field_data_de_termino
+field_name: field_data_de_termino
+entity_type: node
+bundle: modulos_pam_academia
+label: 'Data de Término'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

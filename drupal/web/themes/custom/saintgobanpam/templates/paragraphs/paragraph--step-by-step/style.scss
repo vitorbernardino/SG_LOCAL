@@ -1,0 +1,143 @@
+.paragraph--type--step-by-step {
+  min-height: 620px;
+  padding-top: 80px;
+  padding-bottom: 80px;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  &__title {
+    position: relative;
+    font-family: "Ubuntu";
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 44px;
+    text-align: center;
+    color: #fff;
+    margin-bottom: 50px;
+
+    &::after {
+      position: absolute;
+      content: "";
+      width: 24px;
+      height: 4px;
+      background-color: #fff;
+      bottom: -8px;
+      left: calc(50% - 12px);
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    min-height: 290px;
+    max-height: 290px;
+    align-items: center;
+    justify-content: space-evenly;
+  }
+
+  &__item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    font-family: "Ubuntu";
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    color: #fff;
+    width: 100%;
+    max-width: 424px;
+    margin-bottom: 22px;
+
+    &.halfway::before {
+      position: absolute;
+      content: "";
+      bottom: 0;
+      height: 240px;
+      width: 85px;
+      right: -30%;
+    }
+
+    &--count {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 56px;
+      min-height: 56px;
+      border-radius: 28px;
+      background-color: #f26f1f;
+      font-family: "Ubuntu";
+      font-weight: 700;
+      font-size: 28px;
+      line-height: 36px;
+      color: #1b232c;
+      margin-right: 16px;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    width: 100%;
+    margin-top: 56px;
+  }
+
+  &__cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 44px;
+    min-width: 236px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    border: solid #f26f1f 1px;
+    color: #f26f1f;
+
+    &:last-of-type {
+      background-color: #f26f1f;
+      border: unset;
+      color: #1b232c;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .paragraph--type--step-by-step {
+    &__title {
+      text-align: left;
+
+      &::after {
+        left: 15px;
+      }
+    }
+
+    &__list {
+      max-height: unset;
+    }
+
+    &__item {
+      font-size: 16px;
+      line-height: 24px;
+
+      &.halfway::before {
+        content: unset;
+      }
+
+      &--count {
+        min-width: 40px;
+        min-height: 40px;
+        border-radius: 20px;
+      }
+    }
+
+    &__actions {
+      margin-top: 32px;
+      flex-direction: column;
+    }
+
+    &__cta {
+      min-width: 100%;
+    }
+  }
+}

@@ -1,0 +1,20 @@
+uuid: db6f5967-9fb2-4d13-b648-8f5c378dc08f
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.cidade
+  module:
+    - path
+id: taxonomy_term.cidade.path
+field_name: path
+entity_type: taxonomy_term
+bundle: cidade
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

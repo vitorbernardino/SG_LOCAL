@@ -1,0 +1,31 @@
+pamacademyform.formdemo:
+  path: "/pamacademydemo"
+  defaults:
+    _form: '\Drupal\pamacademyform\Form\PAMAcademyForm'
+    _title: "Form Demo"
+  requirements:
+    _permission: "view pamacademyform"
+
+pamacademyform.admin_settings:
+  path: /admin/config/content/pam-academy-form
+  defaults:
+    _form: \Drupal\pamacademyform\Form\PAMAcademyFormSettings
+    _title: PAM Academy Form Settings
+  requirements:
+    _permission: administer pamacademyform
+
+pamacademyform.reports:
+  path: "/admin/reports/pam-academy"
+  defaults:
+    _controller: '\Drupal\pamacademyform\Controller\ReportController::report'
+    _title: PAM Academy Form Subscriptions
+  requirements:
+    _permission: administer pamacademyform
+
+pamacademyform.excel_report:
+  path: "/pamacademyform/report/excel"
+  defaults:
+    _controller: '\Drupal\pamacademyform\Controller\ReportController::generateExcelReport'
+    _title: "Download PAM Academy Report"
+  requirements:
+    _permission: "access content"

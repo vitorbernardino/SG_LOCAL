@@ -1,0 +1,55 @@
+uuid: e27be41b-642e-48d4-8eaa-e7d1c4bc0b5c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.menu_link_content.main.field_icone
+    - field.field.menu_link_content.main.field_layout_dos_cards
+    - field.field.menu_link_content.main.field_mostrar_destaques
+    - system.menu.main
+  module:
+    - field_group
+    - link
+third_party_settings:
+  field_group:
+    group_destaques:
+      children:
+        - field_mostrar_destaques
+        - field_layout_dos_cards
+      label: Destaques
+      region: hidden
+      parent_name: ''
+      weight: 2
+      format_type: fieldset
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        description: ''
+        required_fields: true
+id: menu_link_content.main.default
+targetEntityType: menu_link_content
+bundle: main
+mode: default
+content:
+  field_icone:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  field_layout_dos_cards: true
+  field_mostrar_destaques: true
+  langcode: true
+  view_mode: true

@@ -1,0 +1,28 @@
+uuid: a1afdfc1-9032-4030-bee5-07215daf8d92
+langcode: pt-br
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:896ce699-3aed-4f97-b395-942b924f6ca8'
+  module:
+    - block_content
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_destaquedelocalizacoes
+theme: saintgobanpam
+region: content
+weight: -2
+provider: null
+plugin: 'block_content:896ce699-3aed-4f97-b395-942b924f6ca8'
+settings:
+  id: 'block_content:896ce699-3aed-4f97-b395-942b924f6ca8'
+  label: 'Destaque de Localizações'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /onde-encontrar

@@ -1,0 +1,20 @@
+uuid: 349a7b66-11df-4fa3-b660-f39f278a34b2
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - entity_reference_revisions
+    - paragraphs
+id: paragraph.field_step_list
+field_name: field_step_list
+entity_type: paragraph
+type: entity_reference_revisions
+settings:
+  target_type: paragraph
+module: entity_reference_revisions
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

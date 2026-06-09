@@ -1,0 +1,187 @@
+// $gap: 0.5rem;
+
+// .input-box {
+//   display: flex;
+//   align-items: center;
+//   padding: 10px 14px;
+//   border: 0;
+//   gap: 14px;
+//   border-radius: 8px;
+//   background: white;
+//   box-shadow: 0px 1px 18px 0px rgba(44, 58, 66, 0.1);
+// }
+
+// .page--cases {
+//   .page-header {
+//     .text {
+//       @media screen and (max-width: $screen-sm-min) {
+//         display: none;
+//       }
+//     }
+//   }
+//   [class*="cases-item"] {
+//     .inner {
+//       @extend .content-card;
+//     }
+//   }
+//   .paragraph--type--page-header {
+//     & > [class*="container"] {
+//       padding-bottom: calc(48px + 100px);
+//     }
+//   }
+//   .block-eeffba87-1b2c-47ff-a66d-64c94ad2f0c0 {
+//     z-index: 10;
+//     position: relative;
+//     padding: 58px 15px;
+//     @media screen and (max-width: $screen-sm-min) {
+//       padding-top: 0;
+//     }
+//     margin-top: -130px;
+//     @media screen and (min-width: $screen-md-min) {
+//       margin-top: -155px;
+//     }
+//     > [class*="container"] {
+//       padding-top: 0;
+//       padding-bottom: 0;
+//       [id*="views-exposed-form"] {
+//         margin-bottom: 160px;
+//         .view-counter {
+//           @media screen and (min-width: $screen-md-min) {
+//             @include toRem(font-size, 20);
+//           }
+//         }
+//         .inner {
+//           position: relative;
+//           background-color: white;
+//           box-shadow: 0px 1px 18px 0px rgba(44, 58, 66, 0.1);
+//           padding: 28px;
+//           border-radius: 12px;
+//           gap: 8px;
+//           @media screen and (min-width: $screen-md-min) {
+//             gap: $gap;
+//           }
+//           legend {
+//             display: none;
+//           }
+//           .form-item {
+//             margin: 0 !important;
+//             padding: 0;
+//           }
+//           .js-form-item-field-segmentos-target-id,
+//           .form-item-keys {
+//             flex: 0 0 auto;
+//             @media screen and (min-width: $screen-md-min) {
+//               flex: 1;
+//             }
+//           }
+//           #edit-field-tipo-de-case-target-id--wrapper {
+//             flex: 0 0 auto;
+//             width: 100%;
+//           }
+//           .btn {
+//             min-width: 221px;
+//             padding: 11px 17px;
+//           }
+//           .select-wrapper,
+//           .form-item-keys {
+//             @extend .input-box;
+//           }
+//           .select-wrapper {
+//             padding: 12px 17px;
+//           }
+//           .form-item-field-categoria-target-id {
+//             flex: 0 0 100%;
+//             @media screen and (min-width: $screen-md-min) {
+//               flex: 1;
+//             }
+//             gap: 8px;
+//           }
+//           .form-item-keys {
+//             display: flex;
+//             align-items: center;
+//             flex: 1;
+//             flex-flow: row wrap;
+//             padding: 10px 17px;
+//             input {
+//               border: 0;
+//               @extend .flex-fill;
+//               font-style: italic;
+//             }
+//           }
+//           .form-radios {
+//             ul {
+//               display: flex;
+//               flex-flow: row wrap;
+//               gap: $gap;
+//               > li {
+//                 flex: 1;
+//                 .form-item {
+//                   &.js-form-type-radio {
+//                     @extend .custom-radio;
+//                     input {
+//                       background-color: transparent;
+//                       border: 0;
+//                       outline: none;
+//                       box-shadow: none;
+//                       & + label {
+//                         @extend .btn;
+//                         @extend .secondary;
+//                         justify-content: center !important;
+//                         align-items: center !important;
+//                         text-align: center !important;
+//                         padding: 8px 16px !important;
+//                         @include toRem(font-size, 14);
+//                         min-width: unset;
+//                         white-space: nowrap;
+//                       }
+//                       &:checked + label {
+//                         @extend .btn;
+//                         @extend .secondary;
+//                         @extend .variation;
+//                         min-width: unset;
+//                         @include toRem(font-size, 14);
+//                       }
+//                     }
+//                   }
+//                 }
+//               }
+//             }
+//           }
+//           .js-form-item-field-segmentos-target-id {
+//             gap: $gap;
+//           }
+//           div#edit-sort-bef-combine {
+//             background: transparent;
+//             gap: 8px;
+//             border: 0;
+//             position: absolute;
+//             top: 100%;
+//             left: 0;
+//             padding-top: 58px;
+//             .select {
+//               @extend .input-box;
+//             }
+//             @media screen and (max-width: $screen-md-min) {
+//               top: 130px;
+//               padding-top: 40px;
+//               border-top: 2px #e6e7e8 solid;
+//               border-radius: initial;
+//               .view-counter {
+//                 & + * {
+//                   width: 159px;
+//                   flex: 0 0 auto;
+//                   select {
+//                     overflow: hidden;
+//                     text-overflow: ellipsis;
+//                     white-space: nowrap;
+//                     padding-right: 30px !important;
+//                   }
+//                 }
+//               }
+//             }
+//           }
+//         }
+//       }
+//     }
+//   }
+// }

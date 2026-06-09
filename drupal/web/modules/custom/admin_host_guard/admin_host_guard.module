@@ -1,0 +1,12 @@
+<?php
+
+use Drupal\admin_host_guard\AdminHostResolver;
+use Symfony\Component\HttpFoundation\Request;
+
+function admin_host_guard_page_attachments_alter(array &$attachments): void {
+  $request = \Drupal::request();
+  if (!$request instanceof Request) {
+    return;
+  }
+  \Drupal::service('admin_host_guard.resolver')->rewritePageAttachments($attachments, $request);
+}

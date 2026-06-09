@@ -1,0 +1,30 @@
+{#
+    /**
+     * @file
+     * Default theme implementation for a single field in a view.
+     *
+     * Available variables:
+     * - view: The view that the field belongs to.
+     * - field: The field handler that can process the input.
+     * - row: The raw result of the database query that generated this field.
+     * - output: The processed output that will normally be used.
+     *
+     * When fetching output from the row this construct should be used:
+     * data = row[field.field_alias]
+     *
+     * The above will guarantee that you'll always get the correct data, regardless
+     * of any changes in the aliasing that might happen if the view is modified.
+     *
+     * @see template_preprocess_views_view_field()
+     *
+     * @ingroup themeable
+     */
+    #}
+
+    <span class="read-more d-flex align-items-center">
+        {{ output -}}
+        <svg width="12" height="10" viewBox="0 0 12 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8.8656 4.5983H10.1598L9.20177 3.72817L6.61217 1.37617L6.61193 1.37596C6.57228 1.33999 6.54025 1.29644 6.51774 1.24786C6.49524 1.19929 6.48271 1.14669 6.4809 1.09319C6.47909 1.0397 6.48804 0.986375 6.50722 0.936393C6.5264 0.886413 6.55541 0.840791 6.59254 0.802231L6.23663 0.459502L6.59255 0.80223C6.62968 0.76367 6.67417 0.732955 6.72339 0.711907C6.77261 0.690857 6.82556 0.679902 6.87909 0.679691C6.93262 0.679479 6.98565 0.690015 7.03504 0.710673C7.08442 0.731333 7.12916 0.761695 7.1666 0.799959L7.17498 0.808534L7.18377 0.816697L11.3797 4.7129C11.4171 4.74968 11.447 4.79349 11.4676 4.84183C11.4886 4.89132 11.4994 4.94453 11.4994 4.9983C11.4994 5.05206 11.4886 5.10528 11.4676 5.15477C11.447 5.20311 11.4171 5.24692 11.3797 5.2837L7.18377 9.1799L7.17498 9.18807L7.16659 9.19664C7.12916 9.2349 7.08442 9.26527 7.03504 9.28593C6.98565 9.30659 6.93262 9.31712 6.87909 9.31691C6.82556 9.3167 6.77261 9.30574 6.72339 9.28469C6.67417 9.26364 6.62968 9.23293 6.59255 9.19437C6.55541 9.15581 6.5264 9.11019 6.50722 9.06021C6.48804 9.01023 6.47909 8.9569 6.4809 8.9034C6.48271 8.8499 6.49524 8.79731 6.51774 8.74874C6.54025 8.70016 6.57228 8.65661 6.61193 8.62064L6.61216 8.62042L9.20177 6.26842L10.1598 5.3983H8.8656H0.9C0.793914 5.3983 0.692172 5.35616 0.617157 5.28114C0.542143 5.20613 0.5 5.10439 0.5 4.9983C0.5 4.89221 0.542142 4.79047 0.617157 4.71546C0.692172 4.64044 0.793914 4.5983 0.9 4.5983H8.8656Z" />
+        </svg>
+    </span>
+</div>

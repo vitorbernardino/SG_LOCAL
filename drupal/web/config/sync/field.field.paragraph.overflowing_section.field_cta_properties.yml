@@ -1,0 +1,19 @@
+uuid: 83135a3c-ffd4-4cfd-9aa4-82b7cb929073
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_cta_properties
+    - paragraphs.paragraphs_type.overflowing_section
+id: paragraph.overflowing_section.field_cta_properties
+field_name: field_cta_properties
+entity_type: paragraph
+bundle: overflowing_section
+label: 'Cta Properties'
+description: 'Add tag properties separated by commas e.g.: ( target="_blank", data-example="sample" )'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

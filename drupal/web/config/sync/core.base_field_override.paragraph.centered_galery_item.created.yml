@@ -1,0 +1,18 @@
+uuid: 2dc488a5-ce42-4cac-86c1-3d1c5abbc967
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.centered_galery_item
+id: paragraph.centered_galery_item.created
+field_name: created
+entity_type: paragraph
+bundle: centered_galery_item
+label: 'Escrito em'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

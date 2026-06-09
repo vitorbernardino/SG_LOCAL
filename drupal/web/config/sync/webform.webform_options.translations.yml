@@ -1,0 +1,14 @@
+uuid: dab7d0e5-a576-4bc8-9a03-2480fb9a4067
+langcode: pt-br
+status: true
+dependencies:
+  enforced:
+    module:
+      - webform
+_core:
+  default_config_hash: Mb_L3vE-0IBZH5s2rjpk2LNn0QHClQP9AARQdCmVLt4
+id: translations
+label: Traduções
+category: Idioma
+likert: false
+options: ''

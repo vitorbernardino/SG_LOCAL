@@ -1,0 +1,20 @@
+uuid: 9052151f-5fbe-4d8d-a3a5-6a52610085f6
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.testimonials
+  module:
+    - path
+id: node.testimonials.path
+field_name: path
+entity_type: node
+bundle: testimonials
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

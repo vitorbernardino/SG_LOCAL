@@ -1,0 +1,39 @@
+uuid: a82b1a93-6d83-40bc-9fea-c4bf183ac78b
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.tipo_localizacao.field_cor
+    - field.field.taxonomy_term.tipo_localizacao.field_cor_do_texto
+    - taxonomy.vocabulary.tipo_localizacao
+  module:
+    - color_pickr
+    - text
+id: taxonomy_term.tipo_localizacao.default
+targetEntityType: taxonomy_term
+bundle: tipo_localizacao
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_cor:
+    type: color_pickr_circle
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_cor_do_texto:
+    type: color_pickr_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  langcode: true

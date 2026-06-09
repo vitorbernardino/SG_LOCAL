@@ -1,0 +1,24 @@
+uuid: b45b42dd-fd6e-41af-abc1-7fbcd2475a63
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.modulos_pam_academia
+  module:
+    - text
+id: node.modulos_pam_academia.body
+field_name: body
+entity_type: node
+bundle: modulos_pam_academia
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

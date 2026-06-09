@@ -1,0 +1,19 @@
+uuid: a4854d7d-ba16-41ab-a208-67b7192c6d23
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_tema_pam_title
+    - paragraphs.paragraphs_type.temas_modulo_pam_item
+id: paragraph.temas_modulo_pam_item.field_tema_pam_title
+field_name: field_tema_pam_title
+entity_type: paragraph
+bundle: temas_modulo_pam_item
+label: 'Tema Pam Title'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

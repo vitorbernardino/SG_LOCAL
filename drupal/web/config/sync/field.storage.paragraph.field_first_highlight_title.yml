@@ -1,0 +1,21 @@
+uuid: 6a07c241-615b-4fc5-9dcb-04883adf9efe
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_first_highlight_title
+field_name: field_first_highlight_title
+entity_type: paragraph
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

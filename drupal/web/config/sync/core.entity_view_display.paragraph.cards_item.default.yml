@@ -1,0 +1,45 @@
+uuid: 51f91c8b-9d24-4b2f-a2a8-1328a7f88593
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.cards_item.field_imagem
+    - field.field.paragraph.cards_item.field_texto
+    - field.field.paragraph.cards_item.field_titulo
+    - paragraphs.paragraphs_type.cards_item
+    - responsive_image.styles.wide
+  module:
+    - responsive_image
+    - text
+id: paragraph.cards_item.default
+targetEntityType: paragraph
+bundle: cards_item
+mode: default
+content:
+  field_imagem:
+    type: responsive_image
+    label: hidden
+    settings:
+      responsive_image_style: wide
+      image_link: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_texto:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_titulo:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

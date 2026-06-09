@@ -1,0 +1,22 @@
+uuid: 1f0fff97-4414-4abe-9464-7f232a62dc9d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.single_card_panel_block
+id: paragraph.single_card_panel_block.status
+field_name: status
+entity_type: paragraph
+bundle: single_card_panel_block
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

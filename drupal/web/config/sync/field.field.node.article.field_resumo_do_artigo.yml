@@ -1,0 +1,19 @@
+uuid: 160758bb-7a59-441a-823e-e3feb8f9d81c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_resumo_do_artigo
+    - node.type.article
+id: node.article.field_resumo_do_artigo
+field_name: field_resumo_do_artigo
+entity_type: node
+bundle: article
+label: 'Resumo do Artigo'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

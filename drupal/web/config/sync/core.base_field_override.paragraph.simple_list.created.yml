@@ -1,0 +1,18 @@
+uuid: ebce8ffb-67e9-4ab8-93ad-e380e790d51f
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.simple_list
+id: paragraph.simple_list.created
+field_name: created
+entity_type: paragraph
+bundle: simple_list
+label: 'Escrito em'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

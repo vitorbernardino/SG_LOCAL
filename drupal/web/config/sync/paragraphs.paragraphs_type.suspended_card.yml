@@ -1,0 +1,10 @@
+uuid: 5d815aa6-e22e-43e9-982b-c119fbdad832
+langcode: pt-br
+status: true
+dependencies: {  }
+id: suspended_card
+label: 'Suspended Card'
+icon_uuid: null
+icon_default: null
+description: 'Adds suspended cards that float above the bottom of the previous section'
+behavior_plugins: {  }

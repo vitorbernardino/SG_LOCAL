@@ -1,0 +1,18 @@
+uuid: 83f5293f-7c6c-4550-af37-1ea4db2963f0
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.servicos
+id: node.servicos.changed
+field_name: changed
+entity_type: node
+bundle: servicos
+label: Alterado
+description: 'A hora em que node foi editado pela última vez.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

@@ -1,0 +1,110 @@
+uuid: b2c4c16d-d439-4552-84e9-cb60cb05d1ff
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.temas_modulo_pam.field_background
+    - field.field.paragraph.temas_modulo_pam.field_bottom_space
+    - field.field.paragraph.temas_modulo_pam.field_full_background
+    - field.field.paragraph.temas_modulo_pam.field_mobile_bottom_space
+    - field.field.paragraph.temas_modulo_pam.field_mobile_upper_space
+    - field.field.paragraph.temas_modulo_pam.field_modulos_pam_item
+    - field.field.paragraph.temas_modulo_pam.field_section_id
+    - field.field.paragraph.temas_modulo_pam.field_section_title
+    - field.field.paragraph.temas_modulo_pam.field_small_icons
+    - field.field.paragraph.temas_modulo_pam.field_upper_space
+    - paragraphs.paragraphs_type.temas_modulo_pam
+  module:
+    - entity_reference_revisions
+id: paragraph.temas_modulo_pam.default
+targetEntityType: paragraph
+bundle: temas_modulo_pam
+mode: default
+content:
+  field_background:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_bottom_space:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_full_background:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_mobile_bottom_space:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  field_mobile_upper_space:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_modulos_pam_item:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_section_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_small_icons:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 13
+    region: content
+  field_upper_space:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 10
+    region: content
+hidden: {  }

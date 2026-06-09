@@ -1,0 +1,23 @@
+uuid: dc24b914-0dc6-46b0-b460-74fe48e097a8
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.article
+  module:
+    - node
+id: artigos
+label: Artigos
+type: 'canonical_entities:node'
+pattern: '/artigos/[node:title]'
+selection_criteria:
+  472009b0-03bc-4b9e-ada8-acf8d9838465:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      article: article
+selection_logic: and
+weight: -5
+relationships: {  }

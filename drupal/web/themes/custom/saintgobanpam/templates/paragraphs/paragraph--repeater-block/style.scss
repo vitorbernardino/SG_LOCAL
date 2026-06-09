@@ -1,0 +1,124 @@
+.paragraph--type--repeater-block {
+    background-color: #232F3C;
+    > [class*="container"] {
+        padding-top: 89px;
+        padding-bottom: 89px;
+        display: flex;
+        flex-flow: column;
+        @media screen and (min-width: $screen-md-min) {
+            padding-top: 126px;
+            padding-bottom: 126px;
+            flex-flow: row wrap;
+            align-items: center;
+        }
+        gap: 0 19px;
+        .section-title {
+            color: white;
+            @media screen and (min-width: $screen-md-min) {
+                width: 366px;
+            }
+            flex: 0 0 auto;
+            &::after {
+                background-color: white;
+            }
+        }
+        .items {
+            overflow: hidden;
+            overflow-x: auto;
+            margin: 0 -12px;
+            @media screen and (min-width: $screen-md-min) {
+                gap: 0 200px;
+                margin: 0 auto;
+            }
+            padding-bottom: 24px;
+
+            &::-webkit-scrollbar {
+                height: 10px;
+            }
+
+            &::-webkit-scrollbar-track {
+                background-color: #e4e4e4;
+                border-radius: 100px;
+                height: 10px;
+                margin-left: 20px;
+                margin-right: 20px;
+            }
+
+            &::-webkit-scrollbar-thumb {
+                border-radius: 100px;
+                background-image: linear-gradient(180deg, color(primary, base) 0%, color(primary, base) 100%);
+                height: 10px;
+            }
+
+            .item {
+                &[data-type="testimonials"] {
+                    padding-bottom: calc(90px + 24px);
+                    @media screen and (min-width: $screen-md-min) {
+                        padding-bottom: 24px;
+                    }
+                    .inner {
+                        position: relative;
+                        > div {
+                            position: absolute;
+                            width: calc(100% - 48px);
+                            right: 0;
+                            left: 24px;
+                            overflow: auto;
+                            height: 160px;
+                            top: calc(100% - 48px);
+                            * {
+                                position: relative;
+                                z-index: 2;
+                                &.thumbnail {
+                                    position: absolute;
+                                    top: 0;
+                                    left: 0;
+                                    width: 100%;
+                                    height: 100%;
+                                    z-index: 1;
+                                    opacity: .1;
+                                    object-fit: cover;
+                                }
+                            }
+                            @media screen and (min-width: $screen-md-min) {
+                                left: initial;
+                                right: -182px;
+                                width: 273px;
+                                height: 206px;
+                                bottom: -24px;
+                                top: initial;
+                            }
+                            color: white;
+                            z-index: 2;
+                            background-color: color(secondary, base);
+                            padding: 28px 24px;
+                            border-radius: 12px;
+                            gap: 8px;
+                            .title {
+                                @include toRem(font-size, 20);
+                            }
+                            .text {
+                                @include toRem(font-size, 14);
+                            }
+                        }
+                        .yu2fvl {
+                            z-index: 1;
+                            height: 256px;
+                            width: 100vw;
+                            @media screen and (min-width: $screen-md-min) {
+                                height: 341px;
+                                width: 560px;
+                            }
+                            img {
+                                border-radius: 0;
+                                @media screen and (min-width: $screen-md-min) {
+                                    border-radius: 12px;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

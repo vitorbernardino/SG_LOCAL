@@ -1,0 +1,66 @@
+<?php
+
+use Drupal\Core\Form\FormStateInterface;
+use Drupal\Core\Entity\ContentEntityInterface;
+use Drupal\field\Entity\FieldStorageConfig;
+use Drupal\node\Entity\Node;
+
+/**
+ * @file
+ * Functions to support theming in the SASS Starterkit subtheme.
+ */
+function saintgobanpamtwigextensions_preprocess_page(&$variables)
+{
+    $variables['#attached']['library'][] = 'saintgobanpamtwigextensions/admin';
+}
+
+function field_link_de_menu_allowed_values_function(FieldStorageConfig $definition, ContentEntityInterface $entity = NULL, $cacheable)
+{
+    $tree = \Drupal::menuTree()->load('main', new \Drupal\Core\Menu\MenuTreeParameters());
+
+    $options = [];
+
+    foreach ($tree as $key => $item) {
+        if($item->link->getDerivativeId()) {
+            $entity = \Drupal::entityTypeManager()->getStorage('menu_link_content')->loadByProperties(array('uuid' => $item->link->getDerivativeId()));
+            $entity = reset($entity);
+            $options[$key] = $entity->getTitle();
+        }
+    }
+
+    return $options;
+}
+
+function field_tipo_de_conteudo_allowed_values_function(FieldStorageConfig $definition, ContentEntityInterface $entity = NULL, $cacheable)
+{
+    $options = [];
+    $types = \Drupal::entityTypeManager()->getStorage('node_type')->loadMultiple();
+
+    foreach ($types as $key => $item) {
+        $options[$key] = $item->get("name");
+    }
+
+    return $options;
+}
+
+
+function saintgobanpamtwigextensions_form_alter(&$form, FormStateInterface $form_state, $form_id)
+{
+    switch ($form_id) {
+        case 'node_destaques_form':
+            $field_link_de_menu = FieldStorageConfig::loadByName('node', 'field_link_de_menu');
+            $field_link_de_menu->setSetting('allowed_values_function', 'field_link_de_menu_allowed_values_function');
+            $field_link_de_menu->save();
+            break;
+        case 'block_content_bloco_carousel_edit_form':
+        case 'block_content_bloco_carousel_form':
+            $field_tipo_de_conteudo = FieldStorageConfig::loadByName('block_content', 'field_tipo_de_conteudo');
+            $field_tipo_de_conteudo->setSetting('allowed_values_function', 'field_tipo_de_conteudo_allowed_values_function');
+            $field_tipo_de_conteudo->save();
+            break;
+        default:
+            # code...
+            break;
+    }
+
+}

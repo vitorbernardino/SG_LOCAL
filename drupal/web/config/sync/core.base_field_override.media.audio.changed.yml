@@ -1,0 +1,18 @@
+uuid: 8c4d4466-7198-4866-9e31-df77409c7c6d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - media.type.audio
+id: media.audio.changed
+field_name: changed
+entity_type: media
+bundle: audio
+label: Alterado
+description: 'A hora que o item de mídia foi editado pela última vez.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

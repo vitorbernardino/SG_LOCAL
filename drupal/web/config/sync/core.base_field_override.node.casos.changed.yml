@@ -1,0 +1,18 @@
+uuid: 39505c98-52e7-485a-8b89-5b03720aa27c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.casos
+id: node.casos.changed
+field_name: changed
+entity_type: node
+bundle: casos
+label: Alterado
+description: 'A hora em que node foi editado pela última vez.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

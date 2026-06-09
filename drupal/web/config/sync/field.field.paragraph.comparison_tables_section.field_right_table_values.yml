@@ -1,0 +1,21 @@
+uuid: 8d011ae6-308b-46c6-b284-c44b06016532
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_right_table_values
+    - paragraphs.paragraphs_type.comparison_tables_section
+  module:
+    - key_value_field
+id: paragraph.comparison_tables_section.field_right_table_values
+field_name: field_right_table_values
+entity_type: paragraph
+bundle: comparison_tables_section
+label: 'Right Table Values'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: key_value_field

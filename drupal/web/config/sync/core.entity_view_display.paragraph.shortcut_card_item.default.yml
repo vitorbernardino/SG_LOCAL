@@ -1,0 +1,46 @@
+uuid: cd2e4b9f-b6b3-456b-bf5a-f2f98f1129aa
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.shortcut_card_item.field_box_cta
+    - field.field.paragraph.shortcut_card_item.field_icone_cta
+    - field.field.paragraph.shortcut_card_item.field_is_donwload_buttom
+    - paragraphs.paragraphs_type.shortcut_card_item
+  module:
+    - link
+id: paragraph.shortcut_card_item.default
+targetEntityType: paragraph
+bundle: shortcut_card_item
+mode: default
+content:
+  field_box_cta:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_icone_cta:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_is_donwload_buttom:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 7
+    region: content
+hidden: {  }

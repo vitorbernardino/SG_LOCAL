@@ -1,0 +1,8 @@
+uuid: 967f770f-452e-4205-9da7-c884b3517769
+langcode: es
+status: true
+dependencies: {  }
+id: footer-es
+label: 'Rodapé Argentina'
+description: ''
+locked: false

@@ -1,0 +1,22 @@
+uuid: a74473b2-9e3d-4de1-89dc-2395792fa0aa
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.tipo_de_download_ar
+id: taxonomy_term.tipo_de_download_ar.status
+field_name: status
+entity_type: taxonomy_term
+bundle: tipo_de_download_ar
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

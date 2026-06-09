@@ -1,0 +1,22 @@
+uuid: 85cdd0e3-0132-4a1c-b45b-feab81580e26
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.overflowing_section
+id: paragraph.overflowing_section.status
+field_name: status
+entity_type: paragraph
+bundle: overflowing_section
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

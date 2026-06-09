@@ -1,0 +1,185 @@
+.paragraph--type--pam-module-detail {
+  background-image: url("../img/pam-module-bg.png"),
+    linear-gradient(180deg, #efefef -2.14%, rgba(239, 239, 239, 0) 32.03%);
+  background-repeat: no-repeat;
+  background-size: 90%, 100%;
+  background-position: right 80%, center;
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    background-repeat: no-repeat;
+    background-position: right 300px;
+  }
+
+  &__row {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  &__column {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    flex: 1;
+    width: 100%;
+
+    @media (max-width: 768px) {
+      &.mobile-order-one {
+        order: 1;
+      }
+
+      &.mobile-order-two {
+        order: 2;
+      }
+
+      min-width: 100%;
+    }
+
+    .m-calendar {
+      top: 0 !important;
+
+      @media (max-width: 768px) {
+        table tr {
+          display: table-row;
+        }
+      }
+    }
+  }
+
+  &__title {
+    position: relative;
+    font-family: "Ubuntu" !important;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 44px;
+    text-align: left;
+    color: #4b5d6f;
+    margin-bottom: 62px;
+
+    &::after {
+      display: flex;
+      content: "";
+      width: 24px;
+      height: 3px;
+      background-color: #4b5d6f;
+      bottom: -4px;
+      left: 0;
+    }
+  }
+
+  &__subtitle {
+    font-family: "Ubuntu" !important;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 36px;
+    text-align: left;
+    color: #4b5d6f;
+    margin-bottom: 32px;
+  }
+
+  &__dates {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    font-family: "Roboto" !important;
+    font-size: 19.66px;
+    font-weight: 400;
+    line-height: 31.46px;
+    text-align: left;
+    color: #424242;
+
+    svg {
+      margin-right: 12px;
+    }
+
+    &:last-of-type {
+      margin-bottom: 32px;
+    }
+
+    @media (max-width: 768px) {
+      font-weight: 500;
+    }
+  }
+
+  &__content-name {
+    font-family: "Ubuntu" !important;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    text-align: left;
+    color: #565656;
+  }
+
+  &__speaker-title {
+    //styleName: Heading/H6 Bold;
+    font-family: "Ubuntu" !important;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    text-align: left;
+    color: #6c6c6c;
+    margin-bottom: 5px;
+  }
+
+  &__speaker-name {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    font-family: "Roboto" !important;
+    font-size: 19.66px;
+    font-weight: 400;
+    line-height: 31.46px;
+    text-align: left;
+    color: #4b5d6f;
+    margin-bottom: 16px;
+
+    svg {
+      width: 24px;
+      height: 24px;
+      margin-right: 11px;
+    }
+  }
+
+  &__text {
+    font-family: "Roboto" !important;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    color: #424242;
+    margin-bottom: 50px;
+  }
+
+  &__content > * {
+    font-family: "Roboto" !important;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    color: #424242;
+  }
+
+  &__subscribe {
+    font-family: "Ubuntu";
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+    text-align: center;
+    color: #fff;
+    background-color: #e14705;
+    min-width: 236px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+  }
+
+  &__cta {
+    margin-top: 48px;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+}

@@ -1,0 +1,18 @@
+uuid: 5324b5f5-93d4-4f79-a45d-233c72201f6b
+langcode: es
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - menu-principal-es
+    parent: 'menu-principal-es:'
+name: Artículos
+type: articulos
+description: 'Utilice <em>artículos</em> para contenidos temporales como noticias, comunicados de prensa y entradas de blog.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

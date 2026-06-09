@@ -1,0 +1,20 @@
+uuid: 6e4a5e9a-725c-4158-bf98-58faa5a37108
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.modulos_pam_academia
+id: node.modulos_pam_academia.menu_link
+field_name: menu_link
+entity_type: node
+bundle: modulos_pam_academia
+label: 'Link de menu'
+description: 'Link de menu computado para o node (disponível apenas durante a gravação do node).'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

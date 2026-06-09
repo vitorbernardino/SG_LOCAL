@@ -1,0 +1,8 @@
+active: FALSE
+theme_to_watch: seven
+scss_directory: scss
+css_directory: css
+output_formatting: 'expanded'
+source_maps: TRUE
+additional_import_paths: ''
+additional_paths_to_watch: ''

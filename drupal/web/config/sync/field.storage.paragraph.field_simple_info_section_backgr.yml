@@ -1,0 +1,20 @@
+uuid: d49d22f0-634b-48f0-b3be-748a8cd2c890
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - media
+    - paragraphs
+id: paragraph.field_simple_info_section_backgr
+field_name: field_simple_info_section_backgr
+entity_type: paragraph
+type: entity_reference
+settings:
+  target_type: media
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

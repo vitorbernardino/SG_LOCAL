@@ -1,0 +1,21 @@
+uuid: aec28a96-8f6a-48af-a55f-1de39a99fef6
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_carousel_center_mode
+    - paragraphs.paragraphs_type.carousel_block
+id: paragraph.carousel_block.field_carousel_center_mode
+field_name: field_carousel_center_mode
+entity_type: paragraph
+bundle: carousel_block
+label: 'Center Mode'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

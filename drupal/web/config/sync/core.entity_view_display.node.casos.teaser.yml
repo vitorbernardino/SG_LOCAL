@@ -1,0 +1,36 @@
+uuid: eefb1487-645d-4af0-bed1-4e2b45124ef3
+langcode: es
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.casos.body
+    - node.type.casos
+  module:
+    - text
+    - user
+id: node.casos.teaser
+targetEntityType: node
+bundle: casos
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+  sharing_buttons:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true

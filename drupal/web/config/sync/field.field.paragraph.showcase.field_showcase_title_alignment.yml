@@ -1,0 +1,23 @@
+uuid: 5dfdb51c-7bc9-4fdf-873e-0de92f882a39
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_showcase_title_alignment
+    - paragraphs.paragraphs_type.showcase
+  module:
+    - options
+id: paragraph.showcase.field_showcase_title_alignment
+field_name: field_showcase_title_alignment
+entity_type: paragraph
+bundle: showcase
+label: 'Showcase Title Alignment'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings: {  }
+field_type: list_integer

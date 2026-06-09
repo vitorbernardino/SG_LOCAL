@@ -1,0 +1,386 @@
+<section class="pim-virtual-page__header">
+  <div class="pim-virtual-page__cover" >
+  </div>
+  <div class="container">
+    <ul class="pim-virtual-page__breadcrumbs">
+      <li>
+        Produtos
+        <svg width="7" height="12" viewBox="0 0 7 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M1 1L6 6L1 11" stroke="#E14705" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </li>
+      <li>
+        Tubos
+      </li>
+    </ul>
+    <div class="pim-virtual-page__header--content">
+      <div class="pim-virtual-page__slider">
+        <div class="pim-virtual-page__slider--spotlight">
+            <img loading="lazy" id="destaque" src="{{ string['images'][0]['file_url']  }}" />
+        </div>
+        <ul class="pim-virtual-page__slider--nav">
+          {% set countNav = 0 %}
+          {% for item in string['images'] %}
+            <li class="pim-virtual-page__slider--navitem {{countNav == 0 ? 'active' : ''}}" data-id="{{countNav}}" data-url="{{ item['file_url'] }}"></li>
+            {% set countNav =  countNav + 1 %}
+          {% endfor %}
+        </ul>
+        <div class="pim-virtual-page__slider--controller">
+          {% set countItem = 0 %}
+          {% for item in string['images'] %}
+            <div class="pim-virtual-page__slider--controlleritem {{countItem == 0 ? 'active' : ''}}" data-id="{{countItem}}" data-url="{{ item['file_url'] }}">
+              <img loading="lazy" src="{{ item['file_url']  }}" />
+            </div>
+            {% set countItem =  countItem + 1 %}
+          {% endfor %}
+        </div>
+      </div>
+      <div class="pim-virtual-page__header--text">
+        <h1 class="pim-virtual-page__header--title">
+          {{string['display_name']}}
+        </h1>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="pim-virtual-page__first-info">
+  <div class="container pim-virtual-page__content">
+    <div class="pim-virtual-page__content--halfsize">
+      <p>
+        {{string['description']}}
+      </p>
+      <ul class="pim-virtual-page__content--types">
+        {% for segments in string['product_segments'] %}
+          <li>
+            {{ include("@pimvirtualpage/templates/_card--icons.html.twig", { 'icon': segments.id, 'color': '#E14705' }) }}
+            {{segments.name}}
+          </li>
+        {% endfor %}
+      </ul>
+      {% if string['internal_coating'] or string['outer_coating'] or string['special_coating'] %}
+        <div class="pim-virtual-page__tabbed" data-id="material">
+          <ul class="pim-virtual-page__tabbed--nav">
+            <li class="pim-virtual-page__tabbed--nav-item active" data-nav="Revestimento">Revestimento</li>
+            {% if string['characteristic'] %}
+              <li class="pim-virtual-page__tabbed--nav-item" data-nav="Caracteristica">Caracteristica</li>
+            {% endif %}
+            {% if string['characteristic'] %}
+              <li class="pim-virtual-page__tabbed--nav-item" data-nav="Material">Material</li>
+            {% endif %}
+          </ul>
+          <div class="pim-virtual-page__tabbed--content">
+            <div class="pim-virtual-page__tabbed--content-item active" data-body="Revestimento">
+              {% if string['internal_coating'] %}
+                <strong>Revestimento Interno:</strong><br />
+                {{string['internal_coating']}}
+                <br />
+                <br />
+              {% endif %}
+              {% if string['outer_coating'] %}
+                <strong>Revestimento Externo:</strong><br />
+                {{string['outer_coating']}}
+                <br />
+                <br />
+              {% endif %}
+              {% if string['special_coating'] %}
+                <strong>Revestimeno Especial:</strong><br />
+                {{string['special_coating']}}
+                <br />
+                <br />
+              {% endif %}
+            </div>
+            {% if string['characteristic'] %}
+              <div class="pim-virtual-page__tabbed--content-item" data-body="Caracteristica">
+                {{string['characteristic']}}
+              </div>
+            {% endif %}
+            {% if string['material'] %}
+              <div class="pim-virtual-page__tabbed--content-item" data-body="Material">
+                {{string['material']}}
+              </div>
+            {% endif %}
+          </div>
+        </div>
+      {% endif %}
+      <div class="pim-virtual-page__actions">
+        {% set file = string['attachments']|filter(item => item.is_manual == 1) %}
+        {% if file|length > 0 %}
+          {% for item in file %}
+            <a class="pim-virtual-page__actions--one" href="{{item['file_url']}}" download="{{item['name']}}">
+              <svg width="14" height="18" viewBox="0 0 14 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M13.25 10.875V8.6875C13.25 7.94158 12.9537 7.22621 12.4262 6.69876C11.8988 6.17132 11.1834 5.875 10.4375 5.875H9.1875C8.93886 5.875 8.7004 5.77623 8.52459 5.60041C8.34877 5.4246 8.25 5.18614 8.25 4.9375V3.6875C8.25 2.94158 7.95368 2.22621 7.42624 1.69876C6.89879 1.17132 6.18342 0.875 5.4375 0.875H3.875M4.5 10.875L7 13.375M7 13.375L9.5 10.875M7 13.375V8.375M5.75 0.875H1.6875C1.17 0.875 0.75 1.295 0.75 1.8125V16.1875C0.75 16.705 1.17 17.125 1.6875 17.125H12.3125C12.83 17.125 13.25 16.705 13.25 16.1875V8.375C13.25 6.38588 12.4598 4.47822 11.0533 3.0717C9.64678 1.66518 7.73912 0.875 5.75 0.875Z" stroke="#E14705" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              Baixar ficha técnica
+            </a>
+          {% endfor %}
+        {% endif %}
+      <div>
+    </div>
+  </div>
+</section>
+<section class="pim-virtual-page__technical-info">
+  <div class="container">
+    <h1 class="pim-virtual-page__title">
+      Informações técnicas
+    </h1>
+     <div class="pim-virtual-page__tabbed" data-id="material">
+        <ul class="pim-virtual-page__tabbed--nav">
+          <li class="pim-virtual-page__tabbed--nav-item active" data-nav="Desenho">Desenho técnico</li>
+          {% if string['videos']|length > 0 %}
+            <li class="pim-virtual-page__tabbed--nav-item" data-nav="Instalação">Instalação</li>
+          {% endif %}
+          <li class="pim-virtual-page__tabbed--nav-item" data-nav="Downloads">Downloads</li>
+          {% if string['certification_title'] %}
+            <li class="pim-virtual-page__tabbed--nav-item"  data-nav="Certificados">Certificados</li>
+          {% endif %}
+          {% if string['approvals'] or string['approvals'] %}
+            <li class="pim-virtual-page__tabbed--nav-item" data-nav="normas">Aprovações e normas</li>
+          {% endif %}
+        </ul>
+        <div class="pim-virtual-page__tabbed--content">
+          <div class="pim-virtual-page__tabbed--content-item active" data-body="Desenho">
+            <div class="row">
+              <div class="col-12 col-md-5">
+                <img loading="lazy" class="pim-virtual-page__technical-drawn" src="{{string['technical_drawings'][0]['file_url']}}">
+              </div>
+              <div class="col-12 col-md-7">
+                {% set subtitles = string['technical_drawings'][0]['subtitles']|split(',') %}
+                {% if subtitles|length > 1  %}
+                  <p class="pim-virtual-page__text">
+                    {{string['technical_drawings'][0]['description']}}
+                  </p>
+                  <h3 class="pim-virtual-page__technical-list--title">Legenda:</h3>
+                  <ul class="pim-virtual-page__technical-list">
+                    {% for item in subtitles %}
+                      {% set legenda = item|split('-') %}
+                      <li>
+                        <span>{{legenda[0]}}</span> - {{legenda[1]}}
+                      </li>
+                    {% endfor %}
+                  </ul>
+                {% endif %}
+              </div>
+            </div>
+            <div class="row">
+              <div class="pim-virtual-page__technical-form">
+                <div class="pim-virtual-page__technical-form-group">
+                  <label class="pim-virtual-page__technical-form-label">
+                    Selecione um ou mais DN*
+                  </label>
+                  <select id="filterDN" class="form-select pim-virtual-page__technical-form-select" disabled>
+                    <option value="" selected="selected">DN</option>
+                  </select>
+                </div>
+                <div class="pim-virtual-page__technical-form-group">
+                  <label class="pim-virtual-page__technical-form-label">
+                    Selecione um ou mais DN2
+                  </label>
+                  <select id="filterDN2" class="form-select pim-virtual-page__technical-form-select" disabled>
+                    <option value="" selected="selected">DN2</option>
+                  </select>
+                </div>
+                <div class="pim-virtual-page__technical-form-group">
+                  <label class="pim-virtual-page__technical-form-label">
+                    Selecione um ou mais PN
+                  </label>
+                  <select id="filterPN" class="form-select pim-virtual-page__technical-form-select" disabled>
+                    <option value="" selected="selected">PN</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+            <div class="row">
+              <div class="pim-virtual-page__technical-data--wrapper">
+                {% for table in string['dimensions'] %}
+                  <table id="dataTable" class="pim-virtual-page__technical-data--table">
+                    <thead>
+                      {% if table['tableHeads']|length > 1 %}
+                        <tr>
+                          {% for col in table['tableHeads'] %}
+                            {% if col.Name|trim == 'DN' or col.Name|trim == 'DN2' or col.Name|trim == 'PN' %}
+                              <th colspan="{{col.Colspan}}" data-filter="{{col.Name}}">{{col.Name}}</th>
+                            {% else %}
+                              <th colspan="{{col.Colspan}}">{{col.Name}}</th>
+                            {% endif %}
+                          {% endfor %}
+                        </tr>
+                      {% endif %}
+                      {% if table['tableHeadsSecondRow']|length > 1 %}
+                        <tr>
+                          {% for col in table['tableHeadsSecondRow'] %}
+                            {% if col.Name|trim == 'DN' or col.Name|trim == 'DN2' or col.Name|trim == 'PN' %}
+                              <th colspan="{{col.Colspan}}" data-filter="{{col.Name}}">{{col.Name}}</th>
+                            {% else %}
+                              <th colspan="{{col.Colspan}}">{{col.Name}}</th>
+                            {% endif %}
+                          {% endfor %}
+                        </tr>
+                      {% endif %}
+                      <tr>
+                        {% for col in table['tableDimensions'] %}
+                          {% if col.AttributeUmName == "" %}
+                            {% if col.AttributeName|trim == 'DN' or col.AttributeName|trim == 'DN2' or col.AttributeName|trim == 'PN' %}
+                              <th rowspan="2" data-filter="{{col.AttributeName}}">
+                            {% else %}
+                              <th rowspan="2">
+                            {% endif %}
+                          {% else %}
+                            <th>
+                          {% endif %}
+                          {{col.AttributeName}}
+                          </th>
+                        {% endfor %}
+                      </tr>
+                      <tr>
+                        {% for col in table['tableDimensions'] %}
+                          {% if col.AttributeUmName != '' %}
+                            <th>
+                              {{col.AttributeUmName}}
+                            </th>
+                          {% endif %}
+                        {% endfor %}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {% for i in 0..table['tableDimension']['NumRows'] %}
+                        <tr>
+                          {% for col in table['tableDimensions'] %}
+                            {% for cel in col.tableDimensionCells %}
+                              {% if cel.NumRow == i %}
+                                {% if col.AttributeType == 4 %}
+                                  {% if cel.Value == "V" %}
+                                    <td>Verdadeiro</td>
+                                  {% else %}
+                                    <td>Falso</td>
+                                  {% endif %}
+                                {% else %}
+                                  <td data-type="{{cel.AttributeName}}">{{cel.Value}}</td>
+                                {% endif %}
+                              {% endif %}
+                            {% endfor %}
+                          {% endfor %}
+                        </tr>
+                      {% endfor %}
+                    </tbody>
+                  </table>
+                {% endfor %}
+              </div>
+            </div>
+          </div>
+          {% if string['videos']|length > 0 %}
+            {% set videoId = string['videos'][0]['video_url']|split('=') %}
+            <div class="pim-virtual-page__tabbed--content-item" data-body="Instalação">
+              <article class="pim-virtual-page__installation">
+                <div class="pim-virtual-page__installation--video">
+                  <iframe width="560" height="315" src="https://www.youtube.com/embed/{{videoId[1]}}?si=ZLE6UO6uFeOAAyYI&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <div class="pim-virtual-page__installation--info">
+                  <h1 class="pim-virtual-page__installation--info-title">
+                    {{string['videos'][0]['display_name']}}
+                  </h1>
+                  <p class="pim-virtual-page__installation--info-text">
+                    {{string['videos'][0]['description']}}
+                  </p>
+                  {% set manual = string['attachments']|filter(item => item.is_manual == 1) %}
+                  {% if manual|length > 0 %}
+                    {% for item in manual %}
+                      <a class="pim-virtual-page__installation--info-btn" href="{{item['file_url']}}" download>
+                        Baixar Manual Técnico
+                      </a>
+                    {% endfor %}
+                  {% endif %}
+                </div>
+              </article>
+            </div>
+          {% endif %}
+          <div class="pim-virtual-page__tabbed--content-item" data-body="Downloads">
+            <div class="row">
+              <div class="pim-virtual-page__technical-download--list">
+                {% set attachments = string['attachments'] %}
+                {% for item in  attachments %}
+                  <article class="pim-virtual-page__technical-download--card">
+                    <div class="pim-virtual-page__technical-download--card-cover">
+                      <img loading="lazy" src="https://placehold.co/92x132" />
+                    </div>
+                    <div class="pim-virtual-page__technical-download--card-text">
+                      <h1 class="pim-virtual-page__technical-download--card-name">{{item['display_name']}}</h1>
+                      <p class="pim-virtual-page__technical-download--card-info">
+                        {{item['secription'] ? item['secription'] : 'Sem Descrição'}}
+                      </p>
+                      <a class="pim-virtual-page__technical-download--card-link" target="_blank" href="{{item['file_url']}}">
+                        Baixar PDF
+                        <svg width="21" height="21" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M11.25 3.25C11.25 3.05109 11.171 2.86032 11.0303 2.71967C10.8897 2.57902 10.6989 2.5 10.5 2.5C10.3011 2.5 10.1103 2.57902 9.96967 2.71967C9.82901 2.86032 9.75 3.05109 9.75 3.25V11.864L6.795 8.735C6.72798 8.66102 6.64687 8.60116 6.55642 8.55893C6.46597 8.5167 6.368 8.49295 6.26826 8.48907C6.16851 8.4852 6.06899 8.50127 5.97554 8.53636C5.88208 8.57144 5.79657 8.62483 5.72402 8.69339C5.65147 8.76195 5.59333 8.8443 5.55302 8.93562C5.5127 9.02694 5.49103 9.12539 5.48925 9.22519C5.48748 9.325 5.50565 9.42416 5.5427 9.51685C5.57974 9.60954 5.63492 9.69391 5.705 9.765L9.955 14.265C10.0251 14.3391 10.1096 14.3982 10.2033 14.4386C10.297 14.4789 10.398 14.4998 10.5 14.4998C10.602 14.4998 10.703 14.4789 10.7967 14.4386C10.8904 14.3982 10.9749 14.3391 11.045 14.265L15.295 9.765C15.4267 9.61961 15.4962 9.4284 15.4886 9.23237C15.481 9.03635 15.3968 8.85111 15.2543 8.71637C15.1117 8.58163 14.922 8.50813 14.7258 8.51161C14.5297 8.51509 14.3427 8.59529 14.205 8.735L11.25 11.864V3.25Z" fill="#00448A"/>
+                          <path d="M4 13.25C4 13.0511 3.92098 12.8603 3.78033 12.7197C3.63968 12.579 3.44891 12.5 3.25 12.5C3.05109 12.5 2.86032 12.579 2.71967 12.7197C2.57902 12.8603 2.5 13.0511 2.5 13.25V15.75C2.5 16.4793 2.78973 17.1788 3.30546 17.6945C3.82118 18.2103 4.52065 18.5 5.25 18.5H15.75C16.4793 18.5 17.1788 18.2103 17.6945 17.6945C18.2103 17.1788 18.5 16.4793 18.5 15.75V13.25C18.5 13.0511 18.421 12.8603 18.2803 12.7197C18.1397 12.579 17.9489 12.5 17.75 12.5C17.5511 12.5 17.3603 12.579 17.2197 12.7197C17.079 12.8603 17 13.0511 17 13.25V15.75C17 16.44 16.44 17 15.75 17H5.25C4.56 17 4 16.44 4 15.75V13.25Z" fill="#00448A"/>
+                        </svg>
+                      </a>
+                    </div>
+                  </article>
+                {% endfor %}
+              </div>
+            </div>
+          </div>
+          {% if string['certification_title'] %}
+            <div class="pim-virtual-page__tabbed--content-item" data-body="Certificados">
+              <article class="pim-virtual-page__certificates">
+                <div class="pim-virtual-page__certificates--cover">
+                  <img loading="lazy" src="https://saintgobainpam.madeinweb.app/Uploaded/Product/Image/997\\luva-bolsa-e-bolsa.jpg">
+                </div>
+                <div class="pim-virtual-page__certificates--text">
+                  <h1 class="pim-virtual-page__certificates--text-title">
+                    {{string['certification_title']}}
+                  </h1>
+                  <p class="pim-virtual-page__certificates--text-info">
+                    {{string['certification_description']}}
+                  </p>
+                  <a class="pim-virtual-page__certificates--text-action" href="/certificacoes">Saiba mais sobre nossos certificados</a>
+                </div>
+              </article>
+            </div>
+          {% endif %}
+          {% if string['approvals'] or string['standards'] %}
+            <div class="pim-virtual-page__tabbed--content-item" data-body="normas">
+              <article class="pim-virtual-page__standards">
+                {% if string['approvals'] %}
+                  <div class="pim-virtual-page__standards--content" >
+                    <h2 class="pim-virtual-page__standards--title">Aprovações</h2>
+                    <div class="pim-virtual-page__standards--text">
+                      {{string['approvals']|raw}}
+                    </div>
+
+                  </div>
+                {% endif %}
+                {% if string['standards'] %}
+                  <div class="pim-virtual-page__standards--content" >
+                    <h2 class="pim-virtual-page__standards--title">Normas</h2>
+                    <div class="pim-virtual-page__standards--text">
+                      {{string['standards']|raw}}
+                    </div>
+
+                  </div>
+                {% endif %}
+              </article>
+            </div>
+          {% endif %}
+        </div>
+      </div>
+  </div>
+</section>
+{% set list = get_product_list() %}
+<section class="pim-virtual-page__product">
+  <div class="container pim-virtual-page__product--wrapper">
+    <div class="pim-virtual-page__product--info">
+      <h1>
+        Conheça também
+      </h1>
+      <a class="pim-virtual-page__product--info-action d-none d-md-flex" href="/produtos">
+        Ver todos os produtos
+      </a>
+    </div>
+    <div id="list-of-products" class="pim-virtual-page__product--list" data-segments="{{string['product_segments']|map((value) => value.id)|join(',')}}" data-line="{{string['product_families']|map((value) => value.id)|join(',')}}" data-application="{{string['product_applications']|map((value) => value.id)|join(',')}}">
+    </div>
+    <a class="pim-virtual-page__product--info-action d-flex d-md-none" href="#">
+      Ver todos os produtos
+    </a>
+  </div>
+</section>

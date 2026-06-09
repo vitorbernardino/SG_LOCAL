@@ -1,0 +1,24 @@
+{
+  "name": "drupal/scss",
+  "description": "Drupal SCSS Compilation",
+  "type": "drupal-module",
+  "homepage": "https://www.drupal.org/project/scss",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Tyler Brown Cifu Shuster",
+      "email": "tyler@fivepaths.com",
+      "homepage": "https://t.fust.us",
+      "role": "Developer"
+    }, {
+      "name": "Jason P. Salter, PhD.",
+      "email": "jason@fivepaths.com",
+      "homepage": "https://www.fivepaths.com",
+      "role": "Developer"
+    }
+  ],
+  "require": {
+    "php": ">=7.4",
+    "scssphp/scssphp": "^1.11.0"
+  }
+}

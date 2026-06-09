@@ -1,0 +1,10 @@
+uuid: 6086d071-4069-4658-b465-3251ed48884e
+langcode: pt-br
+status: true
+dependencies: {  }
+id: contact_sidebar
+label: 'Contact Sidebar'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,26 @@
+uuid: f3e227ef-7381-4e65-bbed-f04fa784c28b
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_header_content
+    - filter.format.basic_html
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.header_with_slider
+  module:
+    - text
+id: paragraph.header_with_slider.field_header_content
+field_name: field_header_content
+entity_type: paragraph
+bundle: header_with_slider
+label: 'Header Content'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - full_html
+field_type: text_long

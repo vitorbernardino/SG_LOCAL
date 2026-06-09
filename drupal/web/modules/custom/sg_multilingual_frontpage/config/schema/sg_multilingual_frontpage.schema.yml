@@ -1,0 +1,7 @@
+sg_multilingual_frontpage.settings:
+  type: config_object
+  label: 'Multilingual front page settings'
+  mapping:
+    paths:
+      type: ignore
+      label: 'Internal paths keyed by langcode'

@@ -1,0 +1,29 @@
+uuid: 609acbb0-7dd8-46b1-8475-adc9c1e57f0a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_estado
+    - node.type.vagas
+    - taxonomy.vocabulary.estado
+id: node.vagas.field_estado
+field_name: field_estado
+entity_type: node
+bundle: vagas
+label: Estado
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      estado: estado
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

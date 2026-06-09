@@ -1,0 +1,20 @@
+<?php
+
+function sg_site_branding_install() {
+  $theme_config = \Drupal::config('saintgobanpam.settings');
+  $taglines = \Drupal::config('sg_site_branding.settings')->get('taglines') ?: [];
+  $changed = FALSE;
+  foreach (\Drupal::languageManager()->getLanguages() as $langcode => $language) {
+    if (!empty($taglines[$langcode])) {
+      continue;
+    }
+    $legacy = trim((string) $theme_config->get('header_tagline_' . $langcode));
+    if ($legacy !== '') {
+      $taglines[$langcode] = $legacy;
+      $changed = TRUE;
+    }
+  }
+  if ($changed) {
+    \Drupal::configFactory()->getEditable('sg_site_branding.settings')->set('taglines', $taglines)->save();
+  }
+}

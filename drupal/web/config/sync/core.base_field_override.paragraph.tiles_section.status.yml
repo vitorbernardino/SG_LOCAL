@@ -1,0 +1,22 @@
+uuid: 9d335664-23a2-44af-bc7f-7361a6297bf7
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.tiles_section
+id: paragraph.tiles_section.status
+field_name: status
+entity_type: paragraph
+bundle: tiles_section
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

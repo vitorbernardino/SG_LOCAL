@@ -1,0 +1,13 @@
+uuid: fcab67e0-a31f-43e4-881c-78c5d190e1b7
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: lDM9mvIGAu8Sw8rt-uCO4Sr7yX5VPrDPxYcawkbKd6k
+id: node_make_unsticky_action
+label: 'Remover destaque do conteúdo'
+type: node
+plugin: node_make_unsticky_action
+configuration: {  }

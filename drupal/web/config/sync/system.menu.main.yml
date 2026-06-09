@@ -1,0 +1,10 @@
+uuid: 3339e6b6-2943-4f91-a24c-cd8ec2b5354c
+langcode: pt-br
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: Q2Ra3jfoIVk0f3SjxJX61byRQFVBAbpzYDQOiY-kno8
+id: main
+label: 'Menu Principal Brasil'
+description: 'Links de seções do site'
+locked: true

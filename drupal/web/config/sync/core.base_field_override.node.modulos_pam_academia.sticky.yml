@@ -1,0 +1,22 @@
+uuid: fb6d8278-72a5-439e-a83b-004a37fce49a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.modulos_pam_academia
+id: node.modulos_pam_academia.sticky
+field_name: sticky
+entity_type: node
+bundle: modulos_pam_academia
+label: 'Destacado no topo da página'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

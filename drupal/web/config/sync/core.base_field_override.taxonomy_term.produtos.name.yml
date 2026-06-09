@@ -1,0 +1,18 @@
+uuid: ca19697c-1599-48cb-b19a-7cf686b0fef9
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.produtos
+id: taxonomy_term.produtos.name
+field_name: name
+entity_type: taxonomy_term
+bundle: produtos
+label: Nome
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

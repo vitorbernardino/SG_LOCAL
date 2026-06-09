@@ -1,0 +1,49 @@
+.js-form-type-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    label {
+        margin-bottom: 0 !important;
+    }
+    .input {
+        position: relative;
+        height: 14px;
+        width: 14px;
+        border-radius: 0;
+        border: 0;
+        padding: 0;
+        line-height: 0;
+        * {
+            height: inherit;
+            width: inherit;
+        }
+        input {
+            position: absolute;
+            z-index: 2;
+            opacity: 0;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;            
+            cursor: pointer;
+            & + label {
+                height: 100%;
+                width: 100%;
+                z-index: 1;
+                position: relative;
+                border-radius: 3px;
+                border: 1px color(black, medium-light) solid;
+                svg {
+                    display: none;
+                }
+            }
+            &:checked + label {
+                background-color: color(primary, base);
+                border-color: transparent;
+                svg {
+                    display: block;
+                }
+            }
+        }
+    }
+}

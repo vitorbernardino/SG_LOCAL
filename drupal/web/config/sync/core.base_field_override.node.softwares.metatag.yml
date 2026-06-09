@@ -1,0 +1,20 @@
+uuid: b5355138-d2b0-41d2-8024-802b38f41026
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.softwares
+  module:
+    - metatag
+id: node.softwares.metatag
+field_name: metatag
+entity_type: node
+bundle: softwares
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

@@ -1,0 +1,18 @@
+uuid: 98d2207d-ecd7-40f0-89a7-95da2bb78498
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_reverter_colunas
+field_name: field_reverter_colunas
+entity_type: paragraph
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

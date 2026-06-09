@@ -1,0 +1,71 @@
+sacforms.formdemo:
+  path: "/sac-form"
+  defaults:
+    _form: '\Drupal\sacforms\Form\PAMSacForm'
+    _title: "Form Demo"
+  requirements:
+    _permission: "access content"
+
+sacformsother.reports:
+  path: "/admin/reports/pam-sac-other-form"
+  defaults:
+    _controller: '\Drupal\sacforms\Controller\OtherReportController::report'
+    _title: Pam SAC Forms "Others" Subscriptions
+  requirements:
+    _permission: administer sacforms
+
+sacformsdoubts.reports:
+  path: "/admin/reports/pam-sac-doubts-form"
+  defaults:
+    _controller: '\Drupal\sacforms\Controller\DoubtsReportController::report'
+    _title: Pam SAC Forms "Doubts" Subscriptions
+  requirements:
+    _permission: administer sacforms
+
+sacformsquote.reports:
+  path: "/admin/reports/pam-sac-quote-form"
+  defaults:
+    _controller: '\Drupal\sacforms\Controller\PriceReportController::report'
+    _title: Pam SAC Forms "Quote" Subscriptions
+  requirements:
+    _permission: administer sacforms
+
+sacformspartner.reports:
+  path: "/admin/reports/pam-sac-partner-form"
+  defaults:
+    _controller: '\Drupal\sacforms\Controller\PartnerReportController::report'
+    _title: Pam SAC Forms "Partner" Subscriptions
+  requirements:
+    _permission: administer sacforms
+
+sacformsdoubts.excel_report:
+  path: "/sacformsdoubts/report/excel"
+  defaults:
+    _controller: '\Drupal\sacforms\Controller\DoubtsReportController::generateExcelReport'
+    _title: "Download Service Request Report"
+  requirements:
+    _permission: "access content"
+
+sacformsother.excel_report:
+  path: "/sacformsother/report/excel"
+  defaults:
+    _controller: '\Drupal\sacforms\Controller\OtherReportController::generateExcelReport'
+    _title: "Download Service Request Report"
+  requirements:
+    _permission: "access content"
+
+sacformspartner.excel_report:
+  path: "/sacformspartner/report/excel"
+  defaults:
+    _controller: '\Drupal\sacforms\Controller\PartnerReportController::generateExcelReport'
+    _title: "Download Service Request Report"
+  requirements:
+    _permission: "access content"
+
+sacformsquote.excel_report:
+  path: "/sacformsquote/report/excel"
+  defaults:
+    _controller: '\Drupal\sacforms\Controller\PriceReportController::generateExcelReport'
+    _title: "Download Service Request Report"
+  requirements:
+    _permission: "access content"

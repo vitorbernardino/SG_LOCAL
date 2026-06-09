@@ -1,0 +1,19 @@
+uuid: a4c06e21-d535-4b10-9452-0bec1f05a13d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_section_id
+    - paragraphs.paragraphs_type.shortcut_card
+id: paragraph.shortcut_card.field_section_id
+field_name: field_section_id
+entity_type: paragraph
+bundle: shortcut_card
+label: 'Section ID'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

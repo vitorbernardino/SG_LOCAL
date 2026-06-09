@@ -1,0 +1,23 @@
+uuid: 58eff90b-81ef-42ea-aaee-a640b96e3db7
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_add_background_mask
+    - paragraphs.paragraphs_type.hero_slider_item
+id: paragraph.hero_slider_item.field_add_background_mask
+field_name: field_add_background_mask
+entity_type: paragraph
+bundle: hero_slider_item
+label: 'Add Background Mask'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

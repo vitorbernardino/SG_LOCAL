@@ -1,0 +1,18 @@
+uuid: f9731218-5076-4eec-88be-28842e42288e
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.contact_channels
+id: paragraph.contact_channels.created
+field_name: created
+entity_type: paragraph
+bundle: contact_channels
+label: 'Escrito em'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

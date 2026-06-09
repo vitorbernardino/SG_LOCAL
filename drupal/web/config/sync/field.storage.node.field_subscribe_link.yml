@@ -1,0 +1,19 @@
+uuid: 4c6029a0-99d6-41e6-98c7-1942116d88f7
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - link
+    - node
+id: node.field_subscribe_link
+field_name: field_subscribe_link
+entity_type: node
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

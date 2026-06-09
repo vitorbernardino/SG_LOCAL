@@ -1,0 +1,22 @@
+uuid: d7c73c17-6f38-43cb-a68a-a08949916099
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.softwares
+id: node.softwares.promote
+field_name: promote
+entity_type: node
+bundle: softwares
+label: 'Promovido para a página inicial'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

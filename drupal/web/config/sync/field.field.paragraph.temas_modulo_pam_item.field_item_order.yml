@@ -1,0 +1,23 @@
+uuid: 81ddc567-5d16-472a-af49-9c9b1d010cf6
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_item_order
+    - paragraphs.paragraphs_type.temas_modulo_pam_item
+id: paragraph.temas_modulo_pam_item.field_item_order
+field_name: field_item_order
+entity_type: paragraph
+bundle: temas_modulo_pam_item
+label: 'Item Order'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: 1
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

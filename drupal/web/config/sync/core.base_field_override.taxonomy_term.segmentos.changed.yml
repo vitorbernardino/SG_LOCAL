@@ -1,0 +1,18 @@
+uuid: 2116a333-4ee3-4233-a1b9-240052e9ee3c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.segmentos
+id: taxonomy_term.segmentos.changed
+field_name: changed
+entity_type: taxonomy_term
+bundle: segmentos
+label: Alterado
+description: 'O horário em que o termo foi editado pela última vez.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

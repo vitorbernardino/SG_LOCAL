@@ -1,0 +1,23 @@
+uuid: c6337ae6-45d3-402e-817d-c08c86ee336c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_is_donwload_buttom
+    - paragraphs.paragraphs_type.simple_list
+id: paragraph.simple_list.field_is_donwload_buttom
+field_name: field_is_donwload_buttom
+entity_type: paragraph
+bundle: simple_list
+label: 'Is Donwload'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

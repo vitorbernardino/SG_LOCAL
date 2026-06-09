@@ -1,0 +1,45 @@
+uuid: a98566fa-79e5-47ab-8687-f27a6120469f
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.cards_item.field_imagem
+    - field.field.paragraph.cards_item.field_texto
+    - field.field.paragraph.cards_item.field_titulo
+    - image.style.thumbnail
+    - paragraphs.paragraphs_type.cards_item
+  module:
+    - image
+    - text
+id: paragraph.cards_item.default
+targetEntityType: paragraph
+bundle: cards_item
+mode: default
+content:
+  field_imagem:
+    type: image_image
+    weight: 1
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_texto:
+    type: text_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_titulo:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

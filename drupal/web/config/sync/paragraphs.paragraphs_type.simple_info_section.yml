@@ -1,0 +1,10 @@
+uuid: a69a727a-c41c-4451-8bfb-0f23521b2d6c
+langcode: pt-br
+status: true
+dependencies: {  }
+id: simple_info_section
+label: 'Simple Info Section'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,18 @@
+uuid: 88fb1f23-f6ed-4ba9-91e2-35d479c54f09
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.accordion_block
+id: paragraph.accordion_block.created
+field_name: created
+entity_type: paragraph
+bundle: accordion_block
+label: 'Escrito em'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

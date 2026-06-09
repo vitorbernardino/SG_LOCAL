@@ -1,0 +1,154 @@
+{#
+/**
+ * @file
+ * Default theme implementation to display a paragraph.
+ *
+ * Available variables:
+ * - paragraph: Full paragraph entity.
+ *   Only method names starting with "get", "has", or "is" and a few common
+ *   methods such as "id", "label", and "bundle" are available. For example:
+ *   - paragraph.getCreatedTime() will return the paragraph creation timestamp.
+ *   - paragraph.id(): The paragraph ID.
+ *   - paragraph.bundle(): The type of the paragraph, for example, "image" or "text".
+ *   - paragraph.getOwnerId(): The user ID of the paragraph author.
+ *   See Drupal\paragraphs\Entity\Paragraph for a full list of public properties
+ *   and methods for the paragraph object.
+ * - content: All paragraph items. Use {{ content }} to print them all,
+ *   or print a subset such as {{ content.field_example }}. Use
+ *   {{ content|without('field_example') }} to temporarily suppress the printing
+ *   of a given child element.
+ * - attributes: HTML attributes for the containing element.
+ *   The attributes.class element may contain one or more of the following
+ *   classes:
+ *   - paragraphs: The current template type (also known as a "theming hook").
+ *   - paragraphs--type-[type]: The current paragraphs type. For example, if the paragraph is an
+ *     "Image" it would result in "paragraphs--type--image". Note that the machine
+ *     name will often be in a short form of the human readable label.
+ *   - paragraphs--view-mode--[view_mode]: The View Mode of the paragraph; for example, a
+ *     preview would result in: "paragraphs--view-mode--preview", and
+ *     default: "paragraphs--view-mode--default".
+ * - view_mode: View mode; for example, "preview" or "full".
+ * - logged_in: Flag for authenticated user status. Will be true when the
+ *   current user is a logged-in member.
+ * - is_admin: Flag for admin user status. Will be true when the current user
+ *   is an administrator.
+ *
+ * @see template_preprocess_paragraph()
+ *
+ * @ingroup themeable
+ */
+#}
+
+{{ attach_library('saintgobanpam/paragraph--recrut-ai-jobs') }}
+
+{% block paragraph %}
+{%
+  set classes = [
+    paragraph.bundle|clean_class,
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+    not paragraph.isPublished() ? 'paragraph--unpublished'
+  ]
+%}
+
+<section {{attributes.addClass(classes)}}
+  {% if paragraph.field_section_id.value %}
+    id="{{paragraph.field_section_id.value}}"
+  {% endif %}
+>
+  <div class="container container-padding-{{paragraph.uuid.value}} position-relative d-flex flex-column align-items-center">
+    <h1 class="paragraph--type--recrut-ai-jobs__title">
+      {{paragraph.field_section_title.value}}
+    </h1>
+    <p class="paragraph--type--recrut-ai-jobs__description">
+      {{paragraph.field_section_description.value}}
+    </p>
+    <h2 class="paragraph--type--recrut-ai-jobs__label">
+      {{paragraph.field_filter_label.value}}
+    </h2>
+    {% set jobList = get_jobs(paragraph.field_xml_source.value) %}
+    <div class="paragraph--type--recrut-ai-jobs__form">
+      <div class="paragraph--type--recrut-ai-jobs__search">
+        <input type="text" placeholder="{{'Pesquise'|t}}" id="vacancy-string" />
+        <svg width="21" height="20" viewBox="0 0 21 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M8.51139 15.0013C10.0457 15.0013 11.4589 14.483 12.5855 13.612L17.0639 18.0904C17.3893 18.4158 17.917 18.4158 18.2424 18.0904L18.2671 18.0657C18.5925 17.7403 18.5925 17.2127 18.2671 16.8872L13.7887 12.4088C14.6598 11.2822 15.1781 9.86893 15.1781 8.33464C15.1781 4.65274 12.1933 1.66797 8.51139 1.66797C4.82949 1.66797 1.84473 4.65274 1.84473 8.33464C1.84473 12.0165 4.82949 15.0013 8.51139 15.0013ZM14.1777 8.33418C14.1777 11.4638 11.6407 14.0008 8.51107 14.0008C5.38145 14.0008 2.8444 11.4638 2.8444 8.33418C2.8444 5.20456 5.38145 2.66751 8.51107 2.66751C11.6407 2.66751 14.1777 5.20456 14.1777 8.33418Z" fill="#424242"/>
+        </svg>
+      </div>
+      <div class="paragraph--type--recrut-ai-jobs__select">
+        <select name="vacancy-city" id="vacancy-city">
+          <option value="">
+            Selecione uma cidade
+          </option>
+          {% for item in normalize_filter(jobList['job'], 'city') %}
+            <option value="{{item}}">
+              {{item}}
+            </option>
+          {% endfor %}
+        </select>
+        <svg width="18" height="10" viewBox="0 0 18 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M9.53009 9.27918C9.38947 9.41963 9.19884 9.49852 9.00009 9.49852C8.80134 9.49852 8.61072 9.41963 8.47009 9.27918L0.970091 1.77918C0.837611 1.637 0.765487 1.44896 0.768916 1.25465C0.772344 1.06035 0.851056 0.874968 0.988469 0.737555C1.12588 0.600142 1.31127 0.52143 1.50557 0.518002C1.69987 0.514574 1.88792 0.586697 2.03009 0.719177L9.00009 7.68918L15.9701 0.719177C16.0388 0.64549 16.1216 0.586388 16.2136 0.545396C16.3056 0.504404 16.4049 0.482362 16.5056 0.480585C16.6063 0.478809 16.7063 0.497333 16.7997 0.535054C16.8931 0.572775 16.9779 0.62892 17.0491 0.700138C17.1203 0.771357 17.1765 0.856191 17.2142 0.949579C17.2519 1.04297 17.2705 1.143 17.2687 1.2437C17.2669 1.3444 17.2449 1.44372 17.2039 1.53571C17.1629 1.62771 17.1038 1.71051 17.0301 1.77918L9.53009 9.27918Z" fill="#4B5D6F" stroke="#4B5D6F" stroke-width="0.5"></path>
+        </svg>
+      </div>
+      <div class="paragraph--type--recrut-ai-jobs__select">
+        <select name="vacancy-state" id="vacancy-state">
+          <option value="">
+            Selecione um estado
+          </option>
+          {% for item in normalize_filter(jobList['job'], 'state') %}
+            <option value="{{item}}">
+              {{item}}
+            </option>
+          {% endfor %}
+        </select>
+        <svg width="18" height="10" viewBox="0 0 18 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M9.53009 9.27918C9.38947 9.41963 9.19884 9.49852 9.00009 9.49852C8.80134 9.49852 8.61072 9.41963 8.47009 9.27918L0.970091 1.77918C0.837611 1.637 0.765487 1.44896 0.768916 1.25465C0.772344 1.06035 0.851056 0.874968 0.988469 0.737555C1.12588 0.600142 1.31127 0.52143 1.50557 0.518002C1.69987 0.514574 1.88792 0.586697 2.03009 0.719177L9.00009 7.68918L15.9701 0.719177C16.0388 0.64549 16.1216 0.586388 16.2136 0.545396C16.3056 0.504404 16.4049 0.482362 16.5056 0.480585C16.6063 0.478809 16.7063 0.497333 16.7997 0.535054C16.8931 0.572775 16.9779 0.62892 17.0491 0.700138C17.1203 0.771357 17.1765 0.856191 17.2142 0.949579C17.2519 1.04297 17.2705 1.143 17.2687 1.2437C17.2669 1.3444 17.2449 1.44372 17.2039 1.53571C17.1629 1.62771 17.1038 1.71051 17.0301 1.77918L9.53009 9.27918Z" fill="#4B5D6F" stroke="#4B5D6F" stroke-width="0.5"></path>
+        </svg>
+      </div>
+      <div class="paragraph--type--recrut-ai-jobs__select">
+        <select name="vacancy-country" id="vacancy-country">
+          <option value="">
+            Selecione um país
+          </option>
+          {% for item in normalize_filter(jobList['job'], 'country') %}
+            <option value="{{item}}">
+              {{item}}
+            </option>
+          {% endfor %}
+        </select>
+        <svg width="18" height="10" viewBox="0 0 18 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M9.53009 9.27918C9.38947 9.41963 9.19884 9.49852 9.00009 9.49852C8.80134 9.49852 8.61072 9.41963 8.47009 9.27918L0.970091 1.77918C0.837611 1.637 0.765487 1.44896 0.768916 1.25465C0.772344 1.06035 0.851056 0.874968 0.988469 0.737555C1.12588 0.600142 1.31127 0.52143 1.50557 0.518002C1.69987 0.514574 1.88792 0.586697 2.03009 0.719177L9.00009 7.68918L15.9701 0.719177C16.0388 0.64549 16.1216 0.586388 16.2136 0.545396C16.3056 0.504404 16.4049 0.482362 16.5056 0.480585C16.6063 0.478809 16.7063 0.497333 16.7997 0.535054C16.8931 0.572775 16.9779 0.62892 17.0491 0.700138C17.1203 0.771357 17.1765 0.856191 17.2142 0.949579C17.2519 1.04297 17.2705 1.143 17.2687 1.2437C17.2669 1.3444 17.2449 1.44372 17.2039 1.53571C17.1629 1.62771 17.1038 1.71051 17.0301 1.77918L9.53009 9.27918Z" fill="#4B5D6F" stroke="#4B5D6F" stroke-width="0.5"></path>
+        </svg>
+      </div>
+      <button class="paragraph--type--recrut-ai-jobs__btn" id="vacancy-action">
+        Buscar
+      </button>
+      <div  class="paragraph--type--recrut-ai-jobs__filter-list">
+        <div id="filter-list" class="paragraph--type--recrut-ai-jobs__filter-list-filters">
+
+        </div>
+        <a id="clear-filter" class="paragraph--type--recrut-ai-jobs__clear-filter" href="#">Limpar filtros</a>
+      </div>
+    </div>
+    <div id="jobList" class="paragraph--type--recrut-ai-jobs__joblist" data-source="{{paragraph.field_xml_source.value}}">
+      {% for item in jobList['job'] %}
+        {{ include("@saintgobanpam/templates/paragraphs/paragraph--recrut-ai-jobs/_job-item.html.twig", { 'item': item }) }}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+<style>
+      .container-padding-{{paragraph.uuid.value}} {
+        padding-top: {{paragraph.field_mobile_upper_space.value ? paragraph.field_mobile_upper_space.value : '48px'}} !important;
+        padding-bottom: {{paragraph.field_mobile_bottom_space.value ? paragraph.field_mobile_bottom_space.value : '56px'}} !important;
+      }
+
+      @media (min-width: 768px) {
+          .container-padding-{{paragraph.uuid.value}} {
+              padding-top: {{paragraph.field_upper_space.value ? paragraph.field_upper_space.value : '90px'}} !important;
+              padding-bottom: {{paragraph.field_bottom_space.value ? paragraph.field_bottom_space.value : '90px'}} !important;
+          }
+      }
+</style>
+
+{% endblock paragraph %}

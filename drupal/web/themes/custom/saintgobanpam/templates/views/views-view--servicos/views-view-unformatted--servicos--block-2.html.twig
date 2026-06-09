@@ -1,0 +1,11 @@
+{% for row in rows %}
+  {%
+    set row_classes = [
+      'item card--panel '~view.id()~'-item--'~display.id,
+      default_row_class ? 'views-row',
+    ]
+  %}
+  <article{{ row.attributes.addClass(row_classes) }}>
+    {{- row.content -}}
+  </article>
+{% endfor %}

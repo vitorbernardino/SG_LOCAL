@@ -1,0 +1,24 @@
+uuid: a0f6ba6f-5e38-4d2e-a6f5-879db6d56045
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_texto
+    - filter.format.full_html
+    - paragraphs.paragraphs_type.view_block
+  module:
+    - text
+id: paragraph.view_block.field_texto
+field_name: field_texto
+entity_type: paragraph
+bundle: view_block
+label: Texto
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - full_html
+field_type: text_long

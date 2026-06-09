@@ -1,0 +1,28 @@
+uuid: 2a6c0eb5-918d-4a21-a39b-95d7ae773aa9
+langcode: pt-br
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:61cef349-e19c-4918-92d7-f3452b4254f8'
+  module:
+    - block_content
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_selos
+theme: saintgobanpam
+region: footer_col_4
+weight: 0
+provider: null
+plugin: 'block_content:61cef349-e19c-4918-92d7-f3452b4254f8'
+settings:
+  id: 'block_content:61cef349-e19c-4918-92d7-f3452b4254f8'
+  label: Selos
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: /login

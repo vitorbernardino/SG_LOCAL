@@ -1,0 +1,9 @@
+uuid: 9139e6fe-5105-48d8-baa4-3d2f243db86a
+langcode: pt-br
+status: true
+dependencies: {  }
+name: Segmentos
+vid: segmentos
+description: null
+weight: 0
+new_revision: false

@@ -1,0 +1,120 @@
+
+{#
+/**
+ * @file
+ * Default theme implementation to display a paragraph.
+ *
+ * Available variables:
+ * - paragraph: Full paragraph entity.
+ *   Only method names starting with "get", "has", or "is" and a few common
+ *   methods such as "id", "label", and "bundle" are available. For example:
+ *   - paragraph.getCreatedTime() will return the paragraph creation timestamp.
+ *   - paragraph.id(): The paragraph ID.
+ *   - paragraph.bundle(): The type of the paragraph, for example, "image" or "text".
+ *   - paragraph.getOwnerId(): The user ID of the paragraph author.
+ *   See Drupal\paragraphs\Entity\Paragraph for a full list of public properties
+ *   and methods for the paragraph object.
+ * - content: All paragraph items. Use {{ content }} to print them all,
+ *   or print a subset such as {{ content.field_example }}. Use
+ *   {{ content|without('field_example') }} to temporarily suppress the printing
+ *   of a given child element.
+ * - attributes: HTML attributes for the containing element.
+ *   The attributes.class element may contain one or more of the following
+ *   classes:
+ *   - paragraphs: The current template type (also known as a "theming hook").
+ *   - paragraphs--type-[type]: The current paragraphs type. For example, if the paragraph is an
+ *     "Image" it would result in "paragraphs--type--image". Note that the machine
+ *     name will often be in a short form of the human readable label.
+ *   - paragraphs--view-mode--[view_mode]: The View Mode of the paragraph; for example, a
+ *     preview would result in: "paragraphs--view-mode--preview", and
+ *     default: "paragraphs--view-mode--default".
+ * - view_mode: View mode; for example, "preview" or "full".
+ * - logged_in: Flag for authenticated user status. Will be true when the
+ *   current user is a logged-in member.
+ * - is_admin: Flag for admin user status. Will be true when the current user
+ *   is an administrator.
+ *
+ * @see template_preprocess_paragraph()
+ *
+ * @ingroup themeable
+ */
+#}
+
+{{ attach_library('saintgobanpam/paragraph--contact-channels') }}
+{%
+  set classes = [
+    paragraph.bundle|clean_class,
+    "block-" ~ paragraph.uuid.value,
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+    not paragraph.isPublished() ? 'paragraph--unpublished'
+  ]
+%}
+{% block paragraph %}
+	<section{{attributes.addClass(classes)}}
+    style="background-image: url({{ file_url(get_image_by_id(paragraph.field_background.value[0].target_id)['uri'])  }});"
+    {% if paragraph.field_section_id.value %}
+      id="{{paragraph.field_section_id.value}}"
+    {% endif %}
+  >
+    <div class="container">
+
+      <h1 class="paragraph--type--contact-channels__title">{{paragraph.field_header_title.value}}</h1>
+      <div class="paragraph--type--contact-channels__card">
+        {% block content %}
+          {% set gorupLength = content.field_channel_list['#items'].value|length - 1 %}
+            {% for i in 0..gorupLength %}
+              <div class="paragraph--type--contact-channels__item">
+                {% set objectLength = content.field_channel_list[i]['#paragraph'].field_channel_contacts.value|length - 1 %}
+                <div class="paragraph--type--contact-channels__item--header">
+                  <h2 class="paragraph--type--contact-channels__item--title">
+                    {{content.field_channel_list[i]['#paragraph'].field_box_title.value }}
+                  </h2>
+                  <span class="paragraph--type--contact-channels__item--ico">
+                    <svg width="24" height="28" viewBox="0 0 24 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M4.5 17.75L12 10.25L19.5 17.75" stroke="#4B5D6F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </div>
+                {% for j in 0..objectLength %}
+                  <div class="paragraph--type--contact-channels__item--content">
+                    {% if content.field_channel_list[i]['#paragraph'].field_channel_contacts[j].entity.field_contact_title.value %}
+                      <h3 class="paragraph--type--contact-channels__item--subtitle">
+                        {{ content.field_channel_list[i]['#paragraph'].field_channel_contacts[j].entity.field_contact_title.value }}
+                      </h3>
+                    {% endif %}
+                    {% if content.field_channel_list[i]['#paragraph'].field_channel_contacts[j].entity.field_telefone.value %}
+                      <p class="paragraph--type--contact-channels__item--info">
+                        <svg width="24" height="26" viewBox="0 0 24 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M2.25 8.75C2.25 17.034 8.966 23.75 17.25 23.75H19.5C20.0967 23.75 20.669 23.5129 21.091 23.091C21.5129 22.669 21.75 22.0967 21.75 21.5V20.128C21.75 19.612 21.399 19.162 20.898 19.037L16.475 17.931C16.035 17.821 15.573 17.986 15.302 18.348L14.332 19.641C14.05 20.017 13.563 20.183 13.122 20.021C11.4849 19.4191 9.99815 18.4686 8.76478 17.2352C7.53141 16.0018 6.58087 14.5151 5.979 12.878C5.817 12.437 5.983 11.95 6.359 11.668L7.652 10.698C8.015 10.427 8.179 9.964 8.069 9.525L6.963 5.102C6.90214 4.85869 6.76172 4.6427 6.56405 4.48834C6.36638 4.33397 6.1228 4.25008 5.872 4.25H4.5C3.90326 4.25 3.33097 4.48705 2.90901 4.90901C2.48705 5.33097 2.25 5.90326 2.25 6.5V8.75Z" stroke="#EB5340" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        {{ content.field_channel_list[i]['#paragraph'].field_channel_contacts[j].entity.field_telefone.value }}
+                      </p>
+                    {% endif %}
+                    {% if content.field_channel_list[i]['#paragraph'].field_channel_contacts[j].entity.field_e_mail.value %}
+                      <p class="paragraph--type--contact-channels__item--info">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M21.75 6.75V17.25C21.75 17.8467 21.5129 18.419 21.091 18.841C20.669 19.2629 20.0967 19.5 19.5 19.5H4.5C3.90326 19.5 3.33097 19.2629 2.90901 18.841C2.48705 18.419 2.25 17.8467 2.25 17.25V6.75M21.75 6.75C21.75 6.15326 21.5129 5.58097 21.091 5.15901C20.669 4.73705 20.0967 4.5 19.5 4.5H4.5C3.90326 4.5 3.33097 4.73705 2.90901 5.15901C2.48705 5.58097 2.25 6.15326 2.25 6.75M21.75 6.75V6.993C21.75 7.37715 21.6517 7.75491 21.4644 8.0903C21.2771 8.42569 21.0071 8.70754 20.68 8.909L13.18 13.524C12.8252 13.7425 12.4167 13.8582 12 13.8582C11.5833 13.8582 11.1748 13.7425 10.82 13.524L3.32 8.91C2.99292 8.70854 2.72287 8.42669 2.53557 8.0913C2.34827 7.75591 2.24996 7.37815 2.25 6.994V6.75" stroke="#EB5340" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        {{ content.field_channel_list[i]['#paragraph'].field_channel_contacts[j].entity.field_e_mail.value }}
+                      </p>
+                    {% endif %}
+                    {% if content.field_channel_list[i]['#paragraph'].field_channel_contacts[j].entity.field_endereco.value %}
+                      <p class="paragraph--type--contact-channels__item--info">
+                        <svg width="24" height="26" viewBox="0 0 24 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M15 12.5C15 13.2956 14.6839 14.0587 14.1213 14.6213C13.5587 15.1839 12.7956 15.5 12 15.5C11.2044 15.5 10.4413 15.1839 9.87868 14.6213C9.31607 14.0587 9 13.2956 9 12.5C9 11.7044 9.31607 10.9413 9.87868 10.3787C10.4413 9.81607 11.2044 9.5 12 9.5C12.7956 9.5 13.5587 9.81607 14.1213 10.3787C14.6839 10.9413 15 11.7044 15 12.5Z" stroke="#EB5340" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                          <path d="M19.5 12.5C19.5 19.642 12 23.75 12 23.75C12 23.75 4.5 19.642 4.5 12.5C4.5 10.5109 5.29018 8.60322 6.6967 7.1967C8.10322 5.79018 10.0109 5 12 5C13.9891 5 15.8968 5.79018 17.3033 7.1967C18.7098 8.60322 19.5 10.5109 19.5 12.5Z" stroke="#E14705" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        {{ content.field_channel_list[i]['#paragraph'].field_channel_contacts[j].entity.field_endereco.value }}
+                      </p>
+                    {% endif %}
+                  </div>
+                {% endfor %}
+              </div>
+            {% endfor %}
+        {% endblock %}
+      </div>
+    </div>
+  </section>
+{% endblock paragraph %}

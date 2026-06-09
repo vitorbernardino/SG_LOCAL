@@ -1,0 +1,18 @@
+uuid: db7b4deb-97e5-4378-89fe-7ba1d1aafb94
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.downloads_ar
+id: node.downloads_ar.created
+field_name: created
+entity_type: node
+bundle: downloads_ar
+label: 'Escrito em'
+description: 'A data e hora que o conteúdo foi criado.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

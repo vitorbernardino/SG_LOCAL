@@ -1,0 +1,28 @@
+uuid: 9615f2db-02fe-4266-bd95-0cb45d678561
+langcode: pt-br
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:eafc9c74-9f87-45fe-8bcf-9876cc282c35'
+  module:
+    - block_content
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_casesdeprodutos
+theme: saintgobanpam
+region: content
+weight: -10
+provider: null
+plugin: 'block_content:eafc9c74-9f87-45fe-8bcf-9876cc282c35'
+settings:
+  id: 'block_content:eafc9c74-9f87-45fe-8bcf-9876cc282c35'
+  label: 'Cases de Produtos'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/produto/item/*'

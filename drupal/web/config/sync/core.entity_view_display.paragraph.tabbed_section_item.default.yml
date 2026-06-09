@@ -1,0 +1,84 @@
+uuid: d8bd23ab-0d66-4560-93ed-9a7993adf293
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.tabbed_section_item.field_invert_item_content
+    - field.field.paragraph.tabbed_section_item.field_tabbed_item_content_cta
+    - field.field.paragraph.tabbed_section_item.field_tabbed_item_content_media
+    - field.field.paragraph.tabbed_section_item.field_tabbed_item_content_text
+    - field.field.paragraph.tabbed_section_item.field_tabbed_item_content_title
+    - field.field.paragraph.tabbed_section_item.field_tabbed_item_content_video
+    - field.field.paragraph.tabbed_section_item.field_tabbed_item_tab_title
+    - paragraphs.paragraphs_type.tabbed_section_item
+  module:
+    - link
+    - text
+id: paragraph.tabbed_section_item.default
+targetEntityType: paragraph
+bundle: tabbed_section_item
+mode: default
+content:
+  field_invert_item_content:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_tabbed_item_content_cta:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_tabbed_item_content_media:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_tabbed_item_content_text:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_tabbed_item_content_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_tabbed_item_content_video:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_tabbed_item_tab_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

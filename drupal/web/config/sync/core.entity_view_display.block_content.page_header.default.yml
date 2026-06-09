@@ -1,0 +1,25 @@
+uuid: 69b2ac4a-97bd-43e4-bdb9-8e8419b5252b
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - block_content.type.page_header
+    - field.field.block_content.page_header.field_conteudo
+  module:
+    - entity_reference_revisions
+id: block_content.page_header.default
+targetEntityType: block_content
+bundle: page_header
+mode: default
+content:
+  field_conteudo:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  langcode: true

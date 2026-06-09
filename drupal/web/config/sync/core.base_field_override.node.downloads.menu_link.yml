@@ -1,0 +1,20 @@
+uuid: 7bad809a-8350-4022-808a-e42913ebcbbb
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.downloads
+id: node.downloads.menu_link
+field_name: menu_link
+entity_type: node
+bundle: downloads
+label: 'Link de menu'
+description: 'Link de menu computado para o node (disponível apenas durante a gravação do node).'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

@@ -1,0 +1,18 @@
+uuid: a33a904f-2825-4441-9093-3b7c3a9e1b55
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.view_block
+id: paragraph.view_block.created
+field_name: created
+entity_type: paragraph
+bundle: view_block
+label: 'Escrito em'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

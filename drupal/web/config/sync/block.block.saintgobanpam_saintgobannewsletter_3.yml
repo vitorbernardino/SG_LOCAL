@@ -1,0 +1,33 @@
+uuid: 040f4b4d-2f78-40bb-b1e3-e9f18eb70b2d
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - language
+    - saintgobanpamnewsletter
+  theme:
+    - saintgobanpam
+id: saintgobanpam_saintgobannewsletter_3
+theme: saintgobanpam
+region: newsletter
+weight: -22
+provider: null
+plugin: saintgobanpamnewsletter_block
+settings:
+  id: saintgobanpamnewsletter_block
+  label: 'Boletín de SaintGoban'
+  label_display: '0'
+  provider: saintgobanpamnewsletter
+  titulo: 'Suscríbase a nuestra newsletter'
+  texto: 'Suscríbase para recibir nuestros contenidos quincenales creados especialmente para usted.'
+  webform_id: newsletter_es
+  image:
+    - '5261'
+visibility:
+  language:
+    id: language
+    negate: false
+    context_mapping:
+      language: '@language.current_language_context:language_interface'
+    langcodes:
+      es: es

@@ -1,0 +1,95 @@
+uuid: 89924b82-446c-4156-8040-cc6a18a8c585
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.pam_module_detail.field_cta
+    - field.field.paragraph.pam_module_detail.field_pam_module_detail_content
+    - field.field.paragraph.pam_module_detail.field_pam_module_detail_descript
+    - field.field.paragraph.pam_module_detail.field_pam_module_detail_speaker
+    - field.field.paragraph.pam_module_detail.field_pam_module_detail_title
+    - field.field.paragraph.pam_module_detail.field_pam_module_speaker_resume
+    - field.field.paragraph.pam_module_detail.field_pam_module_start_date
+    - field.field.paragraph.pam_module_detail.field_pam_module_start_time
+    - field.field.paragraph.pam_module_detail.field_section_id
+    - paragraphs.paragraphs_type.pam_module_detail
+  module:
+    - datetime
+    - link
+    - text
+id: paragraph.pam_module_detail.default
+targetEntityType: paragraph
+bundle: pam_module_detail
+mode: default
+content:
+  field_cta:
+    type: link_default
+    weight: 8
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_pam_module_detail_content:
+    type: text_textarea
+    weight: 7
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_pam_module_detail_descript:
+    type: string_textarea
+    weight: 4
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_pam_module_detail_speaker:
+    type: string_textfield
+    weight: 5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_pam_module_detail_title:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_pam_module_speaker_resume:
+    type: string_textarea
+    weight: 6
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_pam_module_start_date:
+    type: datetime_default
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_pam_module_start_time:
+    type: datetime_timestamp
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_section_id:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

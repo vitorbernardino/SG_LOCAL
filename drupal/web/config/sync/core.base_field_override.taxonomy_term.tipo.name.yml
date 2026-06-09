@@ -1,0 +1,18 @@
+uuid: fa46111b-6622-4861-a446-20fe0d9e37bd
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.tipo
+id: taxonomy_term.tipo.name
+field_name: name
+entity_type: taxonomy_term
+bundle: tipo
+label: Nome
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

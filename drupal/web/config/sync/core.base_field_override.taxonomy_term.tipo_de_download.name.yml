@@ -1,0 +1,18 @@
+uuid: 792c0857-835f-444b-b264-fcf157130824
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.tipo_de_download
+id: taxonomy_term.tipo_de_download.name
+field_name: name
+entity_type: taxonomy_term
+bundle: tipo_de_download
+label: Nome
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

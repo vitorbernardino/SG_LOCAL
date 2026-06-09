@@ -1,0 +1,33 @@
+uuid: 57567966-21c4-4ef6-b628-f9f8cdbcfaf0
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - system.menu.menu-principal-es
+  module:
+    - language
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_menuprincipales_2
+theme: saintgobanpam
+region: header_bottom
+weight: -21
+provider: null
+plugin: 'system_menu_block:menu-principal-es'
+settings:
+  id: 'system_menu_block:menu-principal-es'
+  label: 'Menu Principal ES'
+  label_display: visible
+  provider: system
+  level: 1
+  depth: null
+  expand_all_items: true
+visibility:
+  language:
+    id: language
+    negate: false
+    context_mapping:
+      language: '@language.current_language_context:language_interface'
+    langcodes:
+      es: es

@@ -1,0 +1,21 @@
+uuid: e7ddfccb-4530-4ebd-a474-384513e67e99
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_carousel_arrows
+    - paragraphs.paragraphs_type.carousel_block
+id: paragraph.carousel_block.field_carousel_arrows
+field_name: field_carousel_arrows
+entity_type: paragraph
+bundle: carousel_block
+label: Arrows
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

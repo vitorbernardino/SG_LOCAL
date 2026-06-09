@@ -1,0 +1,81 @@
+.vagas-item--default {
+  @media screen and (max-width: $screen-md-min) {
+    width: 324px !important;
+  }
+  .inner {
+    padding: 18px 32px;
+    @media screen and (max-width: $screen-md-min) {
+      padding: 18px;
+    }
+    box-shadow: 0px 1px 18px 0px #2c3a421a;
+    border-radius: 10px;
+    border: 1px solid lightgray;
+    display: flex;
+    flex-flow: row wrap;
+    gap: 18px;
+    position: relative;
+    > * {
+      flex: 0 0 100%;
+    }
+    .title {
+      //styleName: Heading/H5 Bold;
+      font-family: "Ubuntu" !important;
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 31.2px;
+      text-align: left;
+      color: color(secondary, base);
+      a {
+        color: inherit;
+      }
+    }
+    .views-field-field-subtitulo {
+      font-family: "Ubuntu" !important;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 19px;
+      text-align: left;
+
+      color: color(green, base);
+      flex: 0 0 100%;
+    }
+    > ul {
+      flex: 0 0 100%;
+      @media screen and (min-width: $screen-md-min) {
+        flex: 0 0 auto;
+      }
+      &:last-of-type {
+        flex: 1;
+      }
+    }
+    ul {
+      gap: 0 20px;
+      &.field-created {
+        @media screen and (max-width: $screen-md-min) {
+          position: absolute;
+          top: 15px;
+          right: 18px;
+          gap: 0;
+          @include toRem(font-size, 14);
+        }
+        li {
+          gap: 0 4px;
+        }
+      }
+      li {
+        //styleName: Body/Default;
+        font-family: "Roboto" !important;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        text-align: left;
+
+        gap: 0 12px;
+        color: color(gray, medium);
+        &.field-pais {
+          margin-left: -20px;
+        }
+      }
+    }
+  }
+}

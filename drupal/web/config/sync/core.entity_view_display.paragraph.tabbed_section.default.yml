@@ -1,0 +1,108 @@
+uuid: a27a23ab-d744-40a1-a7be-09ae587bb315
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.tabbed_section.field_bottom_space
+    - field.field.paragraph.tabbed_section.field_detalhe_de_fundo
+    - field.field.paragraph.tabbed_section.field_mobile_bottom_space
+    - field.field.paragraph.tabbed_section.field_mobile_upper_space
+    - field.field.paragraph.tabbed_section.field_section_id
+    - field.field.paragraph.tabbed_section.field_tab_item
+    - field.field.paragraph.tabbed_section.field_tabbed_section_background
+    - field.field.paragraph.tabbed_section.field_tabbed_section_tabs_to_sho
+    - field.field.paragraph.tabbed_section.field_tabbed_section_title
+    - field.field.paragraph.tabbed_section.field_upper_space
+    - paragraphs.paragraphs_type.tabbed_section
+  module:
+    - entity_reference_revisions
+id: paragraph.tabbed_section.default
+targetEntityType: paragraph
+bundle: tabbed_section
+mode: default
+content:
+  field_bottom_space:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_detalhe_de_fundo:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 13
+    region: content
+  field_mobile_bottom_space:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  field_mobile_upper_space:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_tab_item:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 25
+    region: content
+  field_tabbed_section_background:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 27
+    region: content
+  field_tabbed_section_tabs_to_sho:
+    type: number_integer
+    label: above
+    settings:
+      thousand_separator: ''
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 28
+    region: content
+  field_tabbed_section_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 26
+    region: content
+  field_upper_space:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 10
+    region: content
+hidden: {  }

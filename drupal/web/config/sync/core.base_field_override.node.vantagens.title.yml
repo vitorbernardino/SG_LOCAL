@@ -1,0 +1,18 @@
+uuid: 007ba43f-b502-440e-abc7-04cab43e206d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.vantagens
+id: node.vantagens.title
+field_name: title
+entity_type: node
+bundle: vantagens
+label: Título
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

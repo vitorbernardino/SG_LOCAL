@@ -1,0 +1,21 @@
+uuid: 7ccee269-2b99-48e2-928c-08fbf65f51f7
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.tipo_localizacao
+  module:
+    - text
+id: taxonomy_term.tipo_localizacao.description
+field_name: description
+entity_type: taxonomy_term
+bundle: tipo_localizacao
+label: Descrição
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

@@ -1,0 +1,19 @@
+uuid: ea1791a1-72e1-4f27-b454-db67a13e0b51
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_latitude
+    - node.type.localizacoes
+id: node.localizacoes.field_latitude
+field_name: field_latitude
+entity_type: node
+bundle: localizacoes
+label: Latitude
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

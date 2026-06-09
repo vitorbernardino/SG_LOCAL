@@ -1,0 +1,19 @@
+uuid: 9091669d-0a5c-44c4-86a3-d592e4f4be30
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - link
+    - paragraphs
+id: paragraph.field_showcase_cta
+field_name: field_showcase_cta
+entity_type: paragraph
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

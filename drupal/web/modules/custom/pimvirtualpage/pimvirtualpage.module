@@ -1,0 +1,13 @@
+<?php
+
+function pimvirtualpage_preprocess_page(&$variables) {
+    $variables['#attached']['library'][] = 'pimvirtualpage/style';
+}
+
+function pimvirtualpage_theme($existing, $type, $theme, $path) {
+  return [
+    'pim_virtual_page_template' => [
+      'variables' => ['string' => NULL],
+    ],
+  ];
+}

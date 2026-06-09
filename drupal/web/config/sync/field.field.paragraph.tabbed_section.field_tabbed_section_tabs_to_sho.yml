@@ -1,0 +1,25 @@
+uuid: 616664b2-baba-445e-9906-7d5003b64e91
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_tabbed_section_tabs_to_sho
+    - paragraphs.paragraphs_type.tabbed_section
+id: paragraph.tabbed_section.field_tabbed_section_tabs_to_sho
+field_name: field_tabbed_section_tabs_to_sho
+entity_type: paragraph
+bundle: tabbed_section
+label: 'Tabbed Section Tabs to Show'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 4
+default_value_callback: ''
+settings:
+  min: 1
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

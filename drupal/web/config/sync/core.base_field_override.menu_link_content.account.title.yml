@@ -1,0 +1,18 @@
+uuid: db975696-283e-40ad-9d57-7e466578a0c1
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - system.menu.account
+id: menu_link_content.account.title
+field_name: title
+entity_type: menu_link_content
+bundle: account
+label: 'Título do link do menu'
+description: 'O texto a ser usado para este link no menu.'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

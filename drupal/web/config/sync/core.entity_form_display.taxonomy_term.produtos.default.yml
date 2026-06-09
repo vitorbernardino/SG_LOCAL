@@ -1,0 +1,48 @@
+uuid: fc327ec4-91f6-4189-b363-d3672e3a4029
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.produtos.field_cor
+    - taxonomy.vocabulary.produtos
+  module:
+    - color_pickr
+    - path
+    - text
+id: taxonomy_term.produtos.default
+targetEntityType: taxonomy_term
+bundle: produtos
+mode: default
+content:
+  description:
+    type: text_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_cor:
+    type: color_pickr_default
+    weight: 2
+    region: content
+    settings:
+      theme: nano
+    third_party_settings: {  }
+  name:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  langcode: true
+  status: true

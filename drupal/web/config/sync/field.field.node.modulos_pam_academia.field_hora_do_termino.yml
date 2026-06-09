@@ -1,0 +1,19 @@
+uuid: 3f6becdc-5fde-4688-990c-485fc8caac5d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hora_do_termino
+    - node.type.modulos_pam_academia
+id: node.modulos_pam_academia.field_hora_do_termino
+field_name: field_hora_do_termino
+entity_type: node
+bundle: modulos_pam_academia
+label: 'Hora do Término'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: timestamp

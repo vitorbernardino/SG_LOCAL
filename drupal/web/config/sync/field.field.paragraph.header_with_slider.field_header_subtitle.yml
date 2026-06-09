@@ -1,0 +1,19 @@
+uuid: 81dd6b3b-d1c9-403c-abe4-265d37a53677
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_header_subtitle
+    - paragraphs.paragraphs_type.header_with_slider
+id: paragraph.header_with_slider.field_header_subtitle
+field_name: field_header_subtitle
+entity_type: paragraph
+bundle: header_with_slider
+label: 'Header Subtitle'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

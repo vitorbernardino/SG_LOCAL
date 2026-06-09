@@ -1,0 +1,61 @@
+[class*="menu--main"],
+[class*="menu-principal-"] {
+  position: initial;
+  .menu {
+    display: flex;
+    > .menu-item {
+      padding-bottom: 12px;
+    }
+    &-item {
+      text-transform: uppercase;
+      text-align: center;
+      &-link {
+        color: color(secondary, base);
+        display: flex;
+        align-items: center;
+        &.has-children {
+          * {
+            pointer-events: none;
+          }
+        }
+        &:hover {
+          @media screen and (min-width: $screen-lg-min) {
+            color: color(gray, dark);
+          }
+        }
+        span {
+          pointer-events: none;
+        }
+      }
+    }
+  }
+}
+
+.main-menu-wrapper {
+  display: flex;
+  > .main-menu-wrapper-item {
+    padding-bottom: 12px;
+  }
+  &-item {
+    text-transform: uppercase;
+    text-align: center;
+    &-link {
+      color: color(secondary, base);
+      display: flex;
+      align-items: center;
+      &.has-children {
+        * {
+          pointer-events: none;
+        }
+      }
+      &:hover {
+        @media screen and (min-width: $screen-lg-min) {
+          color: color(gray, dark);
+        }
+      }
+      span {
+        pointer-events: none;
+      }
+    }
+  }
+}

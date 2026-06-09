@@ -1,0 +1,23 @@
+uuid: 58099b76-add3-4fd1-8590-2b3da5fd8d02
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_cor
+    - taxonomy.vocabulary.tipo_localizacao
+  module:
+    - color_pickr
+id: taxonomy_term.tipo_localizacao.field_cor
+field_name: field_cor
+entity_type: taxonomy_term
+bundle: tipo_localizacao
+label: Color
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    color_pickr: '#0027FF'
+default_value_callback: ''
+settings: {  }
+field_type: color_pickr_code

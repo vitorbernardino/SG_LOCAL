@@ -1,0 +1,20 @@
+uuid: 7b2115be-a2bf-49b0-b7f4-44bd0a148cfe
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.vagas
+  module:
+    - metatag
+id: node.vagas.metatag
+field_name: metatag
+entity_type: node
+bundle: vagas
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

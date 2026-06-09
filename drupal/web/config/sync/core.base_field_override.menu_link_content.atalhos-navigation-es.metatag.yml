@@ -1,0 +1,20 @@
+uuid: a0a8a905-2764-4286-add7-f2c31b5f9363
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - system.menu.atalhos-navigation-es
+  module:
+    - metatag
+id: menu_link_content.atalhos-navigation-es.metatag
+field_name: metatag
+entity_type: menu_link_content
+bundle: atalhos-navigation-es
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

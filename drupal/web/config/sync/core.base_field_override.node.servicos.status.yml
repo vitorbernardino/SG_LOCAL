@@ -1,0 +1,22 @@
+uuid: cbbf95c4-fa12-4047-95de-be7d1104ec63
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.servicos
+id: node.servicos.status
+field_name: status
+entity_type: node
+bundle: servicos
+label: Publicado
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

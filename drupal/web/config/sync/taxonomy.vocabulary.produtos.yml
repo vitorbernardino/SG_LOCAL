@@ -1,0 +1,9 @@
+uuid: e8a781fa-4c90-421d-8101-2ef4536f2d4e
+langcode: pt-br
+status: true
+dependencies: {  }
+name: Produtos
+vid: produtos
+description: null
+weight: 0
+new_revision: false

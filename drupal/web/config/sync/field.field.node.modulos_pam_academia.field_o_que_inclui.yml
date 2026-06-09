@@ -1,0 +1,19 @@
+uuid: 4a05df06-4e6c-4c71-adbb-f800252dceb7
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_o_que_inclui
+    - node.type.modulos_pam_academia
+id: node.modulos_pam_academia.field_o_que_inclui
+field_name: field_o_que_inclui
+entity_type: node
+bundle: modulos_pam_academia
+label: 'O que inclui'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

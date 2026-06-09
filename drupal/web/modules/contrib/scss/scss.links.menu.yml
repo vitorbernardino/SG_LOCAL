@@ -1,0 +1,5 @@
+scss.admin:
+  title: 'SCSS Compiler'
+  description: 'Settings for SCSS module'
+  route_name: scss.admin
+  parent: system.admin_config_development

@@ -1,0 +1,19 @@
+uuid: d7f6c015-a967-472c-8fee-ba35606a460f
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_youtube_url
+    - paragraphs.paragraphs_type.contact_sidebar
+id: paragraph.contact_sidebar.field_youtube_url
+field_name: field_youtube_url
+entity_type: paragraph
+bundle: contact_sidebar
+label: 'Youtube URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,20 @@
+uuid: ad2babe7-c44a-45e2-8326-8001d66da3a2
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.articulos
+  module:
+    - metatag
+id: node.articulos.metatag
+field_name: metatag
+entity_type: node
+bundle: articulos
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

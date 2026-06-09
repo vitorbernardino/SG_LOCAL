@@ -1,0 +1,546 @@
+.pam-module {
+  &__header {
+    background: linear-gradient(
+      180deg,
+      #efefef -2.14%,
+      rgba(239, 239, 239, 0) 32.03%
+    );
+    padding-top: 48px;
+    padding-bottom: 54px;
+  }
+
+  &__breadcrumbs {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 86px;
+    overflow-x: auto;
+
+    li {
+      font-family: "Roboto" !important;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 24px;
+      text-align: left;
+      color: #4b5d6f;
+      white-space: nowrap;
+
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+
+      svg {
+        margin-left: 12px;
+      }
+
+      &:last-of-type {
+        color: #8095aa;
+      }
+    }
+  }
+
+  &__first-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+
+    &--cover {
+      position: relative;
+      width: 437px;
+      height: 304px;
+
+      &::after {
+        content: "";
+        display: flex;
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        border: 1px solid #e14705;
+        border-radius: 12px;
+        top: -15px;
+        left: -15px;
+      }
+
+      img {
+        width: 100%;
+        border-radius: 8px;
+      }
+    }
+
+    &--info {
+      max-width: 560px;
+    }
+
+    &--title {
+      position: relative;
+      font-family: "Ubuntu" !important;
+      font-size: 36px;
+      font-weight: 700;
+      line-height: 44px;
+      text-align: left;
+      color: #4b5d6f;
+      margin-bottom: 36px;
+
+      &::after {
+        position: absolute;
+        content: "";
+        width: 24px;
+        height: 3px;
+        left: 0;
+        bottom: -8px;
+        background-color: #4b5d6f;
+      }
+    }
+
+    &--text {
+      font-family: "Roboto" !important;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 24px;
+      text-align: left;
+      color: #424242;
+    }
+  }
+
+  &__schedule {
+    position: relative;
+    padding-top: 72px !important;
+    padding-bottom: 65px;
+    min-height: 620px;
+    background-repeat: no-repeat;
+    background-position: right 300px;
+
+    .container {
+      position: relative;
+    }
+
+    &--cover {
+      top: 0;
+      left: 0;
+      position: absolute;
+      height: 200px;
+      width: 100%;
+      background-repeat: no-repeat;
+      background-size: cover;
+      z-index: -1;
+    }
+
+    &--title {
+      position: relative;
+      font-family: "Ubuntu" !important;
+      font-size: 36px;
+      font-weight: 700;
+      line-height: 44px;
+      text-align: left;
+      color: #fff;
+      margin-bottom: 36px;
+
+      &::after {
+        position: absolute;
+        content: "";
+        width: 24px;
+        height: 3px;
+        left: 0;
+        bottom: -8px;
+        background-color: #ffffff;
+      }
+    }
+
+    &--time {
+      font-family: "Roboto" !important;
+      font-size: 19.66px;
+      font-weight: 400;
+      line-height: 31.46px;
+      text-align: left;
+      color: #ffffff;
+    }
+
+    &--header {
+      margin-bottom: 64px;
+    }
+
+    &--halfsize {
+      max-width: 503px;
+      margin-bottom: 40px;
+    }
+
+    &--subtitle {
+      font-family: "Ubuntu" !important;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 28px;
+      text-align: left;
+      color: #4b5d6f;
+      margin-bottom: 16px;
+    }
+
+    &--author {
+      display: flex;
+      align-items: center;
+      font-family: "Roboto" !important;
+      font-size: 19.66px;
+      font-weight: 400;
+      line-height: 31.46px;
+      text-align: left;
+      color: #4b5d6f;
+      margin-bottom: 15px;
+
+      svg {
+        margin-right: 11px;
+      }
+    }
+
+    &--text {
+      font-family: "Roboto" !important;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 24px;
+      text-align: left;
+      color: #424242;
+
+      table tr {
+        display: flex;
+        flex-flow: column;
+      }
+    }
+  }
+}
+
+.m-calendar {
+  position: absolute;
+  top: 35px;
+  right: 133px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  width: 368px;
+  min-height: 351px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 1px 18px 0px #2c3a421a;
+
+  @media (max-width: 768px) {
+    display: none;
+    opacity: 0;
+    width: 90%;
+    left: calc(50% - 45%);
+    z-index: 101;
+    transition: all ease 1s;
+
+    &.active {
+      display: flex;
+      opacity: 1;
+      transition: all ease 1s;
+    }
+  }
+
+  &__mask {
+    display: none;
+
+    @media (max-width: 768px) {
+      position: fixed;
+      background-color: rgba($color: #000000, $alpha: 0.5);
+      width: 100vw;
+      height: 100vh;
+      top: 0;
+      left: 0;
+      z-index: 100;
+      opacity: 0;
+      transition: all ease 1s;
+    }
+
+    &.active {
+      display: block;
+      opacity: 1;
+      transition: all ease 1s;
+    }
+  }
+
+  &__header {
+    background-color: #00448a;
+    height: 68px;
+    border-radius: 12px 12px 0px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 24px;
+    width: 100%;
+    margin-bottom: 20px;
+
+    &--month {
+      font-family: "Ubuntu" !important;
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 31.2px;
+      text-align: left;
+      color: #fff;
+    }
+
+    &--navs {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 62px;
+    }
+
+    &--prev,
+    &--next {
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      background-color: #fff;
+      box-shadow: 0px 1px 18px 0px #2c3a421a;
+
+      svg {
+        stroke: #e14705;
+        fill: #e14705;
+      }
+
+      &:hover {
+        background-color: #e14705;
+
+        svg {
+          stroke: #fff;
+          fill: #fff;
+        }
+      }
+    }
+  }
+
+  .jumbotron {
+    padding: 10px;
+    border: solid 2.47px #f6981c;
+    color: #f6981c;
+    font-size: 32px;
+    line-height: 40.83px;
+
+    h1 {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+
+      span {
+        font-size: 32px;
+        line-height: 40.83px;
+      }
+    }
+    // height: 56.32px;
+  }
+
+  .fa {
+    font-size: 0.5em;
+  }
+
+  table {
+    width: 95%;
+  }
+
+  th {
+    text-align: center;
+  }
+
+  td {
+    padding: 0 0 8px 0;
+    border: 0;
+
+    font-family: "Roboto" !important;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: center;
+    color: #4b5d6f;
+    text-align: center;
+
+    span {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 0;
+      background-color: unset;
+      width: 28px;
+      height: 28px;
+      margin-left: calc(50% - 16px);
+    }
+  }
+
+  td,
+  #year {
+    font-family: monospace;
+  }
+
+  .week-day {
+    font-family: "Roboto" !important;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+    text-align: center;
+    color: #8095aa;
+    height: 20px;
+  }
+
+  .day {
+    cursor: pointer;
+  }
+
+  .day .number {
+    // display: none;
+    transition: all ease 0.2s;
+    color: #4b5d6f;
+  }
+
+  // .day .dot {
+  //   display: block;
+  //   transition: all ease 0.2s;
+  //   font-size: 12px;
+  //   color: #694118;
+  // }
+
+  // .day .dot.featured {
+  //   font-size: 32px;
+  //   color: #f6981c;
+  // }
+
+  .day:hover .number {
+    transition: all ease 0.2s;
+  }
+
+  // .day:hover .dot {
+  //   display: none;
+  //   transition: all ease 0.2s;
+  // }
+
+  .day.today {
+    span {
+      background-color: #1f6795;
+      color: #fff;
+    }
+  }
+
+  .day.eventDay {
+    span {
+      background-color: #e14705;
+      color: #fff;
+    }
+  }
+
+  .day:hover {
+    span {
+      background: #eee;
+    }
+  }
+
+  #about {
+    font-size: 5em !important;
+    position: absolute;
+    top: -35px;
+    right: 15px;
+  }
+
+  #about a {
+    text-decoration: none;
+  }
+
+  &-date {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    // @include d-flex(row, center, center, nowrap);
+
+    &-day {
+      font-size: 150px;
+      line-height: 191.4px;
+      color: #ab2a55;
+      font-weight: 700;
+      margin-right: 32px;
+    }
+
+    &-text {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      // @include d-flex(column, center, center, nowrap);
+
+      &-month {
+        font-size: 64px;
+        line-height: 65px;
+        color: #ab2a55;
+        font-weight: 700;
+      }
+
+      &-week {
+        font-size: 32px;
+        line-height: 40.83px;
+        font-weight: 700;
+        color: #fff;
+        width: 276px;
+        height: 49px;
+        background: linear-gradient(90deg, #f6981c 0%, #faae27 100%);
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        // @include d-flex(row, center, center, nowrap);
+      }
+    }
+  }
+
+  &-title {
+    font-size: 32px;
+    line-height: 40.83px;
+    color: #ab2a55;
+    font-weight: 700;
+    width: 545px;
+  }
+
+  &-body {
+    font-size: 20px;
+    line-height: 25.52px;
+    color: brown;
+    font-weight: 700;
+    margin-top: 8px;
+    width: 545px;
+  }
+
+  &-link {
+    width: 280px;
+    height: 48px;
+    font-size: 32px;
+    line-height: 40.83;
+    color: #fff;
+    margin-top: 48px;
+    text-decoration: none;
+    background: linear-gradient(90deg, #f6981c 0%, #faae27 100%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    // @include d-flex(row, center, center, nowrap);
+  }
+
+  &-header {
+    position: relative;
+    width: 100%;
+    text-align: left;
+    color: #f6981c;
+    font-size: 64px;
+    line-height: 81.66px;
+    margin: 80px 0 52.84px 0;
+
+    &::after {
+      position: absolute;
+      content: "";
+      bottom: -8px;
+      left: 0;
+      width: 176px;
+      height: 12px;
+      background: linear-gradient(90deg, #ab2a55 0%, #a7217a 100%);
+    }
+  }
+}

@@ -1,0 +1,21 @@
+uuid: 7a238373-2f60-4c7f-80fb-8927c6938fac
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_upper_space
+    - paragraphs.paragraphs_type.temas_modulo_pam
+id: paragraph.temas_modulo_pam.field_upper_space
+field_name: field_upper_space
+entity_type: paragraph
+bundle: temas_modulo_pam
+label: 'Upper Space'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 92px
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,22 @@
+uuid: 6354e068-124b-4d6f-89f1-9b6cba1ec0e6
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.testimonials
+id: node.testimonials.promote
+field_name: promote
+entity_type: node
+bundle: testimonials
+label: 'Promovido para a página inicial'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

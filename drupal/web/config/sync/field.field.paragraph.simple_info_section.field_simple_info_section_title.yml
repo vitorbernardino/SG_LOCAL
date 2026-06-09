@@ -1,0 +1,19 @@
+uuid: 6f5fae1e-5e21-47bd-b83b-b34893390cb9
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_simple_info_section_title
+    - paragraphs.paragraphs_type.simple_info_section
+id: paragraph.simple_info_section.field_simple_info_section_title
+field_name: field_simple_info_section_title
+entity_type: paragraph
+bundle: simple_info_section
+label: 'Simple Info Section Title'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

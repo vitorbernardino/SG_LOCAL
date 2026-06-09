@@ -1,0 +1,4 @@
+scss.admin:
+  route_name: scss.admin
+  title: ' SCSS Settings and Compiler'
+  base_route: scss.admin

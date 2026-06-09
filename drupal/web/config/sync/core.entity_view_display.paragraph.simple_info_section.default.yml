@@ -1,0 +1,64 @@
+uuid: 362e3ad8-f80c-4f4d-8b40-0f25b221c409
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.simple_info_section.field_section_id
+    - field.field.paragraph.simple_info_section.field_simple_info_section_backgr
+    - field.field.paragraph.simple_info_section.field_simple_info_section_cta
+    - field.field.paragraph.simple_info_section.field_simple_info_section_text
+    - field.field.paragraph.simple_info_section.field_simple_info_section_title
+    - paragraphs.paragraphs_type.simple_info_section
+  module:
+    - link
+    - text
+id: paragraph.simple_info_section.default
+targetEntityType: paragraph
+bundle: simple_info_section
+mode: default
+content:
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_simple_info_section_backgr:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_simple_info_section_cta:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_simple_info_section_text:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_simple_info_section_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

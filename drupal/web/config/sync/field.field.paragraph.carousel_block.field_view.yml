@@ -1,0 +1,61 @@
+uuid: 275a76f6-2165-425e-aa88-c1f6a0efc05c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_view
+    - paragraphs.paragraphs_type.carousel_block
+  module:
+    - viewfield
+id: paragraph.carousel_block.field_view
+field_name: field_view
+entity_type: paragraph
+bundle: carousel_block
+label: View
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  force_default: false
+  allowed_views:
+    files: files
+    article: article
+    cases: cases
+    content: content
+    downloads: downloads
+    modulos_pam: modulos_pam
+    paginas: paginas
+    servicos: servicos
+    testimonial: testimonial
+    timeline: timeline
+    vantagens: vantagens
+    block_content: '0'
+    media_library: '0'
+    who_s_online: '0'
+    buscar_no_site: '0'
+    comment: '0'
+    comments_recent: '0'
+    content_recent: '0'
+    estados_api: '0'
+    localizacao: '0'
+    media: '0'
+    who_s_new: '0'
+    user_admin_people: '0'
+    frontpage: '0'
+    softwares: '0'
+    webform_submissions: '0'
+    taxonomy_term: '0'
+    vagas: '0'
+    watchdog: '0'
+  allowed_display_types:
+    block: block
+    default: default
+    page: page
+    rest_export: '0'
+    feed: '0'
+    embed: '0'
+  handler: 'default:view'
+  handler_settings: {  }
+field_type: viewfield

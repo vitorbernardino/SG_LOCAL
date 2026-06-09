@@ -1,0 +1,21 @@
+uuid: a1dc7b45-3636-4779-a8d4-7068ae6c49f7
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_pam_module_start_date
+    - paragraphs.paragraphs_type.pam_module_detail
+  module:
+    - datetime
+id: paragraph.pam_module_detail.field_pam_module_start_date
+field_name: field_pam_module_start_date
+entity_type: paragraph
+bundle: pam_module_detail
+label: 'Pam Module Start Date '
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

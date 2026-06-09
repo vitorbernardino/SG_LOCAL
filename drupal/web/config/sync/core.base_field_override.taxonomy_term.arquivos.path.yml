@@ -1,0 +1,20 @@
+uuid: 8352b638-d274-4fbd-8c6f-359b1a79747f
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.arquivos
+  module:
+    - path
+id: taxonomy_term.arquivos.path
+field_name: path
+entity_type: taxonomy_term
+bundle: arquivos
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

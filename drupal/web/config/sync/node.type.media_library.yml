@@ -1,0 +1,17 @@
+uuid: 125c0e79-1e2b-4320-b9b5-5af8175ed881
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: 'Media Library'
+type: media_library
+description: 'Media Library Content'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

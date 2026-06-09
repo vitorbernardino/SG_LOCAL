@@ -1,0 +1,19 @@
+uuid: add3601e-2c54-4b02-b597-2d6576250b72
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_left_table_title
+    - paragraphs.paragraphs_type.comparison_tables_section
+id: paragraph.comparison_tables_section.field_left_table_title
+field_name: field_left_table_title
+entity_type: paragraph
+bundle: comparison_tables_section
+label: 'Left Table Title'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

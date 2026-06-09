@@ -1,0 +1,28 @@
+uuid: 22ac9028-cf96-4eff-a66d-822b2d06e3f9
+langcode: pt-br
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:03c61a00-ed0e-41d0-a010-694389e5591b'
+  module:
+    - block_content
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_beneficiosprodutos
+theme: saintgobanpam
+region: content
+weight: -11
+provider: null
+plugin: 'block_content:03c61a00-ed0e-41d0-a010-694389e5591b'
+settings:
+  id: 'block_content:03c61a00-ed0e-41d0-a010-694389e5591b'
+  label: 'Benefícios Produtos'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/produto/item/*'

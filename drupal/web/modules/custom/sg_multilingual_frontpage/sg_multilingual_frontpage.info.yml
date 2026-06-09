@@ -1,0 +1,11 @@
+name: "SG multilingual front page"
+type: module
+description: "Configurable internal front page path per language for domain-based negotiation."
+package: Saintgobain
+core_version_requirement: ^11
+dependencies:
+  - drupal:language
+  - drupal:node
+  - drupal:system
+  - drupal:path
+  - drupal:path_alias

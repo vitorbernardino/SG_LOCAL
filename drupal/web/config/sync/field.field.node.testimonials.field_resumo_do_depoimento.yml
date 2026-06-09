@@ -1,0 +1,19 @@
+uuid: c153ca50-5e9d-4aab-a812-549b62d0e116
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_resumo_do_depoimento
+    - node.type.testimonials
+id: node.testimonials.field_resumo_do_depoimento
+field_name: field_resumo_do_depoimento
+entity_type: node
+bundle: testimonials
+label: 'Resumo do Depoimento'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

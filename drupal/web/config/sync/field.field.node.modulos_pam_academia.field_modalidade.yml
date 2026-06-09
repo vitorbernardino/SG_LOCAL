@@ -1,0 +1,23 @@
+uuid: e3d20669-0670-4bd9-a3c8-87563742e384
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_modalidade
+    - node.type.modulos_pam_academia
+  module:
+    - options
+id: node.modulos_pam_academia.field_modalidade
+field_name: field_modalidade
+entity_type: node
+bundle: modulos_pam_academia
+label: Modalidade
+description: ''
+required: true
+translatable: true
+default_value:
+  -
+    value: presencial
+default_value_callback: ''
+settings: {  }
+field_type: list_string

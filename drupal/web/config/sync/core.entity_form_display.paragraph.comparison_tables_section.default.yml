@@ -1,0 +1,111 @@
+uuid: 0f761b6f-ae0f-4330-825c-0cb2e273c961
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.comparison_tables_section.field_left_table_image
+    - field.field.paragraph.comparison_tables_section.field_left_table_title
+    - field.field.paragraph.comparison_tables_section.field_left_table_values
+    - field.field.paragraph.comparison_tables_section.field_right_table_image
+    - field.field.paragraph.comparison_tables_section.field_right_table_title
+    - field.field.paragraph.comparison_tables_section.field_right_table_values
+    - field.field.paragraph.comparison_tables_section.field_section_id
+    - paragraphs.paragraphs_type.comparison_tables_section
+  module:
+    - field_group
+    - key_value_field
+    - media_library
+third_party_settings:
+  field_group:
+    group_left_table:
+      children:
+        - field_left_table_image
+        - field_left_table_title
+        - field_left_table_values
+      label: 'Left Table'
+      region: content
+      parent_name: ''
+      weight: 1
+      format_type: details
+      format_settings:
+        classes: ''
+        show_empty_fields: true
+        id: ''
+        open: true
+        description: ''
+        required_fields: true
+    group_right_table:
+      children:
+        - field_right_table_image
+        - field_right_table_title
+        - field_right_table_values
+      label: 'Right Table'
+      region: content
+      parent_name: ''
+      weight: 2
+      format_type: details
+      format_settings:
+        classes: ''
+        show_empty_fields: true
+        id: ''
+        open: true
+        description: ''
+        required_fields: true
+id: paragraph.comparison_tables_section.default
+targetEntityType: paragraph
+bundle: comparison_tables_section
+mode: default
+content:
+  field_left_table_image:
+    type: media_library_widget
+    weight: 3
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_left_table_title:
+    type: string_textfield
+    weight: 4
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_left_table_values:
+    type: key_value_field
+    weight: 5
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_right_table_image:
+    type: media_library_widget
+    weight: 3
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_right_table_title:
+    type: string_textfield
+    weight: 4
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_right_table_values:
+    type: key_value_field
+    weight: 5
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_section_id:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

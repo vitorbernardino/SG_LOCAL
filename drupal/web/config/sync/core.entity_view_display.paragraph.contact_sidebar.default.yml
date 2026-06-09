@@ -1,0 +1,68 @@
+uuid: 01b16273-c7c6-4a36-8656-dab85b6b8a61
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.contact_sidebar.field_facebook_url
+    - field.field.paragraph.contact_sidebar.field_linkedin_url
+    - field.field.paragraph.contact_sidebar.field_lista_de_contato
+    - field.field.paragraph.contact_sidebar.field_resumo
+    - field.field.paragraph.contact_sidebar.field_section_id
+    - field.field.paragraph.contact_sidebar.field_youtube_url
+    - paragraphs.paragraphs_type.contact_sidebar
+  module:
+    - entity_reference_revisions
+id: paragraph.contact_sidebar.default
+targetEntityType: paragraph
+bundle: contact_sidebar
+mode: default
+content:
+  field_facebook_url:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_linkedin_url:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_lista_de_contato:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_resumo:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_youtube_url:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+hidden: {  }

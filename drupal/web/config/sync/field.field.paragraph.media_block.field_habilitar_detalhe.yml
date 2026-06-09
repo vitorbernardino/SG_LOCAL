@@ -1,0 +1,21 @@
+uuid: ad168459-5ab6-4114-9f74-f3b7bf01d961
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_habilitar_detalhe
+    - paragraphs.paragraphs_type.media_block
+id: paragraph.media_block.field_habilitar_detalhe
+field_name: field_habilitar_detalhe
+entity_type: paragraph
+bundle: media_block
+label: 'Habilitar detalhe na imagem'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

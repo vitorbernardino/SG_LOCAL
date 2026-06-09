@@ -1,0 +1,62 @@
+uuid: 0a500753-28ba-43d4-8a66-0de0a33ff347
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.estado.field_pais_de_origem
+    - taxonomy.vocabulary.estado
+  module:
+    - path
+    - text
+id: taxonomy_term.estado.default
+targetEntityType: taxonomy_term
+bundle: estado
+mode: default
+content:
+  description:
+    type: text_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_pais_de_origem:
+    type: entity_reference_autocomplete
+    weight: 1
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 3
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  name:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 5
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden: {  }

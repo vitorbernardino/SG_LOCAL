@@ -1,0 +1,33 @@
+uuid: ca7d2fe7-0cdc-4fef-a9f8-3efbc08201f0
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.field.menu_link_content.atalhos-navigation-es.field_icone
+    - system.menu.atalhos-navigation-es
+  module:
+    - link
+id: menu_link_content.atalhos-navigation-es.default
+targetEntityType: menu_link_content
+bundle: atalhos-navigation-es
+mode: default
+content:
+  field_icone:
+    type: string_textarea
+    weight: 0
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  langcode: true
+  view_mode: true

@@ -1,0 +1,20 @@
+uuid: 5c098841-95f8-46e9-8298-483ba8b921a5
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.user.field_user_info
+  module:
+    - user
+id: user.user.field_user_info
+field_name: field_user_info
+entity_type: user
+bundle: user
+label: 'User Info'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

@@ -1,0 +1,19 @@
+uuid: c3993fa7-9ea3-4326-993f-9f497748d589
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_titulo_do_fundo
+    - node.type.localizacoes
+id: node.localizacoes.field_titulo_do_fundo
+field_name: field_titulo_do_fundo
+entity_type: node
+bundle: localizacoes
+label: 'Titulo do Fundo'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,9 @@
+uuid: e36d0eb4-03f2-44f0-b7da-7a3d4700d00f
+langcode: es
+status: true
+dependencies: {  }
+name: 'Tipo de Download AR'
+vid: tipo_de_download_ar
+description: null
+weight: 0
+new_revision: false

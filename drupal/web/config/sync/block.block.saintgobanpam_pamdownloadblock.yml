@@ -1,0 +1,20 @@
+uuid: 1088e9b5-47ae-44f7-975d-fc004e2a7b36
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - pam_download
+  theme:
+    - saintgobanpam
+id: saintgobanpam_pamdownloadblock
+theme: saintgobanpam
+region: content
+weight: 0
+provider: null
+plugin: pam_download_block
+settings:
+  id: pam_download_block
+  label: 'PAM Download Block'
+  label_display: '0'
+  provider: pam_download
+visibility: {  }

@@ -1,0 +1,391 @@
+@keyframes opacity {
+  from {
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  to {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+html,
+body {
+  @include toRem(font-size, 16);
+  min-width: 375px;
+  animation: opacity 600ms forwards;
+  font-weight: 500;
+  line-height: 1.8;
+  font-family: "Ubuntu", sans-serif;
+  color: color(gray, dark);
+  overflow-x: hidden;
+  * {
+    &:not([class*="fa"]) {
+      font-family: inherit;
+    }
+  }
+  p {
+    font-weight: 400;
+    line-height: 1.4;
+    strong,
+    b {
+      font-weight: bold;
+    }
+    word-break: auto-phrase;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    * {
+      word-break: inherit;
+      word-wrap: inherit;
+      overflow-wrap: inherit;
+    }
+  }
+
+  @for $i from 1 through 3 {
+    h#{$i} {
+      font-weight: bold;
+      word-break: auto-phrase;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+    }
+  }
+}
+
+.container {
+  max-width: 1280px;
+  &-stretch {
+    @media screen and (min-width: $screen-lg-min) {
+      max-width: 752px;
+    }
+  }
+  [class*="container"] {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+.menu {
+  &::after {
+    display: none;
+  }
+  &-item {
+    &-link {
+      gap: 8px;
+    }
+  }
+}
+
+.flex-fill {
+  flex: 1 !important;
+}
+
+table {
+  ul {
+    list-style: initial;
+    padding: 0 15px;
+    ::marker {
+      color: color(secondary, base);
+      height: 0;
+      line-height: 0;
+      @include toRem(font-size, 22);
+    }
+  }
+}
+
+[class*="block-"] {
+  &[style*="background-image"] {
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+  }
+  > [class*="container"] {
+    padding-top: 92px;
+    padding-bottom: 92px;
+    color: color(gray, medium);
+    .section-title {
+      @include toRem(font-size, 36);
+    }
+  }
+  .btn:only-child {
+    min-width: 236px;
+  }
+  [class*="block-"] {
+    > [class*="container"] {
+      padding-top: 0;
+      padding-bottom: 0;
+    }
+  }
+  &#block-saintgobanpam-servicos {
+    @extend .box-degrade-cinza;
+    > [class*="container"] {
+      padding-top: 0;
+      padding-bottom: 0;
+      .section-title {
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        flex-flow: column;
+        & + .subtitle {
+          text-align: center;
+        }
+      }
+    }
+  }
+}
+
+.text {
+  @include toRem(font-size, 16);
+}
+
+[id*="views-exposed-form"] {
+  input,
+  select {
+    @include toRem(font-size, 16);
+    color: color(black, medium);
+    border: 0;
+    background: transparent;
+    padding: 0;
+    margin: 0;
+    box-shadow: none;
+    outline: none;
+  }
+}
+
+.container-inline div,
+.container-inline label {
+  display: inline-flex;
+}
+
+.js-form-type-webform-document-file,
+.my-custom-upload {
+  .description {
+    display: none;
+  }
+
+  .drag-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 153px;
+    border-radius: 8px;
+    border: dashed 1px #a6a6a6;
+    text-align: center;
+    font-family: "Ubuntu" !important;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: center;
+    color: #6c6c6c;
+
+    &.is-invalid {
+      border: dashed 1px #dc3545;
+      color: #dc3545;
+    }
+  }
+}
+
+.doc-preview {
+  small {
+    //styleName: Body Small/Default;
+    font-family: "Ubuntu" !important;
+    font-size: 12px;
+    font-weight: 400;
+    text-align: center;
+    margin-right: 8px;
+    color: #4b5d6f;
+  }
+}
+
+.ligin_wrapper {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .form-logo {
+    width: 165px;
+    height: 62px;
+    background-image: url("../img/pam-logo.png");
+  }
+
+  .form-holder {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+}
+
+.user-login-form {
+  width: 300px;
+
+  .form-control {
+    margin-top: 15px;
+  }
+}
+
+.not-found-page {
+  padding: 175px 0;
+  background-position: bottom;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  background-image: url("../img/media-block-bg.png");
+
+  &__title {
+    font-family: "Ubuntu" !important;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 44px;
+    text-align: center;
+    color: #4b5d6f;
+    margin-bottom: 10px;
+  }
+
+  &__subtitle {
+    font-family: "Roboto" !important;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    text-align: center;
+    color: #424242;
+  }
+}
+
+.default__loader {
+  position: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  left: 0;
+  top: 0;
+  height: 100vh;
+  width: 100vw;
+  background-color: #fff;
+
+  &.inactive {
+    display: none;
+  }
+
+  .loader {
+    width: 80px;
+    aspect-ratio: 2;
+    --c: no-repeat linear-gradient(#046d8b 0 0);
+    background: var(--c), var(--c), var(--c), var(--c), var(--c), var(--c),
+      var(--c);
+    animation: l4-1 1.5s infinite, l4-2 1.5s infinite;
+  }
+  @keyframes l4-1 {
+    0% {
+      background-size: 0 4px, 4px 0, 0 4px, 4px 0, 0 4px, 4px 0, 0 4px;
+    }
+    7.14% {
+      background-size: 25% 4px, 4px 0, 0 4px, 4px 0, 0 4px, 4px 0, 0 4px;
+    }
+    14.29% {
+      background-size: 25% 4px, 4px 50%, 0 4px, 4px 0, 0 4px, 4px 0, 0 4px;
+    }
+    21.43% {
+      background-size: 25% 4px, 4px 50%, 25% 4px, 4px 0, 0 4px, 4px 0, 0 4px;
+    }
+    28.57% {
+      background-size: 25% 4px, 4px 50%, 25% 4px, 4px 100%, 0 4px, 4px 0, 0 4px;
+    }
+    35.71% {
+      background-size: 25% 4px, 4px 50%, 25% 4px, 4px 100%, 25% 4px, 4px 0,
+        0 4px;
+    }
+    42.86% {
+      background-size: 25% 4px, 4px 50%, 25% 4px, 4px 100%, 25% 4px, 4px 50%,
+        0 4px;
+    }
+    49%,
+    51% {
+      background-size: 25% 4px, 4px 50%, 25% 4px, 4px 100%, 25% 4px, 4px 50%,
+        25% 4px;
+    }
+    57.14% {
+      background-size: 0 4px, 4px 50%, 25% 4px, 4px 100%, 25% 4px, 4px 50%,
+        25% 4px;
+    }
+    64.29% {
+      background-size: 0 4px, 4px 0, 25% 4px, 4px 100%, 25% 4px, 4px 50%,
+        25% 4px;
+    }
+    71.43% {
+      background-size: 0 4px, 4px 0, 0 4px, 4px 100%, 25% 4px, 4px 50%, 25% 4px;
+    }
+    78.57% {
+      background-size: 0 4px, 4px 0, 0 4px, 4px 0, 25% 4px, 4px 50%, 25% 4px;
+    }
+    85.71% {
+      background-size: 0 4px, 4px 0, 0 4px, 4px 0, 0 4px, 4px 50%, 25% 4px;
+    }
+    92.86% {
+      background-size: 0 4px, 4px 0, 0 4px, 4px 0, 0 4px, 4px 0, 25% 4px;
+    }
+    100% {
+      background-size: 0 4px, 4px 0, 0 4px, 4px 0, 0 4px, 4px 0, 0 4px;
+    }
+  }
+  @keyframes l4-2 {
+    0%,
+    49.9% {
+      background-position: 0 50%, bottom 20px left 16px, 20px 0, 50% 0,
+        40px 100%, bottom 0 right 16px, 60px 50%;
+    }
+    50%,
+    100% {
+      background-position: right 60px top 50%, 16px 0, right 40px top 0,
+        50% 100%, right 20px bottom 0, right 16px top 20px, 100% 50%;
+    }
+  }
+}
+
+.node-form .dropbutton .dropbutton__items {
+  max-height: 70vh;
+  left: 100px;
+  overflow-y: scroll;
+  right: auto;
+}
+
+.no-result-search {
+  height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+  h1 {
+    font-family: "Ubuntu" !important;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 31.2px;
+    text-align: center;
+    color: #4b5d6f;
+  }
+
+  h2 {
+    font-family: "Roboto" !important;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: center;
+    padding-top: 5px;
+    padding-bottom: 5px;
+  }
+
+  a {
+    font-family: "Roboto" !important;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: center;
+    padding-top: 5px;
+    padding-bottom: 5px;
+  }
+}

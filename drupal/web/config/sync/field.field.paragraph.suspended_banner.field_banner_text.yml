@@ -1,0 +1,30 @@
+uuid: c52c8cc8-df80-4990-8bb8-29bfc425f76e
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_banner_text
+    - filter.format.basic_html
+    - filter.format.full_html
+    - filter.format.plain_text
+    - filter.format.restricted_html
+    - paragraphs.paragraphs_type.suspended_banner
+  module:
+    - text
+id: paragraph.suspended_banner.field_banner_text
+field_name: field_banner_text
+entity_type: paragraph
+bundle: suspended_banner
+label: 'Banner Text'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - restricted_html
+    - full_html
+    - plain_text
+field_type: text_long

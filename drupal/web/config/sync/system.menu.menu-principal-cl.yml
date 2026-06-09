@@ -1,0 +1,8 @@
+uuid: 5097d93c-4898-4d6c-8182-0da55d566709
+langcode: es-cl
+status: true
+dependencies: {  }
+id: menu-principal-cl
+label: 'Menu Principal CL'
+description: ''
+locked: false

@@ -1,0 +1,22 @@
+uuid: 4c5651db-8e61-454a-a85d-87ae35ea3a6e
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.contact_item
+id: paragraph.contact_item.status
+field_name: status
+entity_type: paragraph
+bundle: contact_item
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

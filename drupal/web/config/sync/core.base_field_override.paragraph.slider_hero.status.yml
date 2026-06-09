@@ -1,0 +1,22 @@
+uuid: 79ba36fa-7e24-418e-8412-0dbb2ba91baa
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.slider_hero
+id: paragraph.slider_hero.status
+field_name: status
+entity_type: paragraph
+bundle: slider_hero
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

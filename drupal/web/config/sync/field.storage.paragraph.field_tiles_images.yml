@@ -1,0 +1,20 @@
+uuid: 27782ee9-8d79-4bce-8825-1e8b3996be7c
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - media
+    - paragraphs
+id: paragraph.field_tiles_images
+field_name: field_tiles_images
+entity_type: paragraph
+type: entity_reference
+settings:
+  target_type: media
+module: core
+locked: false
+cardinality: 4
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

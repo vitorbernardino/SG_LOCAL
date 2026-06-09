@@ -1,0 +1,76 @@
+uuid: 08384422-d9e7-4974-93e8-20cfd7d41de4
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.step_by_step.field_section_id
+    - field.field.paragraph.step_by_step.field_step_by_step_cta
+    - field.field.paragraph.step_by_step.field_step_list
+    - field.field.paragraph.step_by_step.field_step_separator
+    - field.field.paragraph.step_by_step.field_step_title
+    - field.field.paragraph.step_by_step.field_steps_background
+    - paragraphs.paragraphs_type.step_by_step
+  module:
+    - entity_reference_revisions
+    - link
+id: paragraph.step_by_step.default
+targetEntityType: paragraph
+bundle: step_by_step
+mode: default
+content:
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_step_by_step_cta:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_step_list:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_step_separator:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_step_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_steps_background:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

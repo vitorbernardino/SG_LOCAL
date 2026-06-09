@@ -1,0 +1,25 @@
+uuid: 0ba8431e-2900-4420-9e23-827493bbe8f9
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - image_effects
+name: single_card_bg
+label: 'Single Card BG'
+effects:
+  713096d1-8b29-4214-8bb4-bdfc6190ba94:
+    uuid: 713096d1-8b29-4214-8bb4-bdfc6190ba94
+    id: image_effects_relative_crop
+    weight: 1
+    data:
+      width: 1835
+      height: 519
+      anchor:
+        width: center
+        height: center
+  f44fe573-771e-4b9d-bd2e-f048195708a7:
+    uuid: f44fe573-771e-4b9d-bd2e-f048195708a7
+    id: image_convert
+    weight: 2
+    data:
+      extension: webp

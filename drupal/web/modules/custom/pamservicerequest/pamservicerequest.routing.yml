@@ -1,0 +1,31 @@
+pamservicerequest.formdemo:
+  path: "/pamservicerequest"
+  defaults:
+    _form: '\Drupal\pamservicerequest\Form\PAMServiceRequestForm'
+    _title: "Form Demo"
+  requirements:
+    _permission: "view pamservicerequest"
+
+pamservicerequest.admin_settings:
+  path: /admin/config/content/pam-service-request
+  defaults:
+    _form: \Drupal\pamservicerequest\Form\PAMServiceRequestSettings
+    _title: PAM Service Request Form Settings
+  requirements:
+    _permission: administer pamservicerequest
+
+pamservicerequest.reports:
+  path: "/admin/reports/pam-service-request"
+  defaults:
+    _controller: '\Drupal\pamservicerequest\Controller\ReportController::report'
+    _title: PAM Service Request Form Subscriptions
+  requirements:
+    _permission: administer pamservicerequest
+
+pamservicerequest.excel_report:
+  path: "/pamservicerequest/report/excel"
+  defaults:
+    _controller: '\Drupal\pamservicerequest\Controller\ReportController::generateExcelReport'
+    _title: "Download Service Request Report"
+  requirements:
+    _permission: "access content"

@@ -1,0 +1,22 @@
+uuid: 017806ba-1c49-4a4f-80c0-0f652d20bb7d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.step_by_step
+id: paragraph.step_by_step.status
+field_name: status
+entity_type: paragraph
+bundle: step_by_step
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

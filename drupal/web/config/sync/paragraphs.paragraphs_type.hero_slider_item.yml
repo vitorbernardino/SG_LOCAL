@@ -1,0 +1,10 @@
+uuid: 65611f8d-fd22-480f-b250-9536e3b24e47
+langcode: pt-br
+status: true
+dependencies: {  }
+id: hero_slider_item
+label: 'Hero Slider Item'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

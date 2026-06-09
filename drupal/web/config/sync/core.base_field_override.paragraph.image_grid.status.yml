@@ -1,0 +1,22 @@
+uuid: 402d9172-1d76-461f-8e6c-d2b4798b5ee9
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.image_grid
+id: paragraph.image_grid.status
+field_name: status
+entity_type: paragraph
+bundle: image_grid
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

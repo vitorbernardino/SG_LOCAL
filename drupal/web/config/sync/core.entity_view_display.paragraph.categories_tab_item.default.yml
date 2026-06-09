@@ -1,0 +1,30 @@
+uuid: 8bdf676b-7005-4113-9772-e1329ee08139
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.categories_tab_item.field_category_id
+    - field.field.paragraph.categories_tab_item.field_category_name
+    - paragraphs.paragraphs_type.categories_tab_item
+id: paragraph.categories_tab_item.default
+targetEntityType: paragraph
+bundle: categories_tab_item
+mode: default
+content:
+  field_category_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_category_name:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

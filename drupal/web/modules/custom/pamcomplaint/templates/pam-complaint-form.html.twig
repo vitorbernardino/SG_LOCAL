@@ -1,0 +1,41 @@
+<div class="container">
+  <h1 class="pam-complaint-form__title">Formulário de denúncia</h1>
+  <div class="pam-complaint-form__row">
+    {{form.identify}}
+  </div>
+  <div class="pam-complaint-form__row different">
+    {{form.name}}
+    {{form.segment}}
+  </div>
+  <div class="pam-complaint-form__row different">
+    {{form.email}}
+    {{form.office}}
+  </div>
+  <h2 class="pam-complaint-form__subtitle">Dados da denúncia</h2>
+  <div class="pam-complaint-form__row">
+    {{form.report}}
+    {{form.place}}
+  </div>
+  <div class="pam-complaint-form__row">
+    {{form.description}}
+  </div>
+  <h2 class="pam-complaint-form__subtitle">Dados complementares</h2>
+  <div class="pam-complaint-form__row">
+    {{form.preview}}
+    {{form.protocol}}
+  </div>
+  <div class="pam-complaint-form__row">
+    {{form.document}}
+  </div>
+  {{form.nid}}
+  {{form.element}}
+  <div class="pam-complaint-form__row justify-center">
+    {{form.actions}}
+  </div>
+  {# <div class="pam-complaint-form__row justify-center">
+    {{form.submit}}
+  </div> #}
+  {{form.form_build_id}}
+  {{form.form_token}}
+  {{form.form_id}}
+</div>

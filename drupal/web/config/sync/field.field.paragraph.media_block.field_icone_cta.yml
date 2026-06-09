@@ -1,0 +1,19 @@
+uuid: 3d1a6b91-7ddc-42c8-b2ce-cf18473bf0ee
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_icone_cta
+    - paragraphs.paragraphs_type.media_block
+id: paragraph.media_block.field_icone_cta
+field_name: field_icone_cta
+entity_type: paragraph
+bundle: media_block
+label: 'Ìcone CTA'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

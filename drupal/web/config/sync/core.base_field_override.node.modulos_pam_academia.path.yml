@@ -1,0 +1,20 @@
+uuid: 3fdaa675-a918-46d2-93f6-189c8f180b3e
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.modulos_pam_academia
+  module:
+    - path
+id: node.modulos_pam_academia.path
+field_name: path
+entity_type: node
+bundle: modulos_pam_academia
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

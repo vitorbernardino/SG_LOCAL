@@ -1,0 +1,18 @@
+uuid: 028f2206-66b3-4622-a7bc-3c8ffadfefdb
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.cidade
+id: taxonomy_term.cidade.name
+field_name: name
+entity_type: taxonomy_term
+bundle: cidade
+label: Nome
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

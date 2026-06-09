@@ -1,0 +1,72 @@
+uuid: fb00d8ee-1ab1-4a95-9713-c5ed1ee19f7e
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_conteudo
+    - node.type.vagas
+    - paragraphs.paragraphs_type.basic_block
+    - paragraphs.paragraphs_type.cards_block
+    - paragraphs.paragraphs_type.carousel_block
+    - paragraphs.paragraphs_type.media_block
+    - paragraphs.paragraphs_type.page_header
+    - paragraphs.paragraphs_type.post_block
+    - paragraphs.paragraphs_type.single_card_panel_block
+    - paragraphs.paragraphs_type.view_block
+  module:
+    - entity_reference_revisions
+id: node.vagas.field_conteudo
+field_name: field_conteudo
+entity_type: node
+bundle: vagas
+label: Conteúdo
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      carousel_block: carousel_block
+      cards_block: cards_block
+      media_block: media_block
+      basic_block: basic_block
+      page_header: page_header
+      post_block: post_block
+      single_card_panel_block: single_card_panel_block
+      view_block: view_block
+    negate: 0
+    target_bundles_drag_drop:
+      basic_block:
+        weight: 9
+        enabled: true
+      cards_block:
+        weight: 6
+        enabled: true
+      cards_item:
+        weight: 7
+        enabled: false
+      carousel_block:
+        weight: 4
+        enabled: true
+      media_block:
+        weight: 8
+        enabled: true
+      page_header:
+        weight: 9
+        enabled: true
+      post_block:
+        weight: 12
+        enabled: true
+      single_card_panel_block:
+        weight: 14
+        enabled: true
+      testimonials:
+        weight: 19
+        enabled: false
+      view_block:
+        weight: 18
+        enabled: true
+field_type: entity_reference_revisions

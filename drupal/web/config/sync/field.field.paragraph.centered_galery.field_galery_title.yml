@@ -1,0 +1,19 @@
+uuid: f507cba8-81eb-498e-bdde-00cd94af1a1e
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_galery_title
+    - paragraphs.paragraphs_type.centered_galery
+id: paragraph.centered_galery.field_galery_title
+field_name: field_galery_title
+entity_type: paragraph
+bundle: centered_galery
+label: 'Galery Title'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

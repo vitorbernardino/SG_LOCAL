@@ -1,0 +1,10 @@
+uuid: 989dfe79-d94f-4664-adaf-93acbee50dce
+langcode: pt-br
+status: true
+dependencies: {  }
+id: pam_module_detail
+label: 'Pam Module Detail'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

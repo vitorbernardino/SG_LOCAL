@@ -1,0 +1,22 @@
+uuid: 34495b95-75a1-4ea5-92e8-2ed6060efe27
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.repeater_block
+id: paragraph.repeater_block.status
+field_name: status
+entity_type: paragraph
+bundle: repeater_block
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

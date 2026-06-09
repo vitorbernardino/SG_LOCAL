@@ -1,0 +1,29 @@
+uuid: 9206fb60-e854-46a5-92f1-97cddf72fd06
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_header_background
+    - media.type.image
+    - paragraphs.paragraphs_type.header_with_slider
+id: paragraph.header_with_slider.field_header_background
+field_name: field_header_background
+entity_type: paragraph
+bundle: header_with_slider
+label: 'Header Background'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

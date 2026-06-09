@@ -1,0 +1,33 @@
+uuid: 22919012-df8c-4e36-bf2a-9031c1afba64
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.channel_item.field_box_title
+    - field.field.paragraph.channel_item.field_channel_contacts
+    - paragraphs.paragraphs_type.channel_item
+  module:
+    - entity_reference_revisions
+id: paragraph.channel_item.default
+targetEntityType: paragraph
+bundle: channel_item
+mode: default
+content:
+  field_box_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_channel_contacts:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

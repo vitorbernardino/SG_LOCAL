@@ -1,0 +1,22 @@
+uuid: bd30e761-660c-45d9-90d8-89067c99cae6
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.articulos
+id: node.articulos.promote
+field_name: promote
+entity_type: node
+bundle: articulos
+label: 'Promovido para a página inicial'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

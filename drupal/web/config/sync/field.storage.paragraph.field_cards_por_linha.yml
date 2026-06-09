@@ -1,0 +1,20 @@
+uuid: e4afc058-6979-4df8-8985-912a1c256424
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_cards_por_linha
+field_name: field_cards_por_linha
+entity_type: paragraph
+type: integer
+settings:
+  unsigned: false
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

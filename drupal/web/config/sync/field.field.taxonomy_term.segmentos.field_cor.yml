@@ -1,0 +1,21 @@
+uuid: 9c7a6e54-172d-464c-bfc1-49e456094451
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_cor
+    - taxonomy.vocabulary.segmentos
+  module:
+    - color_pickr
+id: taxonomy_term.segmentos.field_cor
+field_name: field_cor
+entity_type: taxonomy_term
+bundle: segmentos
+label: Color
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: color_pickr_code

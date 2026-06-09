@@ -1,0 +1,21 @@
+uuid: 32d4eac3-f348-4255-aea7-b63d0e6f8d5e
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.nivel
+  module:
+    - text
+id: taxonomy_term.nivel.description
+field_name: description
+entity_type: taxonomy_term
+bundle: nivel
+label: Descrição
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

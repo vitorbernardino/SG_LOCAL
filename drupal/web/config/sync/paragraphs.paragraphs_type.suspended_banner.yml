@@ -1,0 +1,10 @@
+uuid: 2426cede-ff94-4c76-9b30-2075c0ef5458
+langcode: pt-br
+status: true
+dependencies: {  }
+id: suspended_banner
+label: 'Suspended Banner'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

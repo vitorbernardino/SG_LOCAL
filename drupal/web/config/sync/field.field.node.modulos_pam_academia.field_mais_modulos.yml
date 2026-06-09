@@ -1,0 +1,118 @@
+uuid: 919dd06f-82f4-4ca6-bfc6-a01cacabbeee
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_mais_modulos
+    - node.type.modulos_pam_academia
+    - paragraphs.paragraphs_type.carousel_block
+  module:
+    - entity_reference_revisions
+id: node.modulos_pam_academia.field_mais_modulos
+field_name: field_mais_modulos
+entity_type: node
+bundle: modulos_pam_academia
+label: 'Mais Modulos'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      carousel_block: carousel_block
+    negate: 0
+    target_bundles_drag_drop:
+      accordion_block:
+        weight: 31
+        enabled: false
+      accordion_item:
+        weight: 32
+        enabled: false
+      basic_block:
+        weight: 33
+        enabled: false
+      cards_block:
+        weight: 34
+        enabled: false
+      cards_item:
+        weight: 35
+        enabled: false
+      carousel_block:
+        weight: 36
+        enabled: true
+      categories_tab:
+        weight: 37
+        enabled: false
+      centered_galery:
+        weight: 38
+        enabled: false
+      comparison_tables_section:
+        weight: 39
+        enabled: false
+      form_block:
+        weight: 40
+        enabled: false
+      highlights_block:
+        weight: 41
+        enabled: false
+      media_block:
+        weight: 42
+        enabled: false
+      overflowing_section:
+        weight: 43
+        enabled: false
+      page_header:
+        weight: 44
+        enabled: false
+      post_block:
+        weight: 45
+        enabled: false
+      repeater_block:
+        weight: 46
+        enabled: false
+      showcase:
+        weight: 47
+        enabled: false
+      simple_info_section:
+        weight: 48
+        enabled: false
+      single_card_panel_block:
+        weight: 49
+        enabled: false
+      step_by_step:
+        weight: 50
+        enabled: false
+      step_item:
+        weight: 51
+        enabled: false
+      suspended_banner:
+        weight: 52
+        enabled: false
+      suspended_card:
+        weight: 53
+        enabled: false
+      tabbed_section:
+        weight: 54
+        enabled: false
+      tabbed_section_item:
+        weight: 55
+        enabled: false
+      temas_modulo_pam:
+        weight: 56
+        enabled: false
+      temas_modulo_pam_item:
+        weight: 57
+        enabled: false
+      testimonials:
+        weight: 58
+        enabled: false
+      tiles_section:
+        weight: 59
+        enabled: false
+      view_block:
+        weight: 60
+        enabled: false
+field_type: entity_reference_revisions

@@ -1,0 +1,20 @@
+uuid: 90fbab0a-7d89-46a1-bdc5-c29c0dd9d58f
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - media.type.image
+  module:
+    - path
+id: media.image.path
+field_name: path
+entity_type: media
+bundle: image
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

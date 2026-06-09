@@ -1,0 +1,18 @@
+uuid: 38d0a7ca-28c8-4ad9-8671-45ea8616201e
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.vagas
+id: node.vagas.changed
+field_name: changed
+entity_type: node
+bundle: vagas
+label: Alterado
+description: 'A hora em que node foi editado pela última vez.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

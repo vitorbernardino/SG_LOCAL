@@ -1,0 +1,18 @@
+uuid: 6cb01031-6112-4c1b-bd96-21e59c6c4276
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_full_background
+field_name: field_full_background
+entity_type: paragraph
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

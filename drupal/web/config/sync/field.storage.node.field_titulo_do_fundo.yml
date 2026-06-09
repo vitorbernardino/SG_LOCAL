@@ -1,0 +1,21 @@
+uuid: 835346d8-af58-4acd-994b-d50d21fa5c15
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_titulo_do_fundo
+field_name: field_titulo_do_fundo
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

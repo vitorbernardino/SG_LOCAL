@@ -1,0 +1,7 @@
+sg_multilingual_frontpage.settings:
+  path: '/admin/config/regional/sg-multilingual-frontpage'
+  defaults:
+    _form: '\Drupal\sg_multilingual_frontpage\Form\MultilingualFrontpageSettingsForm'
+    _title: 'Front page by language'
+  requirements:
+    _permission: 'administer site configuration'

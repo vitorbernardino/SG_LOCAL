@@ -1,0 +1,36 @@
+uuid: c9657678-a971-4875-8d34-943930829bcd
+langcode: es
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.downloads_ar.body
+    - node.type.downloads_ar
+  module:
+    - text
+    - user
+id: node.downloads_ar.teaser
+targetEntityType: node
+bundle: downloads_ar
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+  sharing_buttons:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true

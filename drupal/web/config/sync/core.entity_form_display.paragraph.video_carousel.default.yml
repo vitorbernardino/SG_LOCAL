@@ -1,0 +1,40 @@
+uuid: 2103be04-1697-41b6-ac42-2260b965b515
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.video_carousel.field_largura_completa
+    - field.field.paragraph.video_carousel.field_titulo_alternativo
+    - field.field.paragraph.video_carousel.field_video_id
+    - paragraphs.paragraphs_type.video_carousel
+id: paragraph.video_carousel.default
+targetEntityType: paragraph
+bundle: video_carousel
+mode: default
+content:
+  field_largura_completa:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_titulo_alternativo:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_video_id:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

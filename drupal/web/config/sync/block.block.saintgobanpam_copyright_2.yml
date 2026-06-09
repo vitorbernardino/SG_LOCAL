@@ -1,0 +1,28 @@
+uuid: 0791f8e1-3be9-47b0-86d9-9b4edd45ab18
+langcode: pt-br
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:137332d8-4bdf-479d-a444-d1b630deded7'
+  module:
+    - block_content
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_copyright_2
+theme: saintgobanpam
+region: footer_bottom
+weight: -23
+provider: null
+plugin: 'block_content:137332d8-4bdf-479d-a444-d1b630deded7'
+settings:
+  id: 'block_content:137332d8-4bdf-479d-a444-d1b630deded7'
+  label: 'Copyright Block'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: /login

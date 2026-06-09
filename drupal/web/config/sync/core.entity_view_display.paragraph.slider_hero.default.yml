@@ -1,0 +1,33 @@
+uuid: 0e87e0f4-a504-4226-ab5b-0e1f52186786
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.slider_hero.field_header_title
+    - field.field.paragraph.slider_hero.field_slider_items
+    - paragraphs.paragraphs_type.slider_hero
+  module:
+    - entity_reference_revisions
+id: paragraph.slider_hero.default
+targetEntityType: paragraph
+bundle: slider_hero
+mode: default
+content:
+  field_header_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_slider_items:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

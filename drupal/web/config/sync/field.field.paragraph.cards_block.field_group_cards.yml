@@ -1,0 +1,23 @@
+uuid: 6ffee262-cabf-4214-91e2-c2fe85ae99a4
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_group_cards
+    - paragraphs.paragraphs_type.cards_block
+id: paragraph.cards_block.field_group_cards
+field_name: field_group_cards
+entity_type: paragraph
+bundle: cards_block
+label: 'Group Cards'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

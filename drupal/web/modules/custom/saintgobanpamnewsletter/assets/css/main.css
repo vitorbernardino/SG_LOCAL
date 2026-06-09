@@ -1,0 +1,195 @@
+/*!*******************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js!./node_modules/sass-loader/dist/cjs.js!./modules/custom/saintgobanpamnewsletter/assets/css/style.scss ***!
+  \*******************************************************************************************************************************************************/
+.saintgobanpamnewsletter {
+  position: relative;
+  z-index: 10;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center 0;
+  padding: 64px 20px 0; }
+  .saintgobanpamnewsletter .flex-fill, .saintgobanpamnewsletter .btn span, .saintgobanpamnewsletter .container .webform-submission-newsletter-form .webform-confirmation__back a span, .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form .webform-confirmation__back a span, .saintgobanpamnewsletter .container .webform-submission-newsletter-form > .webform-flex,
+  .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form > .webform-flex {
+    flex: 1 !important; }
+  .saintgobanpamnewsletter .btn, .saintgobanpamnewsletter .container .webform-submission-newsletter-form .webform-confirmation__back a,
+  .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form .webform-confirmation__back a {
+    font-weight: bold;
+    text-align: center;
+    padding: 10px 17px;
+    gap: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    border: 1.5px solid transparent;
+    text-align: center;
+    width: 100%;
+    min-width: initial; }
+    .saintgobanpamnewsletter .btn.secondary, .saintgobanpamnewsletter .container .webform-submission-newsletter-form .webform-confirmation__back a,
+    .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form .webform-confirmation__back a {
+      color: #E14705 !important;
+      border-color: #E14705; }
+      .saintgobanpamnewsletter .btn.secondary.variation, .saintgobanpamnewsletter .container .webform-submission-newsletter-form .webform-confirmation__back a.variation,
+      .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form .webform-confirmation__back a.variation, .saintgobanpamnewsletter .btn.secondary:hover, .saintgobanpamnewsletter .container .webform-submission-newsletter-form .webform-confirmation__back a:hover,
+      .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form .webform-confirmation__back a:hover {
+        color: white !important;
+        background-color: #E14705; }
+        .saintgobanpamnewsletter .btn.secondary.variation svg, .saintgobanpamnewsletter .container .webform-submission-newsletter-form .webform-confirmation__back a.variation svg, .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form .webform-confirmation__back a.variation svg, .saintgobanpamnewsletter .btn.secondary:hover svg, .saintgobanpamnewsletter .container .webform-submission-newsletter-form .webform-confirmation__back a:hover svg, .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form .webform-confirmation__back a:hover svg {
+          color: white; }
+          .saintgobanpamnewsletter .btn.secondary.variation svg path, .saintgobanpamnewsletter .container .webform-submission-newsletter-form .webform-confirmation__back a.variation svg path, .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form .webform-confirmation__back a.variation svg path, .saintgobanpamnewsletter .btn.secondary:hover svg path, .saintgobanpamnewsletter .container .webform-submission-newsletter-form .webform-confirmation__back a:hover svg path, .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form .webform-confirmation__back a:hover svg path {
+            stroke: white; }
+  .saintgobanpamnewsletter .form-item--error-message {
+    display: none !important; }
+  .saintgobanpamnewsletter .container {
+    background-color: white;
+    padding: 20px 32px;
+    border-radius: 8px;
+    box-shadow: 0px 1px 18px 0px rgba(44, 58, 66, 0.1);
+    display: flex;
+    flex-flow: column;
+    gap: 11px 0;
+    z-index: 2;
+    position: relative; }
+    .saintgobanpamnewsletter .container .title {
+      font-family: "Ubuntu" !important;
+      font-size: 1.5rem;
+      color: #4b5d6f;
+      font-weight: 700; }
+      @media screen and (min-width: 992px) {
+        .saintgobanpamnewsletter .container .title {
+          font-size: 1.75rem; } }
+    .saintgobanpamnewsletter .container .text {
+      color: #424242;
+      font-family: "Roboto" !important;
+      font-weight: 400;
+      font-size: 0.875rem; }
+      @media screen and (min-width: 992px) {
+        .saintgobanpamnewsletter .container .text {
+          font-size: 1rem; } }
+      .saintgobanpamnewsletter .container .text.success {
+        color: mediumseagreen; }
+    .saintgobanpamnewsletter .container .webform-submission-newsletter-form,
+    .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form {
+      display: flex;
+      flex-flow: column;
+      gap: 16px 0;
+      width: 100%;
+      align-items: flex-end; }
+      .saintgobanpamnewsletter .container .webform-submission-newsletter-form .webform-confirmation,
+      .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form .webform-confirmation {
+        width: 100%; }
+        .saintgobanpamnewsletter .container .webform-submission-newsletter-form .webform-confirmation__message,
+        .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form .webform-confirmation__message {
+          color: #E14705; }
+        .saintgobanpamnewsletter .container .webform-submission-newsletter-form .webform-confirmation__back,
+        .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form .webform-confirmation__back {
+          margin: 0; }
+          .saintgobanpamnewsletter .container .webform-submission-newsletter-form .webform-confirmation__back a,
+          .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form .webform-confirmation__back a {
+            display: inline-flex;
+            justify-content: center; }
+      @media screen and (min-width: 992px) {
+        .saintgobanpamnewsletter .container .webform-submission-newsletter-form,
+        .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form {
+          flex-flow: row wrap;
+          gap: 0; } }
+      @media screen and (min-width: 992px) {
+        .saintgobanpamnewsletter .container .webform-submission-newsletter-form,
+        .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form {
+          gap: 0 15px; }
+          .saintgobanpamnewsletter .container .webform-submission-newsletter-form.is-invalid,
+          .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form.is-invalid {
+            margin-bottom: 34px; } }
+      .saintgobanpamnewsletter .container .webform-submission-newsletter-form > .webform-flex,
+      .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form > .webform-flex {
+        width: 100%; }
+        @media screen and (min-width: 992px) {
+          .saintgobanpamnewsletter .container .webform-submission-newsletter-form > .webform-flex,
+          .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form > .webform-flex {
+            width: auto; } }
+        @media screen and (min-width: 992px) {
+          .saintgobanpamnewsletter .container .webform-submission-newsletter-form > .webform-flex:nth-child(4),
+          .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form > .webform-flex:nth-child(4) {
+            flex: 0 0 auto !important; }
+            .saintgobanpamnewsletter .container .webform-submission-newsletter-form > .webform-flex:nth-child(4) .btn, .saintgobanpamnewsletter .container .webform-submission-newsletter-form > .webform-flex:nth-child(4) .webform-confirmation__back a, .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form .webform-confirmation__back .webform-submission-newsletter-form > .webform-flex:nth-child(4) a,
+            .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form > .webform-flex:nth-child(4) .btn,
+            .saintgobanpamnewsletter .container .webform-submission-newsletter-form .webform-confirmation__back .webform-submission-newsletter-es-form > .webform-flex:nth-child(4) a,
+            .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form > .webform-flex:nth-child(4) .webform-confirmation__back a {
+              width: 158px;
+              height: 44px;
+              line-height: 20px;
+              min-width: initial;
+              padding: 12px;
+              font-size: 1rem;
+              text-align: center;
+              justify-content: center; } }
+        .saintgobanpamnewsletter .container .webform-submission-newsletter-form > .webform-flex .webform-flex--container,
+        .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form > .webform-flex .webform-flex--container {
+          position: relative; }
+          @media screen and (max-width: 992px) {
+            .saintgobanpamnewsletter .container .webform-submission-newsletter-form > .webform-flex .webform-flex--container,
+            .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form > .webform-flex .webform-flex--container {
+              margin: 0; } }
+          .saintgobanpamnewsletter .container .webform-submission-newsletter-form > .webform-flex .webform-flex--container .errors,
+          .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form > .webform-flex .webform-flex--container .errors {
+            font-weight: 400;
+            font-size: 0.75rem;
+            gap: 4px;
+            left: 0;
+            padding-top: 8px; }
+            @media screen and (min-width: 992px) {
+              .saintgobanpamnewsletter .container .webform-submission-newsletter-form > .webform-flex .webform-flex--container .errors,
+              .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form > .webform-flex .webform-flex--container .errors {
+                position: absolute;
+                top: 100%; } }
+            .saintgobanpamnewsletter .container .webform-submission-newsletter-form > .webform-flex .webform-flex--container .errors .error,
+            .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form > .webform-flex .webform-flex--container .errors .error {
+              overflow: hidden;
+              text-overflow: ellipsis;
+              white-space: nowrap;
+              color: red; }
+              .saintgobanpamnewsletter .container .webform-submission-newsletter-form > .webform-flex .webform-flex--container .errors .error:not(:last-child),
+              .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form > .webform-flex .webform-flex--container .errors .error:not(:last-child) {
+                padding-right: 8px; }
+              .saintgobanpamnewsletter .container .webform-submission-newsletter-form > .webform-flex .webform-flex--container .errors .error:last-child,
+              .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form > .webform-flex .webform-flex--container .errors .error:last-child {
+                flex: 1; }
+        .saintgobanpamnewsletter .container .webform-submission-newsletter-form > .webform-flex label,
+        .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form > .webform-flex label {
+          font-family: "Roboto" !important;
+          font-size: 16px;
+          font-weight: 400;
+          line-height: 24px;
+          text-align: left;
+          color: #4b5d6f; }
+        .saintgobanpamnewsletter .container .webform-submission-newsletter-form > .webform-flex select,
+        .saintgobanpamnewsletter .container .webform-submission-newsletter-form > .webform-flex input,
+        .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form > .webform-flex select,
+        .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form > .webform-flex input {
+          font-size: 0.875rem; }
+          .saintgobanpamnewsletter .container .webform-submission-newsletter-form > .webform-flex select:not([type="submit"]),
+          .saintgobanpamnewsletter .container .webform-submission-newsletter-form > .webform-flex input:not([type="submit"]),
+          .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form > .webform-flex select:not([type="submit"]),
+          .saintgobanpamnewsletter .container .webform-submission-newsletter-es-form > .webform-flex input:not([type="submit"]) {
+            padding: 13px;
+            height: 44px;
+            border-radius: 10px;
+            font-style: italic;
+            color: #A6A6A6;
+            border: 1px #A6A6A6 solid; }
+  .saintgobanpamnewsletter .background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 175px;
+    width: 100%;
+    object-fit: cover; }
+
+@media (max-width: 768px) {
+  .saintgobanpamnewsletter .container {
+    padding: 24px 24px; }
+    .saintgobanpamnewsletter .container .title {
+      text-align: center; }
+    .saintgobanpamnewsletter .container .text {
+      text-align: center; } }
+

@@ -1,0 +1,4 @@
+key_value_field:
+  css:
+    component:
+      css/key-value-field-widget.css: {}

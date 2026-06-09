@@ -1,0 +1,46 @@
+uuid: dc1083ea-75cf-41a8-a882-3f5fb48c70bb
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.testimonials.body
+    - field.field.node.testimonials.field_avaliacao
+    - field.field.node.testimonials.field_avatar_do_depoente
+    - field.field.node.testimonials.field_cargo_do_depoente
+    - field.field.node.testimonials.field_nome_do_depoente
+    - field.field.node.testimonials.field_resumo_do_depoimento
+    - node.type.testimonials
+  module:
+    - text
+    - user
+id: node.testimonials.teaser
+targetEntityType: node
+bundle: testimonials
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+  sharing_buttons:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_avaliacao: true
+  field_avatar_do_depoente: true
+  field_cargo_do_depoente: true
+  field_nome_do_depoente: true
+  field_resumo_do_depoimento: true
+  langcode: true

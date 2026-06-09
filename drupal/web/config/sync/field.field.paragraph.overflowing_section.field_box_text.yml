@@ -1,0 +1,24 @@
+uuid: f3907285-065d-41a3-96f7-34303e230aae
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_box_text
+    - filter.format.basic_html
+    - paragraphs.paragraphs_type.overflowing_section
+  module:
+    - text
+id: paragraph.overflowing_section.field_box_text
+field_name: field_box_text
+entity_type: paragraph
+bundle: overflowing_section
+label: 'Box Text'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+field_type: text_long

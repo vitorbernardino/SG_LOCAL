@@ -1,0 +1,38 @@
+uuid: 28446eeb-93ea-4ac4-993d-2067648cada7
+langcode: pt-br
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:3646fd52-3bfe-49dd-a8c2-edf02189c165'
+  module:
+    - blocache
+    - block_content
+    - system
+  theme:
+    - saintgobanpam
+third_party_settings:
+  blocache:
+    overridden: true
+    metadata:
+      max-age: 0
+      contexts:
+        - 'languages:language_interface'
+      tags:
+        - 'config:block.block.saintgobanpam_enderecos'
+id: saintgobanpam_enderecos
+theme: saintgobanpam
+region: footer_col_1
+weight: 0
+provider: null
+plugin: 'block_content:3646fd52-3bfe-49dd-a8c2-edf02189c165'
+settings:
+  id: 'block_content:3646fd52-3bfe-49dd-a8c2-edf02189c165'
+  label: Endereços
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: /login

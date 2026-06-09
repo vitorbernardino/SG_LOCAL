@@ -1,0 +1,41 @@
+uuid: 3499db19-c458-4dd7-8704-cfbfde7555f4
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.tab_form_subject.field_box_title
+    - field.field.paragraph.tab_form_subject.field_contact_title
+    - field.field.paragraph.tab_form_subject.field_section_id
+    - paragraphs.paragraphs_type.tab_form_subject
+id: paragraph.tab_form_subject.default
+targetEntityType: paragraph
+bundle: tab_form_subject
+mode: default
+content:
+  field_box_title:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_contact_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_section_id:
+    type: string_textfield
+    weight: 4
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

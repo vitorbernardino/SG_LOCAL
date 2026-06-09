@@ -1,0 +1,30 @@
+uuid: 89e82661-b63d-46d9-94c4-16c42b11b68a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.softwares.field_content
+    - field.field.node.softwares.field_view_cover
+    - node.type.softwares
+  module:
+    - user
+id: node.softwares.teaser
+targetEntityType: node
+bundle: softwares
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+  sharing_buttons:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_content: true
+  field_view_cover: true
+  langcode: true

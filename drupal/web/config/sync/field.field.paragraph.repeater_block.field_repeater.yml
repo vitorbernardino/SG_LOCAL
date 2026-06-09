@@ -1,0 +1,61 @@
+uuid: 1fa7d419-2f5f-493d-a5be-c9adcd9533e7
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_repeater
+    - paragraphs.paragraphs_type.repeater_block
+    - paragraphs.paragraphs_type.testimonials
+  module:
+    - entity_reference_revisions
+id: paragraph.repeater_block.field_repeater
+field_name: field_repeater
+entity_type: paragraph
+bundle: repeater_block
+label: 'Conteudo (Repeater)'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      testimonials: testimonials
+    negate: 0
+    target_bundles_drag_drop:
+      basic_block:
+        weight: 12
+        enabled: false
+      cards_block:
+        weight: 13
+        enabled: false
+      cards_item:
+        weight: 14
+        enabled: false
+      carousel_block:
+        weight: 15
+        enabled: false
+      media_block:
+        weight: 16
+        enabled: false
+      page_header:
+        weight: 17
+        enabled: false
+      post_block:
+        weight: 18
+        enabled: false
+      repeater_block:
+        weight: 19
+        enabled: false
+      single_card_panel_block:
+        weight: 20
+        enabled: false
+      testimonials:
+        weight: 21
+        enabled: true
+      view_block:
+        weight: 22
+        enabled: false
+field_type: entity_reference_revisions

@@ -1,0 +1,22 @@
+uuid: 837e159c-9379-416d-9d54-9685aed33311
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.cidade
+id: taxonomy_term.cidade.status
+field_name: status
+entity_type: taxonomy_term
+bundle: cidade
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

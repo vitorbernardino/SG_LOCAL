@@ -1,0 +1,21 @@
+uuid: a681a2d9-1fa6-4f8a-81d4-634b7b49e106
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.tipo_de_download
+  module:
+    - text
+id: taxonomy_term.tipo_de_download.description
+field_name: description
+entity_type: taxonomy_term
+bundle: tipo_de_download
+label: Descrição
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

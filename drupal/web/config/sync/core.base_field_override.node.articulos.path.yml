@@ -1,0 +1,20 @@
+uuid: 19f85ad2-bf2c-447b-9996-9ef579ac7c8d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.articulos
+  module:
+    - path
+id: node.articulos.path
+field_name: path
+entity_type: node
+bundle: articulos
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

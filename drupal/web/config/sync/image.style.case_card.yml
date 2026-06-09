@@ -1,0 +1,21 @@
+uuid: 96846546-12d4-4dba-a722-9293eced55a4
+langcode: pt-br
+status: true
+dependencies: {  }
+name: case_card
+label: 'Case Card'
+effects:
+  798f1898-a6f3-4fe0-a9c2-b5701857f96f:
+    uuid: 798f1898-a6f3-4fe0-a9c2-b5701857f96f
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 408
+      height: 229
+      anchor: center-center
+  718a974e-5695-4dad-8a0f-dd1ef0c9bc92:
+    uuid: 718a974e-5695-4dad-8a0f-dd1ef0c9bc92
+    id: image_convert
+    weight: 2
+    data:
+      extension: webp

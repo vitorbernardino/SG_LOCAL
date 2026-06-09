@@ -1,0 +1,38 @@
+uuid: e4e1f66e-eabe-4983-b8c2-59911c80192c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_imagem
+    - paragraphs.paragraphs_type.single_card_panel_block
+  module:
+    - image
+id: paragraph.single_card_panel_block.field_imagem
+field_name: field_imagem
+entity_type: paragraph
+bundle: single_card_panel_block
+label: Background
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'png gif jpg jpeg webp'
+  max_filesize: ''
+  max_resolution: ''
+  min_resolution: ''
+  alt_field: false
+  alt_field_required: true
+  title_field: false
+  title_field_required: false
+  default_image:
+    uuid: ''
+    alt: ''
+    title: ''
+    width: null
+    height: null
+field_type: image

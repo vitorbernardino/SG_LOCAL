@@ -1,0 +1,18 @@
+uuid: 3a5259af-5e62-4ac4-a32e-4189f25c3d96
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - system.menu.atalhos-navigation-es
+id: menu_link_content.atalhos-navigation-es.description
+field_name: description
+entity_type: menu_link_content
+bundle: atalhos-navigation-es
+label: Descrição
+description: 'Exibida quando o mouse passar sobre o link de menu.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

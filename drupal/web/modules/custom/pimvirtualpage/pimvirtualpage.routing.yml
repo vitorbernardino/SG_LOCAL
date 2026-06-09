@@ -1,0 +1,7 @@
+pimvirtualpage.reports:
+  path: "/produto/item/{id}/{url}"
+  defaults:
+    _controller: '\Drupal\pimvirtualpage\Controller\PimVirtualPage::content'
+    _title: Produtos
+  requirements:
+    _permission: "access content"

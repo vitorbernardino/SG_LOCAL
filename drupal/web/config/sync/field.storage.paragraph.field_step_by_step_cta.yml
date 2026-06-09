@@ -1,0 +1,19 @@
+uuid: 4f7219ef-5a38-4eef-9554-6012b1f80ae0
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - link
+    - paragraphs
+id: paragraph.field_step_by_step_cta
+field_name: field_step_by_step_cta
+entity_type: paragraph
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 2
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

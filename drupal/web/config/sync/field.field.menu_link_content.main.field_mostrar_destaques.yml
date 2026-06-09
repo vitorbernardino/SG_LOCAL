@@ -1,0 +1,21 @@
+uuid: 9adb2df1-cc5c-4acc-93c3-0239b846846f
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.menu_link_content.field_mostrar_destaques
+    - system.menu.main
+id: menu_link_content.main.field_mostrar_destaques
+field_name: field_mostrar_destaques
+entity_type: menu_link_content
+bundle: main
+label: 'Exibir destaques'
+description: 'Exibe destaques de menu se houver'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

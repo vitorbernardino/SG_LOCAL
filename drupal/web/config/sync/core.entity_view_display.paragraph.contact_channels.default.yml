@@ -1,0 +1,52 @@
+uuid: b6823f6f-a101-437d-bea9-cf67e32b6ff4
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.contact_channels.field_background
+    - field.field.paragraph.contact_channels.field_channel_list
+    - field.field.paragraph.contact_channels.field_header_title
+    - field.field.paragraph.contact_channels.field_section_id
+    - paragraphs.paragraphs_type.contact_channels
+  module:
+    - entity_reference_revisions
+id: paragraph.contact_channels.default
+targetEntityType: paragraph
+bundle: contact_channels
+mode: default
+content:
+  field_background:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_channel_list:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_header_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

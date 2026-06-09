@@ -1,0 +1,20 @@
+uuid: 4da737b0-5563-46fb-81b5-4978d0a4f54f
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.vantagens
+  module:
+    - path
+id: node.vantagens.path
+field_name: path
+entity_type: node
+bundle: vantagens
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

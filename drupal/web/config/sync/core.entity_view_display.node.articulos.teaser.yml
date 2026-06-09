@@ -1,0 +1,36 @@
+uuid: 545f439a-2aa6-45ab-b78c-524c209adeb7
+langcode: es
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.articulos.body
+    - node.type.articulos
+  module:
+    - text
+    - user
+id: node.articulos.teaser
+targetEntityType: node
+bundle: articulos
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+  sharing_buttons:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true

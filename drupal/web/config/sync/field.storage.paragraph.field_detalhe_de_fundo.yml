@@ -1,0 +1,18 @@
+uuid: ba5ea173-3195-4edd-bcca-7070e71abe47
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_detalhe_de_fundo
+field_name: field_detalhe_de_fundo
+entity_type: paragraph
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

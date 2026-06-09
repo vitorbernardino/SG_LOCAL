@@ -1,0 +1,22 @@
+uuid: 6dbf2668-d4fd-4f27-91b8-65eb88fa57fb
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.downloads_ar
+id: node.downloads_ar.promote
+field_name: promote
+entity_type: node
+bundle: downloads_ar
+label: 'Promovido para a página inicial'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

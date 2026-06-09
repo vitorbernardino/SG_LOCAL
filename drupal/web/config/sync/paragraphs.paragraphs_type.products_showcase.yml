@@ -1,0 +1,10 @@
+uuid: 8caa889d-05bc-4b6f-a430-98d557d69871
+langcode: pt-br
+status: true
+dependencies: {  }
+id: products_showcase
+label: 'Products Showcase'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

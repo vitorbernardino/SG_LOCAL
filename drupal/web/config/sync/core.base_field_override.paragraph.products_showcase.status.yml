@@ -1,0 +1,22 @@
+uuid: 2fe8dc31-8441-42f7-8034-f381eab7e2c1
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.products_showcase
+id: paragraph.products_showcase.status
+field_name: status
+entity_type: paragraph
+bundle: products_showcase
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

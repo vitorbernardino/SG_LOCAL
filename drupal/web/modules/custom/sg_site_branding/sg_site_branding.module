@@ -1,0 +1,49 @@
+<?php
+
+use Drupal\Core\Form\FormStateInterface;
+
+function sg_site_branding_get_tagline($langcode = NULL) {
+  static $cache = [];
+  $langcode = $langcode ?: \Drupal::languageManager()->getCurrentLanguage()->getId();
+  if (array_key_exists($langcode, $cache)) {
+    return $cache[$langcode];
+  }
+  $taglines = \Drupal::config('sg_site_branding.settings')->get('taglines') ?: [];
+  $cache[$langcode] = trim((string) ($taglines[$langcode] ?? ''));
+  return $cache[$langcode];
+}
+
+function sg_site_branding_form_system_site_information_settings_alter(array &$form, FormStateInterface $form_state) {
+  $config = \Drupal::config('sg_site_branding.settings');
+  $taglines = $config->get('taglines') ?: [];
+  $form['header_taglines'] = [
+    '#type' => 'details',
+    '#title' => t('Header tagline'),
+    '#description' => t('Text displayed next to the search field in the header.'),
+    '#open' => TRUE,
+    '#tree' => TRUE,
+    '#weight' => 50,
+  ];
+  foreach (\Drupal::languageManager()->getLanguages() as $langcode => $language) {
+    $default = $taglines[$langcode] ?? '';
+    if ($default === '' && $langcode === 'pt-br' && !$config->isNew()) {
+      $default = 'O Caminho Seguro das Águas';
+    }
+    $form['header_taglines'][$langcode] = [
+      '#type' => 'textfield',
+      '#title' => t('Tagline') . ' (' . $language->getName() . ')',
+      '#default_value' => $default,
+      '#maxlength' => 255,
+    ];
+  }
+  $form['#submit'][] = 'sg_site_branding_site_information_submit';
+}
+
+function sg_site_branding_site_information_submit(array &$form, FormStateInterface $form_state) {
+  $values = $form_state->getValue('header_taglines') ?? [];
+  $taglines = [];
+  foreach (\Drupal::languageManager()->getLanguages() as $langcode => $language) {
+    $taglines[$langcode] = trim((string) ($values[$langcode] ?? ''));
+  }
+  \Drupal::configFactory()->getEditable('sg_site_branding.settings')->set('taglines', $taglines)->save();
+}

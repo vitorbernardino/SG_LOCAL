@@ -1,0 +1,20 @@
+uuid: 12c67d60-d0cd-48d1-83af-9b3706ffe068
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.cases
+  module:
+    - path
+id: node.cases.path
+field_name: path
+entity_type: node
+bundle: cases
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

@@ -1,0 +1,31 @@
+uuid: 4d06e543-ee8f-4da0-bb4d-76e4d617f736
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.produtos.field_cor
+    - taxonomy.vocabulary.produtos
+  module:
+    - color_pickr
+    - text
+id: taxonomy_term.produtos.default
+targetEntityType: taxonomy_term
+bundle: produtos
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_cor:
+    type: color_pickr_circle
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  langcode: true

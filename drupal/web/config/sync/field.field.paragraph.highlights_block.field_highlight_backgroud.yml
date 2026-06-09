@@ -1,0 +1,29 @@
+uuid: b63b5fb4-9651-47f8-b353-333ac05aab09
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_highlight_backgroud
+    - media.type.image
+    - paragraphs.paragraphs_type.highlights_block
+id: paragraph.highlights_block.field_highlight_backgroud
+field_name: field_highlight_backgroud
+entity_type: paragraph
+bundle: highlights_block
+label: 'highlight backgroud'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

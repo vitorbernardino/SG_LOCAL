@@ -1,0 +1,123 @@
+uuid: 5badcc23-e9ad-4d89-8c55-20309e51f248
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.highlights_block.field_first_highlight_card_backg
+    - field.field.paragraph.highlights_block.field_first_highlight_cta
+    - field.field.paragraph.highlights_block.field_first_highlight_title
+    - field.field.paragraph.highlights_block.field_highlight_backgroud
+    - field.field.paragraph.highlights_block.field_second_highlight_card_back
+    - field.field.paragraph.highlights_block.field_second_highlight_cta
+    - field.field.paragraph.highlights_block.field_second_highlight_title
+    - field.field.paragraph.highlights_block.field_section_id
+    - paragraphs.paragraphs_type.highlights_block
+  module:
+    - field_group
+    - link
+    - media_library
+third_party_settings:
+  field_group:
+    group_first_highlight:
+      children:
+        - field_first_highlight_title
+        - field_first_highlight_cta
+        - field_first_highlight_card_backg
+      label: 'First Highlight'
+      region: content
+      parent_name: ''
+      weight: 2
+      format_type: details
+      format_settings:
+        classes: ''
+        show_empty_fields: true
+        id: ''
+        open: true
+        description: ''
+        required_fields: true
+    group_second_highlight:
+      children:
+        - field_second_highlight_title
+        - field_second_highlight_cta
+        - field_second_highlight_card_back
+      label: 'Second Highlight'
+      region: content
+      parent_name: ''
+      weight: 3
+      format_type: details
+      format_settings:
+        classes: ''
+        show_empty_fields: true
+        id: ''
+        open: true
+        description: ''
+        required_fields: true
+id: paragraph.highlights_block.default
+targetEntityType: paragraph
+bundle: highlights_block
+mode: default
+content:
+  field_first_highlight_card_backg:
+    type: media_library_widget
+    weight: 4
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_first_highlight_cta:
+    type: link_default
+    weight: 3
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_first_highlight_title:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_highlight_backgroud:
+    type: media_library_widget
+    weight: 1
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_second_highlight_card_back:
+    type: media_library_widget
+    weight: 5
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_second_highlight_cta:
+    type: link_default
+    weight: 4
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_second_highlight_title:
+    type: string_textfield
+    weight: 3
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_section_id:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

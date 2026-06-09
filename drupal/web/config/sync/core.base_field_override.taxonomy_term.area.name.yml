@@ -1,0 +1,18 @@
+uuid: 9195f0c9-95e7-4829-872b-72dba693fe01
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.area
+id: taxonomy_term.area.name
+field_name: name
+entity_type: taxonomy_term
+bundle: area
+label: Nome
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

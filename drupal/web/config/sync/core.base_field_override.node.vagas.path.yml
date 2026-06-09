@@ -1,0 +1,20 @@
+uuid: cc23d135-f2e0-4313-a256-9647d402d1df
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.vagas
+  module:
+    - path
+id: node.vagas.path
+field_name: path
+entity_type: node
+bundle: vagas
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

@@ -1,0 +1,28 @@
+uuid: 530eb1db-0115-4325-b77c-19972b9e0a10
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_pam_module_detail_content
+    - filter.format.basic_html
+    - filter.format.full_html
+    - filter.format.restricted_html
+    - paragraphs.paragraphs_type.pam_module_detail
+  module:
+    - text
+id: paragraph.pam_module_detail.field_pam_module_detail_content
+field_name: field_pam_module_detail_content
+entity_type: paragraph
+bundle: pam_module_detail
+label: 'Pam Module Detail Content'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - basic_html
+    - restricted_html
+    - full_html
+field_type: text_long

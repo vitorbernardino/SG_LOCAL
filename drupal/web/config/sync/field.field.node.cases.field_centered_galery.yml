@@ -1,0 +1,139 @@
+uuid: 736b3654-3c84-4078-a66e-2222f629574a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_centered_galery
+    - node.type.cases
+    - paragraphs.paragraphs_type.centered_galery
+  module:
+    - entity_reference_revisions
+id: node.cases.field_centered_galery
+field_name: field_centered_galery
+entity_type: node
+bundle: cases
+label: 'Centered Galery'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      centered_galery: centered_galery
+    negate: 0
+    target_bundles_drag_drop:
+      accordion_block:
+        weight: 38
+        enabled: false
+      accordion_item:
+        weight: 39
+        enabled: false
+      basic_block:
+        weight: 40
+        enabled: false
+      cards_block:
+        weight: 41
+        enabled: false
+      cards_item:
+        weight: 42
+        enabled: false
+      carousel_block:
+        weight: 43
+        enabled: false
+      categories_tab:
+        weight: 44
+        enabled: false
+      centered_galery:
+        weight: 45
+        enabled: true
+      centered_galery_item:
+        weight: 46
+        enabled: false
+      comparison_tables_section:
+        weight: 47
+        enabled: false
+      form_block:
+        weight: 48
+        enabled: false
+      header_with_slider:
+        weight: 49
+        enabled: false
+      highlights_block:
+        weight: 50
+        enabled: false
+      image_grid:
+        weight: 51
+        enabled: false
+      media_block:
+        weight: 52
+        enabled: false
+      overflowing_section:
+        weight: 53
+        enabled: false
+      page_header:
+        weight: 54
+        enabled: false
+      pam_module_detail:
+        weight: 55
+        enabled: false
+      post_block:
+        weight: 56
+        enabled: false
+      products_showcase:
+        weight: 57
+        enabled: false
+      repeater_block:
+        weight: 58
+        enabled: false
+      showcase:
+        weight: 59
+        enabled: false
+      simple_info_section:
+        weight: 60
+        enabled: false
+      simple_list:
+        weight: 61
+        enabled: false
+      single_card_panel_block:
+        weight: 62
+        enabled: false
+      step_by_step:
+        weight: 63
+        enabled: false
+      step_item:
+        weight: 64
+        enabled: false
+      suspended_banner:
+        weight: 65
+        enabled: false
+      suspended_card:
+        weight: 66
+        enabled: false
+      tabbed_section:
+        weight: 67
+        enabled: false
+      tabbed_section_item:
+        weight: 68
+        enabled: false
+      temas_modulo_pam:
+        weight: 69
+        enabled: false
+      temas_modulo_pam_item:
+        weight: 70
+        enabled: false
+      testimonials:
+        weight: 71
+        enabled: false
+      tiles_section:
+        weight: 72
+        enabled: false
+      video_carousel:
+        weight: 73
+        enabled: false
+      view_block:
+        weight: 74
+        enabled: false
+field_type: entity_reference_revisions

@@ -1,0 +1,40 @@
+{#
+/**
+ * @file
+ * Default theme implementation for a select element.
+ *
+ * Available variables:
+ * - attributes: HTML attributes for the <select> tag.
+ * - options: The <option> element children.
+ *
+ * @see template_preprocess_select()
+ *
+ * @ingroup themeable
+ */
+#}
+
+
+{%
+  set classes = [
+    'd-flex flex-wrap align-items-start justify-content-between',
+    'js-form-item',
+    'form-item',
+    'js-form-type-' ~ type|clean_class,
+    'form-item-' ~ name|clean_class,
+    'js-form-item-' ~ name|clean_class,
+    title_display not in ['after', 'before'] ? 'form-no-label',
+    disabled == 'disabled' ? 'form-disabled',
+    errors ? 'form-item--error',
+  ]
+%}
+<div{{ attributes.addClass(classes) }}>
+  <span class="flex-fill select-wrapper">
+    {{ children }}
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M12.5301 16.2792C12.3895 16.4196 12.1988 16.4985 12.0001 16.4985C11.8013 16.4985 11.6107 16.4196 11.4701 16.2792L3.97009 8.77918C3.83761 8.637 3.76549 8.44896 3.76892 8.25465C3.77234 8.06035 3.85106 7.87497 3.98847 7.73755C4.12588 7.60014 4.31127 7.52143 4.50557 7.518C4.69987 7.51457 4.88792 7.5867 5.03009 7.71918L12.0001 14.6892L18.9701 7.71918C19.0388 7.64549 19.1216 7.58639 19.2136 7.5454C19.3056 7.5044 19.4049 7.48236 19.5056 7.48059C19.6063 7.47881 19.7063 7.49733 19.7997 7.53505C19.8931 7.57278 19.9779 7.62892 20.0491 7.70014C20.1203 7.77136 20.1765 7.85619 20.2142 7.94958C20.2519 8.04297 20.2705 8.143 20.2687 8.2437C20.2669 8.3444 20.2449 8.44372 20.2039 8.53571C20.1629 8.62771 20.1038 8.71051 20.0301 8.77918L12.5301 16.2792Z" fill="#4B5D6F" stroke="#4B5D6F" stroke-width="0.5"/>
+    </svg>
+  </span>
+  <span class="d-none d-md-block">
+    <button class="d-inline-flex justify-content-center align-items-center text-center btn secondary variation">Buscar</button>
+  </span>
+</div>

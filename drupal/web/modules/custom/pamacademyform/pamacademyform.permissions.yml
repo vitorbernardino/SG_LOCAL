@@ -1,0 +1,10 @@
+view pamacademyform:
+  title: "View Pam Academy Form"
+  description: "View and submit PAM Academy Forms"
+access pamacademyform report:
+  title: "Access Subscriptions List"
+  description: "Access List of PAM Academy subscriptions"
+administer pamacademyform:
+  title: "Administer Pam Academy Subscriptions"
+  description: "Access the Pam Academy Form administrative settings page."
+  restrict access: true

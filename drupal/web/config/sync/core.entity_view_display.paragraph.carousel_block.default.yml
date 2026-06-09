@@ -1,0 +1,152 @@
+uuid: e728449c-bbba-40b1-afe4-705d25ce4b93
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.carousel_block.field_bottom_space
+    - field.field.paragraph.carousel_block.field_carousel_adaptive_height
+    - field.field.paragraph.carousel_block.field_carousel_arrows
+    - field.field.paragraph.carousel_block.field_carousel_autoplay
+    - field.field.paragraph.carousel_block.field_carousel_center_mode
+    - field.field.paragraph.carousel_block.field_carousel_dots
+    - field.field.paragraph.carousel_block.field_carousel_infinite
+    - field.field.paragraph.carousel_block.field_carousel_slides_to_show
+    - field.field.paragraph.carousel_block.field_conteudo
+    - field.field.paragraph.carousel_block.field_cta
+    - field.field.paragraph.carousel_block.field_detalhe_de_fundo
+    - field.field.paragraph.carousel_block.field_imagem
+    - field.field.paragraph.carousel_block.field_largura_completa
+    - field.field.paragraph.carousel_block.field_lighten_title
+    - field.field.paragraph.carousel_block.field_mobile_bottom_space
+    - field.field.paragraph.carousel_block.field_mobile_upper_space
+    - field.field.paragraph.carousel_block.field_section_id
+    - field.field.paragraph.carousel_block.field_subtitulo
+    - field.field.paragraph.carousel_block.field_titulo_alternativo
+    - field.field.paragraph.carousel_block.field_upper_space
+    - field.field.paragraph.carousel_block.field_view
+    - paragraphs.paragraphs_type.carousel_block
+  module:
+    - link
+    - viewfield
+id: paragraph.carousel_block.default
+targetEntityType: paragraph
+bundle: carousel_block
+mode: default
+content:
+  field_bottom_space:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_conteudo:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: true
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_cta:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_detalhe_de_fundo:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 13
+    region: content
+  field_lighten_title:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_mobile_bottom_space:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  field_mobile_upper_space:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_subtitulo:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_titulo_alternativo:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_upper_space:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_view:
+    type: viewfield_default
+    label: hidden
+    settings:
+      view_title: hidden
+      always_build_output: false
+      empty_view_title: hidden
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  field_carousel_adaptive_height: true
+  field_carousel_arrows: true
+  field_carousel_autoplay: true
+  field_carousel_center_mode: true
+  field_carousel_dots: true
+  field_carousel_infinite: true
+  field_carousel_slides_to_show: true
+  field_imagem: true
+  field_largura_completa: true

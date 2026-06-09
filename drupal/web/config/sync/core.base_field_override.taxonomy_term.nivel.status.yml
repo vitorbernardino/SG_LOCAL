@@ -1,0 +1,22 @@
+uuid: aafdaa48-fd37-4d5d-978d-85c5bd6f5c93
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.nivel
+id: taxonomy_term.nivel.status
+field_name: status
+entity_type: taxonomy_term
+bundle: nivel
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

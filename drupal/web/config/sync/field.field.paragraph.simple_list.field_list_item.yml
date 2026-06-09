@@ -1,0 +1,19 @@
+uuid: 2f7fc74f-f853-40c4-85bd-fbc6813d9d6d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_list_item
+    - paragraphs.paragraphs_type.simple_list
+id: paragraph.simple_list.field_list_item
+field_name: field_list_item
+entity_type: paragraph
+bundle: simple_list
+label: 'List Item'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

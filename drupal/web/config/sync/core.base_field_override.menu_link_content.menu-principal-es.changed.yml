@@ -1,0 +1,18 @@
+uuid: db691467-4457-4ad6-b6ea-c0fea7b4f35b
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - system.menu.menu-principal-es
+id: menu_link_content.menu-principal-es.changed
+field_name: changed
+entity_type: menu_link_content
+bundle: menu-principal-es
+label: Alterado
+description: 'O horário em que o link de menu foi editado pela última vez.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

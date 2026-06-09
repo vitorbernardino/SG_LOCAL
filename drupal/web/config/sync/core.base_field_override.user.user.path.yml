@@ -1,0 +1,19 @@
+uuid: c5cdf593-2e8d-455e-a5b2-515ec6258508
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - path
+    - user
+id: user.user.path
+field_name: path
+entity_type: user
+bundle: user
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

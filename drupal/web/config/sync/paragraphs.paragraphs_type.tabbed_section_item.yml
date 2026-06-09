@@ -1,0 +1,10 @@
+uuid: 1f7e3a0a-0f5c-4f61-982e-3d698ce4ce64
+langcode: pt-br
+status: true
+dependencies: {  }
+id: tabbed_section_item
+label: 'Tabbed Section Item'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

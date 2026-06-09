@@ -1,0 +1,31 @@
+uuid: c0017e6a-c21c-4223-9942-3670100cd033
+langcode: pt-br
+status: false
+dependencies:
+  module:
+    - blocache
+    - suggestion
+  theme:
+    - saintgobanpam
+third_party_settings:
+  blocache:
+    overridden: true
+    metadata:
+      max-age: 0
+      contexts:
+        - 'languages:language_interface'
+      tags:
+        - 'config:block.block.saintgobanpam_suggestionsearch'
+id: saintgobanpam_suggestionsearch
+theme: saintgobanpam
+region: header_top
+weight: -17
+provider: null
+plugin: suggestion_block
+settings:
+  id: suggestion_block
+  label: 'Suggestion Search'
+  label_display: '0'
+  provider: suggestion
+  action: /search/node
+visibility: {  }

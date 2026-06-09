@@ -1,0 +1,28 @@
+title: 'Hoja informativa'
+description: '<p>Formulario de boletín</p>'
+elements: |
+  label_nome:
+    '#title': Nombre
+  nome:
+    '#title': Nombre
+    '#placeholder': Nombre
+    '#required_error': 'Campo obligatorio'
+  label_email:
+    '#title': 'Correo electrónico'
+  e_mail:
+    '#title': 'Correo electrónico'
+    '#placeholder': 'Correo electrónico'
+    '#required_error': 'Campo obligatorio'
+    '#pattern_error': 'El campo tiene un formato no válido.'
+  label_grupos_de_interesse:
+    '#title': 'Grupos de interés'
+  grupos_de_interesse:
+    '#title': 'Grupos de interés'
+    '#required_error': 'Campo obligatorio'
+  actions:
+    '#title': 'Botón(es) de enviar'
+    '#submit__label': Registrar
+settings:
+  confirmation_title: 'Registrado exitosamente'
+  confirmation_message: '<p><strong>¡Felicidades! ¡Te has registrado exitosamente en nuestro Newsletter!</strong></p>'
+  confirmation_back_label: 'para volver'

@@ -1,0 +1,18 @@
+uuid: 8fc9b88d-5fde-443e-8d60-b4e3692fafe2
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.channel_item
+id: paragraph.channel_item.created
+field_name: created
+entity_type: paragraph
+bundle: channel_item
+label: 'Escrito em'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

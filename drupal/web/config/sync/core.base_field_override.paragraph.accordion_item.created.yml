@@ -1,0 +1,18 @@
+uuid: df62fae9-3069-4bab-9148-d28702f40a68
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.accordion_item
+id: paragraph.accordion_item.created
+field_name: created
+entity_type: paragraph
+bundle: accordion_item
+label: 'Escrito em'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

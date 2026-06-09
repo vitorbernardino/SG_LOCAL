@@ -1,0 +1,20 @@
+uuid: 41811b1f-c93d-49a6-a47e-ed79742a5069
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.artigos
+  module:
+    - path
+id: taxonomy_term.artigos.path
+field_name: path
+entity_type: taxonomy_term
+bundle: artigos
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

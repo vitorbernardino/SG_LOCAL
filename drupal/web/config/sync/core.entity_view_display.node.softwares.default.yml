@@ -1,0 +1,46 @@
+uuid: d8ce86c4-76e5-4549-b18c-ab674f0f7e64
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.node.softwares.field_content
+    - field.field.node.softwares.field_view_cover
+    - node.type.softwares
+  module:
+    - entity_reference_revisions
+    - user
+id: node.softwares.default
+targetEntityType: node
+bundle: softwares
+mode: default
+content:
+  field_content:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_view_cover:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  sharing_buttons:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  langcode: true

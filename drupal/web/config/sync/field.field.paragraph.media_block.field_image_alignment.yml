@@ -1,0 +1,23 @@
+uuid: 092af9d0-6371-48ce-adf7-038bf1a44448
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_image_alignment
+    - paragraphs.paragraphs_type.media_block
+  module:
+    - options
+id: paragraph.media_block.field_image_alignment
+field_name: field_image_alignment
+entity_type: paragraph
+bundle: media_block
+label: 'Image Alignment'
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings: {  }
+field_type: list_integer

@@ -1,0 +1,27 @@
+uuid: 7280923e-7046-46d9-a6d2-5bc7076bf4fa
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - image_effects
+name: hero_bg
+label: 'Hero BG'
+effects:
+  d03f5a1a-3503-463a-bbe1-572a17095337:
+    uuid: d03f5a1a-3503-463a-bbe1-572a17095337
+    id: image_effects_background
+    weight: 1
+    data:
+      background_image: ''
+      background_image_width: null
+      background_image_height: null
+      placement: center-center
+      x_offset: 0
+      y_offset: 0
+      opacity: 100
+  aad08aa7-589a-48d3-aa62-bfe9e243ead2:
+    uuid: aad08aa7-589a-48d3-aa62-bfe9e243ead2
+    id: image_convert
+    weight: 2
+    data:
+      extension: webp

@@ -1,0 +1,46 @@
+<div class="pam-download-form__modal">
+    <span class="pam-download-form__modal--close">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M10.0477 8.35136C9.82018 8.1394 9.51931 8.024 9.20842 8.02948C8.89754 8.03497 8.60093 8.16091 8.38106 8.38077C8.1612 8.60063 8.03526 8.89725 8.02978 9.20813C8.02429 9.51901 8.13969 9.81988 8.35166 10.0474L14.3037 15.9994L8.35166 21.9514C8.23376 22.0612 8.1392 22.1937 8.07361 22.3409C8.00802 22.4881 7.97276 22.647 7.96991 22.8081C7.96707 22.9693 7.99671 23.1293 8.05706 23.2787C8.11742 23.4281 8.20725 23.5639 8.3212 23.6778C8.43515 23.7918 8.57088 23.8816 8.7203 23.942C8.86972 24.0023 9.02977 24.032 9.1909 24.0291C9.35202 24.0263 9.51092 23.991 9.65812 23.9254C9.80532 23.8598 9.9378 23.7653 10.0477 23.6474L15.9997 17.6954L21.9517 23.6474C22.0615 23.7653 22.194 23.8598 22.3412 23.9254C22.4884 23.991 22.6473 24.0263 22.8084 24.0291C22.9696 24.032 23.1296 24.0023 23.279 23.942C23.4284 23.8816 23.5642 23.7918 23.6781 23.6778C23.7921 23.5639 23.8819 23.4281 23.9423 23.2787C24.0026 23.1293 24.0323 22.9693 24.0294 22.8081C24.0266 22.647 23.9913 22.4881 23.9257 22.3409C23.8601 22.1937 23.7656 22.0612 23.6477 21.9514L17.6957 15.9994L23.6477 10.0474C23.8596 9.81988 23.975 9.51901 23.9695 9.20813C23.9641 8.89725 23.8381 8.60063 23.6183 8.38077C23.3984 8.16091 23.1018 8.03497 22.7909 8.02948C22.48 8.024 22.1791 8.1394 21.9517 8.35136L15.9997 14.3034L10.0477 8.35136Z" fill="#6C6C6C"/>
+      </svg>
+    </span>
+    <h1 class="pam-download-form__title">{{'Preencha os campos para baixar o arquivo'|t}}</h1>
+    {{form.download_type}}
+    {{form.download_name}}
+    {{form.download_link}}
+    <span class="pam-download-form__mobile">
+      <div class="pam-download-form__row">
+          {{form.name}}
+      </div>
+      <div class="pam-download-form__row">
+          {{form.phone}}
+          {{form.email}}
+      </div>
+      <div class="pam-download-form__row">
+          {{form.company}}
+          {{form.segment}}
+      </div>
+      <div class="pam-download-form__row">
+          {{form.acting}}
+      </div>
+      <div class="pam-download-form__row">
+          {{form.country}}
+          {{form.state}}
+      </div>
+      <div class="pam-download-form__row">
+          {{form.city}}
+      </div>
+      <div class="pam-download-form__row">
+          {{form.newsletter}}
+      </div>
+    </span>
+    {{form.element}}
+    {{form.download_wrapper}}
+    <div class="pam-download-form__row">
+        <a href="#" id="pam-download-form-cancel" class="form-item cancel">{{'Cancelar'|t}}</a> {{form.submit}}
+        {{form.actions}}
+    </div>
+    {{form.form_build_id}}
+    {{form.form_token}}
+    {{form.form_id}}
+</div>

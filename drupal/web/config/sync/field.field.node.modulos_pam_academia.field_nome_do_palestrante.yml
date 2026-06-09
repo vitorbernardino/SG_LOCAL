@@ -1,0 +1,19 @@
+uuid: 2cc3f0c6-9d8d-4daf-aada-3fa247932a99
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_nome_do_palestrante
+    - node.type.modulos_pam_academia
+id: node.modulos_pam_academia.field_nome_do_palestrante
+field_name: field_nome_do_palestrante
+entity_type: node
+bundle: modulos_pam_academia
+label: 'Nome do Palestrante'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,18 @@
+uuid: 2ce544bd-5cdf-41eb-83f1-922b0ae7ecaa
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.media_library
+id: node.media_library.title
+field_name: title
+entity_type: node
+bundle: media_library
+label: Título
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

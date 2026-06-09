@@ -1,0 +1,18 @@
+uuid: c09f0fe0-cc59-4ed7-88b7-5c857f9208b8
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.carousel_block
+id: paragraph.carousel_block.created
+field_name: created
+entity_type: paragraph
+bundle: carousel_block
+label: 'Escrito em'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

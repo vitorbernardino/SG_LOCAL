@@ -1,0 +1,29 @@
+uuid: 10af50e5-7872-409c-9058-271d3d0d018e
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_first_highlight_card_backg
+    - media.type.image
+    - paragraphs.paragraphs_type.highlights_block
+id: paragraph.highlights_block.field_first_highlight_card_backg
+field_name: field_first_highlight_card_backg
+entity_type: paragraph
+bundle: highlights_block
+label: 'First Highlight Card Background'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

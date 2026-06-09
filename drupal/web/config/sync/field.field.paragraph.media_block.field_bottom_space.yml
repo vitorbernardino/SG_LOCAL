@@ -1,0 +1,21 @@
+uuid: 460e5448-7b73-4621-a846-024c464016d3
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_bottom_space
+    - paragraphs.paragraphs_type.media_block
+id: paragraph.media_block.field_bottom_space
+field_name: field_bottom_space
+entity_type: paragraph
+bundle: media_block
+label: 'Bottom Space'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 80px
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,24 @@
+uuid: f7ee8b0f-b945-4495-a973-cc7e887418a6
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.timeline_2
+  module:
+    - text
+id: node.timeline_2.body
+field_name: body
+entity_type: node
+bundle: timeline_2
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

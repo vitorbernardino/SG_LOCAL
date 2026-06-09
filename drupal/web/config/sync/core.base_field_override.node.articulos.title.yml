@@ -1,0 +1,18 @@
+uuid: 7dfeaf3a-9f8c-4bbd-b2d0-589c659a377c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.articulos
+id: node.articulos.title
+field_name: title
+entity_type: node
+bundle: articulos
+label: Título
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

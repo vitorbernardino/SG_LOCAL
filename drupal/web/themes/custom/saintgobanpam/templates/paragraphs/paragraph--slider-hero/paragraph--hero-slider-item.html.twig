@@ -1,0 +1,79 @@
+{%
+  set classes = [
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+    not paragraph.isPublished() ? 'paragraph--unpublished'
+  ]
+%}
+<li class="glide__slide paragraph--type--slider-hero__item {{ attributes.addClass(classes) }}">
+  {% block content %}
+    <div class="paragraph--type--slider-hero__bg">
+      {{content.field_header_background}}
+    </div>
+    <div class="paragraph--type--slider-hero__item-cover {{content.field_add_background_mask.value ? 'active' : ''}}">
+    </div>
+    <article class="container d-flex flex-column flex-md-row  justify-content-between align-items-center z-3">
+      <div class="paragraph--type--slider-hero__item--text">
+      {% if content.field_header_title %}
+        <h1 class="paragraph--type--slider-hero__title">
+          {{content.field_header_title}}
+        </h1>
+      {% endif %}
+      {% if content.field_hero_subtitle %}
+        <p  class="paragraph--type--slider-hero__info">
+          {{content.field_hero_subtitle}}
+        </p>
+      {% endif %}
+      {% if content.field_banner_cta %}
+        <a href="{{content.field_banner_cta[0]['#url']}}" class="paragraph--type--slider-hero__cta d-none d-md-flex ">
+          {{content.field_banner_cta[0]['#title']}}
+        </a>
+      {% endif %}
+
+    </div>
+      <div class="paragraph--type--slider-hero__item--image">
+        {% if content.field_gallery_item_image %}
+          <img loading="lazy" src="{{file_url(get_image_by_id(content.field_gallery_item_image.value[0]['target_id'])['uri'])}}" class="image-max-sizes-{{paragraph.uuid.value}}" >
+        {% endif %}
+        {% if content.field_banner_cta %}
+          <a href="{{content.field_banner_cta[0]['#url']}}" class="paragraph--type--slider-hero__cta d-flex d-md-none">
+            {{content.field_banner_cta[0]['#title']}}
+          </a>
+        {% endif %}
+      </div>
+    </article>
+      {# {{ content }} #}
+  {% endblock %}
+  {# <div class="paragraph--type--slider-hero__item-cover {{content.field_slider_items[i]['#paragraph'].field_add_background_mask.value ? 'active' : ''}}">
+  </div>
+  <article class="container d-flex flex-column flex-md-row  justify-content-between align-items-center z-3">
+    <div class="paragraph--type--slider-hero__item--text">
+      {% if content.field_slider_items[i]['#paragraph'].field_header_title.value %}
+        <h1 class="paragraph--type--slider-hero__title">
+          {{content.field_slider_items[i]['#paragraph'].field_header_title.value}}
+        </h1>
+      {% endif %}
+      {% if content.field_slider_items[i]['#paragraph'].field_hero_subtitle.value %}
+        <p  class="paragraph--type--slider-hero__info">
+          {{content.field_slider_items[i]['#paragraph'].field_hero_subtitle.value}}
+        </p>
+      {% endif %}
+      {% for item in content.field_slider_items[i]['#paragraph'].field_banner_cta.value %}
+        <a href="{{handle_cta_uri(item.uri)}}" class="paragraph--type--slider-hero__cta d-none d-md-flex ">
+          {{item.title}}
+        </a>
+      {% endfor %}
+    </div>
+      <div class="paragraph--type--slider-hero__item--image">
+        {% if content.field_slider_items[i]['#paragraph'].field_gallery_item_image.value %}
+          <img loading="lazy" src="{{file_url(get_image_by_id(content.field_slider_items[i]['#paragraph'].field_gallery_item_image.value[0]['target_id'])['uri'])}}" class="image-max-sizes-{{paragraph.uuid.value}}" >
+        {% endif %}
+        {% for item in content.field_slider_items[i]['#paragraph'].field_banner_cta.value %}
+          <a href="{{handle_cta_uri(item.uri)}}" class="paragraph--type--slider-hero__cta d-flex d-md-none">
+            {{item.title}}
+          </a>
+        {% endfor %}
+      </div>
+  </article> #}
+</li>

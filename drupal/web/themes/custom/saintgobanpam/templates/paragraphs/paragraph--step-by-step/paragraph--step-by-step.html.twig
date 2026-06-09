@@ -1,0 +1,97 @@
+{#
+/**
+ * @file
+ * Default theme implementation to display a paragraph.
+ *
+ * Available variables:
+ * - paragraph: Full paragraph entity.
+ *   Only method names starting with "get", "has", or "is" and a few common
+ *   methods such as "id", "label", and "bundle" are available. For example:
+ *   - paragraph.getCreatedTime() will return the paragraph creation timestamp.
+ *   - paragraph.id(): The paragraph ID.
+ *   - paragraph.bundle(): The type of the paragraph, for example, "image" or "text".
+ *   - paragraph.getOwnerId(): The user ID of the paragraph author.
+ *   See Drupal\paragraphs\Entity\Paragraph for a full list of public properties
+ *   and methods for the paragraph object.
+ * - content: All paragraph items. Use {{ content }} to print them all,
+ *   or print a subset such as {{ content.field_example }}. Use
+ *   {{ content|without('field_example') }} to temporarily suppress the printing
+ *   of a given child element.
+ * - attributes: HTML attributes for the containing element.
+ *   The attributes.class element may contain one or more of the following
+ *   classes:
+ *   - paragraphs: The current template type (also known as a "theming hook").
+ *   - paragraphs--type-[type]: The current paragraphs type. For example, if the paragraph is an
+ *     "Image" it would result in "paragraphs--type--image". Note that the machine
+ *     name will often be in a short form of the human readable label.
+ *   - paragraphs--view-mode--[view_mode]: The View Mode of the paragraph; for example, a
+ *     preview would result in: "paragraphs--view-mode--preview", and
+ *     default: "paragraphs--view-mode--default".
+ * - view_mode: View mode; for example, "preview" or "full".
+ * - logged_in: Flag for authenticated user status. Will be true when the
+ *   current user is a logged-in member.
+ * - is_admin: Flag for admin user status. Will be true when the current user
+ *   is an administrator.
+ *
+ * @see template_preprocess_paragraph()
+ *
+ * @ingroup themeable
+ */
+#}
+
+{% block paragraph %}
+{%
+  set classes = [
+    paragraph.bundle|clean_class,
+    "block-" ~ paragraph.uuid.value,
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+    not paragraph.isPublished() ? 'paragraph--unpublished'
+  ]
+%}
+<style>
+{% if paragraph.field_step_separator.value and paragraph.field_step_list.value|length > 3 %}
+   .paragraph--type--step-by-step__item.halfway::before {
+        background-image: url({{ file_url(get_image_by_id(paragraph.field_step_separator.value[0].target_id)['uri'])  }});
+        background-repeat: no-repeat;
+   }
+{% endif %}
+
+</style>
+    <section
+        class="container-fluid paragraph--type--step-by-step"
+        data-block-type="{{paragraph.bundle|clean_class}}"
+        data-block-id="{{paragraph.uuid.value}}"
+        {% if paragraph.field_steps_background.value %}
+           style="background-image: url({{ file_url(get_image_by_id(paragraph.field_steps_background.value[0].target_id)['uri'])  }});"
+        {% endif %}
+        {% if paragraph.field_section_id.value %}
+          id="{{paragraph.field_section_id.value}}"
+        {% endif %}
+    >
+        <div class="container">
+            <div class="row">
+                <h1 class="paragraph--type--step-by-step__title">Etapas para realizar uma denúncia</h1>
+            </div>
+            <div class="row">
+                {% block content %}
+                    {% set itemsLength = content.field_step_list['#items'].value|length - 1 %}
+                <ol  class="paragraph--type--step-by-step__list">
+                    {% for i in 0..itemsLength %}
+                    <li class="paragraph--type--step-by-step__item {{ ((itemsLength + 1) / 2) == (i + 1) ? 'halfway' : '' }}">
+                        <span class="paragraph--type--step-by-step__item--count">{{i+1}}</span>
+                        {{content.field_step_list[i]['#paragraph'].field_step_item_title.value}}
+                    </li>
+                    {% endfor %}
+                </ol>
+                {% endblock %}
+            </div>
+            <div class="paragraph--type--step-by-step__actions">
+                {% for item in paragraph.field_step_by_step_cta.value %}
+                    <a class="paragraph--type--step-by-step__cta" href="{{item.uri}}">{{item.title}}</a>
+                {% endfor %}
+            </div>
+        </div>
+    </section>
+{% endblock paragraph %}

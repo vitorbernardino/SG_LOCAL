@@ -1,0 +1,18 @@
+uuid: 6c4539a8-fdd4-4d5f-b5d1-38ee6cbe4e68
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_centralizar_conteudo
+field_name: field_centralizar_conteudo
+entity_type: paragraph
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

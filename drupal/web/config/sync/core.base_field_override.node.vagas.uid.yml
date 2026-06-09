@@ -1,0 +1,20 @@
+uuid: 7dd7f7db-058f-4e11-a4af-64d2c4cb85ed
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.vagas
+id: node.vagas.uid
+field_name: uid
+entity_type: node
+bundle: vagas
+label: 'Escrito por'
+description: 'O nome de usuário do autor do conteúdo.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: 'Drupal\node\Entity\Node::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

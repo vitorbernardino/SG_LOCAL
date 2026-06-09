@@ -1,0 +1,20 @@
+uuid: bc5bdf06-f71d-4a72-ae39-3893f1ad2df5
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.casos
+  module:
+    - path
+id: node.casos.path
+field_name: path
+entity_type: node
+bundle: casos
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

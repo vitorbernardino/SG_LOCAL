@@ -1,0 +1,10 @@
+pamacademyform.settings:
+  type: config_object
+  label: PAM Academy Form Content Type Settings
+  mapping:
+    allowed_types:
+      type: sequence
+      label: Content types the Pam Academy From can display on
+      sequence:
+        type: string
+        label: Content Type

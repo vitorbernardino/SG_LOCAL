@@ -1,0 +1,21 @@
+uuid: a713d5da-dc64-4ac7-bd22-a3dd6c722f67
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_image_max_width
+    - paragraphs.paragraphs_type.media_block
+id: paragraph.media_block.field_image_max_width
+field_name: field_image_max_width
+entity_type: paragraph
+bundle: media_block
+label: 'Image Max Width'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: unset
+default_value_callback: ''
+settings: {  }
+field_type: string

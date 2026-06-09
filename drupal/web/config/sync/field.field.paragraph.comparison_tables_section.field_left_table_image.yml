@@ -1,0 +1,29 @@
+uuid: ca42c9a3-7b3f-4728-b372-5b4e3f9da40d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_left_table_image
+    - media.type.image
+    - paragraphs.paragraphs_type.comparison_tables_section
+id: paragraph.comparison_tables_section.field_left_table_image
+field_name: field_left_table_image
+entity_type: paragraph
+bundle: comparison_tables_section
+label: 'Left Table Image'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

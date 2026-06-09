@@ -1,0 +1,21 @@
+uuid: 5cf337de-9349-4e05-b4a9-64ec510199b7
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_reverter_colunas
+    - paragraphs.paragraphs_type.media_block
+id: paragraph.media_block.field_reverter_colunas
+field_name: field_reverter_colunas
+entity_type: paragraph
+bundle: media_block
+label: 'Inverter Colunas'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

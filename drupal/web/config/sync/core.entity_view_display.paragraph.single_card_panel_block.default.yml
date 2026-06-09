@@ -1,0 +1,109 @@
+uuid: de1fdaa8-866e-4f51-86f9-d53b6a2d4bd5
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.single_card_panel_block.field_cta
+    - field.field.paragraph.single_card_panel_block.field_imagem
+    - field.field.paragraph.single_card_panel_block.field_is_donwload_buttom
+    - field.field.paragraph.single_card_panel_block.field_largura_completa
+    - field.field.paragraph.single_card_panel_block.field_right_side_image
+    - field.field.paragraph.single_card_panel_block.field_right_side_image_max_heigh
+    - field.field.paragraph.single_card_panel_block.field_right_side_image_max_width
+    - field.field.paragraph.single_card_panel_block.field_section_id
+    - field.field.paragraph.single_card_panel_block.field_texto
+    - field.field.paragraph.single_card_panel_block.field_titulo_alternativo
+    - image.style.single_card_bg
+    - paragraphs.paragraphs_type.single_card_panel_block
+  module:
+    - image
+    - link
+    - text
+id: paragraph.single_card_panel_block.default
+targetEntityType: paragraph
+bundle: single_card_panel_block
+mode: default
+content:
+  field_cta:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_imagem:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: single_card_bg
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_is_donwload_buttom:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_right_side_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_right_side_image_max_heigh:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_right_side_image_max_width:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_texto:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_titulo_alternativo:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_largura_completa: true

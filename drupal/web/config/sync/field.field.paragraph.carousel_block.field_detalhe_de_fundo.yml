@@ -1,0 +1,23 @@
+uuid: 6ac69b54-b5b4-4447-844a-74c95135352e
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_detalhe_de_fundo
+    - paragraphs.paragraphs_type.carousel_block
+id: paragraph.carousel_block.field_detalhe_de_fundo
+field_name: field_detalhe_de_fundo
+entity_type: paragraph
+bundle: carousel_block
+label: 'Detalhe de Fundo'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

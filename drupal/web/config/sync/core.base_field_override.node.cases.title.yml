@@ -1,0 +1,18 @@
+uuid: 4a506d11-fa8a-49aa-81f1-d688111352f0
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.cases
+id: node.cases.title
+field_name: title
+entity_type: node
+bundle: cases
+label: Título
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

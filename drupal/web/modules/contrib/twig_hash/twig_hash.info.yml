@@ -1,0 +1,9 @@
+name: Twig Hash
+type: module
+description: 'Provides hashing on twig variables.'
+core_version_requirement: ^8.8 || ^9 || ^10 || ^11
+
+# Information added by Drupal.org packaging script on 2026-02-18
+version: '2.0.0'
+project: 'twig_hash'
+datestamp: 1771424217

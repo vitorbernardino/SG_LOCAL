@@ -1,0 +1,23 @@
+uuid: e72d0f9c-db3b-45f8-adea-a73c527e70a1
+langcode: pt-br
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: Y9NmnZHQq20ASSyTNA6JnwtWrJJiSajOehGDtmUFdM0
+name: medium
+label: 'Médio (220×220)'
+effects:
+  bddf0d06-42f9-4c75-a700-a33cafa25ea0:
+    uuid: bddf0d06-42f9-4c75-a700-a33cafa25ea0
+    id: image_scale
+    weight: 0
+    data:
+      width: 220
+      height: 220
+      upscale: false
+  4f9ef285-d75e-4916-a70f-9367b8b30f22:
+    uuid: 4f9ef285-d75e-4916-a70f-9367b8b30f22
+    id: image_convert
+    weight: 2
+    data:
+      extension: webp

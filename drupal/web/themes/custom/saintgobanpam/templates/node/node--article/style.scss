@@ -1,0 +1,310 @@
+.node--type-article {
+  .system-breadcrumb ol li {
+    color: #ffffff;
+
+    &:last-child {
+      color: #8095aa;
+    }
+  }
+
+  &__header {
+    position: relative;
+    margin-bottom: 35px;
+
+    @media (max-width: 768px) {
+      margin-bottom: 32px;
+    }
+
+    .system-breadcrumb {
+      margin-right: auto;
+      margin-top: 48px;
+    }
+
+    &--content {
+      position: relative;
+      width: 762px;
+
+      @media (max-width: 768px) {
+        width: 100%;
+      }
+    }
+
+    &--title {
+      margin-top: 72px;
+      margin-bottom: 24px;
+      font-family: "Ubuntu";
+      font-size: 36px;
+      font-weight: 700;
+      line-height: 44px;
+      text-align: left;
+      color: #ffffff;
+      max-width: 563px;
+    }
+
+    &--cover {
+      margin-top: 24px;
+      height: 234px;
+      width: 100%;
+      border-radius: 8px;
+      overflow: hidden;
+
+      img {
+        min-width: 100%;
+        min-height: 100%;
+        object-fit: cover;
+      }
+    }
+
+    &--metadata {
+      margin-top: 24px;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      gap: 16px;
+
+      &-item {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        font-family: "Ubuntu" !important;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 19px;
+        text-align: left;
+        color: #232f3c;
+
+        svg {
+          margin-right: 8px;
+        }
+      }
+    }
+
+    &--download {
+      position: absolute;
+      right: 0;
+      top: 65px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 155px;
+      height: 40px;
+      border-radius: 11px;
+      border: 1.5px solid #f28212;
+      color: #f28212;
+
+      svg {
+        fill: #f28212;
+        margin-right: 10px;
+      }
+
+      @media (max-width: 768px) {
+        background-color: #f28212;
+        width: 40px;
+        height: 40px;
+        top: unset;
+        right: 12px;
+        bottom: 55px;
+
+        svg {
+          margin-right: 0;
+          fill: #1b232c;
+        }
+      }
+    }
+
+    &--bg {
+      height: 65%;
+      width: 100%;
+      position: absolute;
+      z-index: -1;
+      background-repeat: no-repeat;
+      background-size: cover;
+
+      @media (max-width: 768px) {
+        height: 70%;
+      }
+
+      &::after {
+        display: flex;
+        content: "";
+        width: 100%;
+        height: 100%;
+        background-color: rgba($color: #000000, $alpha: 0.5);
+      }
+    }
+  }
+
+  &__body {
+    &--content {
+      width: 762px;
+      padding-bottom: 40px;
+
+      & > * {
+        //styleName: Body/Default;
+        font-family: "Roboto" !important;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        text-align: left;
+        color: #65686c;
+        max-width: 100%;
+
+        & > img {
+          max-width: 100%;
+        }
+      }
+      td {
+        border: solid 1px #000;
+      }
+    }
+  }
+
+  &__social {
+    margin-top: 15px;
+    .container {
+      padding-top: 0px !important;
+      padding-bottom: 0px !important;
+    }
+
+    &--wrapper {
+      width: 771px;
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid #e6e7e8;
+      border-bottom: 1px solid #e6e7e8;
+      padding-top: 32px !important;
+      padding-bottom: 32px !important;
+
+      @media (max-width: 768px) {
+        width: 100%;
+      }
+    }
+
+    &--title {
+      //styleName: Body/Bold;
+      font-family: "Roboto" !important;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 20px;
+      text-align: left;
+      color: #7f7f87;
+      margin-bottom: 24px;
+    }
+
+    &--list {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      gap: 16px;
+    }
+
+    &--link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Rubik" !important;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 20px;
+      text-align: left;
+      color: #6c6c6c;
+      border-radius: 8px;
+      border: 1px solid #6c6c6c;
+      min-width: 132px;
+      height: 40px;
+
+      svg {
+        margin-right: 8px;
+      }
+    }
+
+    &--media {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      border: 1px solid #e6e7e8;
+    }
+  }
+
+  &__user {
+    padding-top: 32px;
+    padding-bottom: 88px;
+
+    &--wrapper {
+      width: 762px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    &--avatar {
+      width: 173px;
+      height: 162px;
+      border-radius: 8px;
+      overflow: hidden;
+
+      @media (max-width: 768px) {
+        min-width: 132px;
+        width: 132px;
+        height: 171px;
+      }
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+    &--info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    &--name {
+      font-family: "Ubuntu" !important;
+      font-size: 20px;
+      font-weight: 500;
+      line-height: 30px;
+      text-align: left;
+      color: #4b5d6f;
+      margin-bottom: 4px;
+    }
+
+    &--occupation {
+      font-family: "Ubuntu" !important;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 19px;
+      text-align: left;
+      color: #e14705;
+      margin-bottom: 14px;
+    }
+
+    &--about {
+      font-family: "Roboto" !important;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 24px;
+      text-align: left;
+      color: #424242;
+    }
+  }
+
+  .paragraph--type--centered-galery {
+    @media (max-width: 768px) {
+      margin: 40px 0 40px 0;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      .paragraph--type--centered-galery__title {
+        width: 762px;
+      }
+    }
+  }
+}

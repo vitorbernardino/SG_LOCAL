@@ -1,0 +1,191 @@
+.page--trabalhe-conosco {
+  .block-27870016-86b3-4e47-9275-d837af555bfd {
+    margin-bottom: -100px;
+    z-index: 2;
+    position: relative;
+    & + [class*="block-"] {
+      > [class*="container"] {
+        padding-top: calc(100px + 92px);
+      }
+    }
+    > [class*="container"] {
+      box-shadow: 0px 1px 18px 0px #2c3a421a;
+      border-radius: 10px;
+      background-color: white;
+      padding: 43px calc(60px - 32px);
+      @media screen and (min-width: $screen-md-min) {
+        padding: 43px calc(104px - 32px);
+      }
+      table {
+        tr {
+          td {
+            padding: 0 32px;
+            img {
+              display: block;
+              margin: 0 auto;
+            }
+          }
+        }
+      }
+    }
+  }
+  .block-0914adb6-9258-4b74-a8e9-fe2e85401c57 {
+    @extend .box-degrade-cinza;
+    .section-title {
+      text-align: center;
+      display: flex;
+      flex-flow: column;
+      justify-content: center;
+      align-items: center;
+      & + .subtitle {
+        text-align: center;
+        max-width: 754px;
+        margin: 0 auto 64px;
+      }
+    }
+
+    .text {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 64px;
+      p {
+        max-width: 754px;
+        text-align: center;
+        span {
+          //styleName: Body/Default;
+          font-family: "Roboto" !important;
+          font-size: 16px;
+          font-weight: 400;
+          line-height: 24px;
+          text-align: center;
+          color: #424242;
+
+          strong {
+            font-weight: 700;
+          }
+        }
+      }
+    }
+
+    [id*="views-exposed-form"] {
+      margin-bottom: 150px;
+      margin-top: 32px;
+      > div {
+        align-items: center;
+        gap: 8px;
+        position: relative;
+        .filters {
+          margin: 19px 0 0;
+          flex: 0 0 100% !important;
+          gap: 0 12px;
+          .js-form-submit {
+            @include toRem(font-size, 14);
+            color: color(secondary, base);
+            font-family: "Ubuntu" !important;
+            font-weight: 700 !important;
+            border-radius: unset !important;
+            text-decoration: underline;
+            background-color: transparent !important;
+            &:hover {
+              text-decoration: initial;
+            }
+            @extend .flex-fill;
+          }
+        }
+        .js-form-type-textfield {
+          flex: 0 0 100%;
+          display: flex;
+          align-items: center;
+          input,
+          & ~ * {
+            flex: 0 0 100%;
+            &:last-child,
+            &:nth-last-child(2) {
+              flex: 1;
+            }
+            @media screen and (min-width: $screen-md-min) {
+              flex: 1;
+            }
+            .btn {
+              width: 100%;
+            }
+          }
+        }
+        .js-form-item-sort-bef-combine {
+          padding: 32px 15px 0;
+          margin: 32px 0 0;
+          border-top: 1px lightgray solid;
+          background: transparent;
+          width: 100%;
+
+          label {
+            display: none;
+          }
+
+          #edit-sort-bef-combine {
+            background: transparent;
+            border: 0;
+            padding: 0;
+            gap: 8px;
+
+            font-family: "Ubuntu" !important;
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 19px;
+            text-align: left;
+            color: #424242;
+
+            p {
+              font-family: "Ubuntu" !important;
+              font-size: 14px;
+              font-weight: 400;
+              line-height: 19px;
+              text-align: left;
+              color: #424242;
+            }
+            .view-counter {
+              font-family: "Ubuntu" !important;
+              font-size: 20px;
+              font-weight: 500;
+              line-height: 30px;
+              text-align: left;
+              color: #424242;
+            }
+            .select {
+              @extend .input-box;
+            }
+          }
+          position: absolute;
+          top: 100%;
+          left: 0;
+        }
+        margin: 0 -0.5rem;
+        > *:not(.submit):not(.js-form-item-sort-bef-combine) {
+          &:not(.filters) {
+            box-shadow: 0px 1px 18px 0px #2c3a421a;
+            padding: 11px;
+            border-radius: 8px;
+          }
+          &.js-form-type-select {
+            display: flex;
+            flex-flow: row wrap;
+            align-items: center;
+            select {
+              flex: 1;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .contextual-region .container .title {
+    //styleName: Heading/H4;
+    font-family: "Ubuntu" !important;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 36px;
+    text-align: left;
+    color: #4b5d6f;
+  }
+}

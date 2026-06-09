@@ -1,0 +1,10 @@
+saintgobanpamlanguageswitch:
+  dependencies:
+    - core/jquery
+    - core/drupal
+  js:
+    assets/js/scripts.js: {}
+  css:
+    theme:
+      assets/css/style.scss: {}
+      assets/css/main.css: {}

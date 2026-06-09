@@ -1,0 +1,18 @@
+uuid: 094a955e-b00e-4c2a-b0ac-53cb246eb184
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.categories_tab
+id: paragraph.categories_tab.created
+field_name: created
+entity_type: paragraph
+bundle: categories_tab
+label: 'Escrito em'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

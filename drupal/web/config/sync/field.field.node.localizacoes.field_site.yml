@@ -1,0 +1,19 @@
+uuid: 64a67ca3-dc13-4221-a36e-c0d884f85a87
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_site
+    - node.type.localizacoes
+id: node.localizacoes.field_site
+field_name: field_site
+entity_type: node
+bundle: localizacoes
+label: Site
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

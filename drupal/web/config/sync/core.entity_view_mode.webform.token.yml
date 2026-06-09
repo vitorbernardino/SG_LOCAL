@@ -1,0 +1,11 @@
+uuid: 2044ce97-fe34-4e8f-902b-662a48b18c9e
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - webform
+id: webform.token
+label: Token
+description: ''
+targetEntityType: webform
+cache: true

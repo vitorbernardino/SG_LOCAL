@@ -1,0 +1,73 @@
+.page--canal-de-etica {
+    .block-e74dd313-540c-4c03-9f14-d6fb3f2d6dac {
+        [class*="container"] {
+            .section-title {
+                color: white;
+                text-align: center;
+                justify-content: center;
+                align-items: center;
+                display: flex;
+                flex-flow: column;                
+                &::after {
+                    background-color: white;
+                }
+            }
+            .text {
+                img {
+                    &:first-of-type {
+                        display: none;
+                        @media screen and (min-width: $screen-md-min) {
+                            display: block;
+                        }
+                    }
+                    &:last-of-type {
+                        display: block;
+                        @media screen and (min-width: $screen-md-min) {
+                            display: none;
+                        }
+                    }                    
+                }
+            }
+            .cta {
+                margin-top: 58px;
+                .btn {
+                    text-align: center;
+                    justify-content: center;
+                    align-items: center;
+                    min-width: 256px;
+                    &.secondary {
+                        color: color(gray, base) !important;
+                        background-color: color(primary, medium);
+                        &.variation:hover {
+                            color: color(primary, medium) !important;
+                            border-color: color(primary, medium);
+                            background-color: transparent;
+                        }
+                    }
+                }        
+            }            
+        }
+    }
+    .block-37396ab5-41bd-476d-8cf7-51e52b98eea1 {
+        [class*="container"] {
+            .section-title {
+                color: white;
+                &::after {
+                    background-color: white;
+                }
+            }
+        }
+    }
+    .block-de2fa628-7a68-4fdd-9375-38978bf772dc {
+        @extend .box-degrade-cinza;
+        [class*="container"] {
+            .section-title {
+                text-align: center;
+                justify-content: center;
+                align-items: center;
+                display: flex;
+                flex-flow: column;                
+            }       
+        }        
+    }
+}

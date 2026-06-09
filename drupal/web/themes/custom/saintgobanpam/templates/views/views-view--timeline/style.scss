@@ -1,0 +1,31 @@
+.timeline-item--block_1 {
+  max-width: 276px;
+  .inner {
+    display: flex !important;
+    gap: 8px 0;
+    flex-flow: column;
+    .subtitle {
+      color: color(secondary, base);
+      @include toRem(font-size, 28);
+      font-weight: bold;
+    }
+    .title {
+      color: color(gray, medium);
+      @include toRem(font-size, 20);
+    }
+    .text {
+      ul,
+      ol {
+        list-style: circle;
+      }
+    }
+    a {
+      color: inherit;
+    }
+    .thumbnail {
+      img {
+        max-width: 100%;
+      }
+    }
+  }
+}

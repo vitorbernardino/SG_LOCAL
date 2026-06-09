@@ -1,0 +1,21 @@
+uuid: 84bba344-9ab6-4c8a-b7e1-4516bd036713
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_carousel_adaptive_height
+    - paragraphs.paragraphs_type.carousel_block
+id: paragraph.carousel_block.field_carousel_adaptive_height
+field_name: field_carousel_adaptive_height
+entity_type: paragraph
+bundle: carousel_block
+label: 'Adaptive Height'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

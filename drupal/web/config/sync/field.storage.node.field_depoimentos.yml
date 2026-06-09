@@ -1,0 +1,21 @@
+uuid: d15f07dc-c39a-41f4-a308-11e0b1fb5c02
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - entity_reference_revisions
+    - node
+    - paragraphs
+id: node.field_depoimentos
+field_name: field_depoimentos
+entity_type: node
+type: entity_reference_revisions
+settings:
+  target_type: paragraph
+module: entity_reference_revisions
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

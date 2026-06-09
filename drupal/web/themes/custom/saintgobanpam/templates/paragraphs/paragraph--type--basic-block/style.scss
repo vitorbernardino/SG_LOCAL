@@ -1,0 +1,41 @@
+.paragraph--type--basic-block {
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  .cta {
+    gap: 16px;
+    .btn {
+      @media screen and (max-width: $screen-md-min) {
+        width: 100%;
+      }
+      &.secondary {
+        &.variation:hover {
+          color: color(primary, base) !important;
+          border-color: color(primary, base);
+          background-color: transparent;
+        }
+      }
+    }
+  }
+
+  .btn {
+    min-width: unset !important;
+  }
+
+  .text > * {
+    color: #424242;
+  }
+
+  table * {
+    vertical-align: top !important;
+  }
+  tr td,
+  tr th {
+    border: none;
+  }
+
+  li {
+    margin-bottom: 12px;
+  }
+}

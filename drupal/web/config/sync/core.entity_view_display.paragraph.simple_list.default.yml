@@ -1,0 +1,101 @@
+uuid: 305c713a-8bfa-4a2d-8fd8-3e070decffe2
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.simple_list.field_bottom_space
+    - field.field.paragraph.simple_list.field_cta
+    - field.field.paragraph.simple_list.field_is_donwload_buttom
+    - field.field.paragraph.simple_list.field_list_item
+    - field.field.paragraph.simple_list.field_list_title
+    - field.field.paragraph.simple_list.field_mobile_bottom_space
+    - field.field.paragraph.simple_list.field_mobile_upper_space
+    - field.field.paragraph.simple_list.field_section_id
+    - field.field.paragraph.simple_list.field_upper_space
+    - paragraphs.paragraphs_type.simple_list
+  module:
+    - link
+id: paragraph.simple_list.default
+targetEntityType: paragraph
+bundle: simple_list
+mode: default
+content:
+  field_bottom_space:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_cta:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 13
+    region: content
+  field_is_donwload_buttom:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_list_item:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_list_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_mobile_bottom_space:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  field_mobile_upper_space:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_upper_space:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 10
+    region: content
+hidden: {  }

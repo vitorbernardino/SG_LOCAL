@@ -1,0 +1,20 @@
+uuid: 1e7516cb-7e2a-4340-b355-487a167e3912
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.nivel
+  module:
+    - metatag
+id: taxonomy_term.nivel.metatag
+field_name: metatag
+entity_type: taxonomy_term
+bundle: nivel
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

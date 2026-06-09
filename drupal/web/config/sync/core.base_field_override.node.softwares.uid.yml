@@ -1,0 +1,20 @@
+uuid: d40b5674-c62c-4c11-9aae-44dab98a8402
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.softwares
+id: node.softwares.uid
+field_name: uid
+entity_type: node
+bundle: softwares
+label: 'Escrito por'
+description: 'O nome de usuário do autor do conteúdo.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: 'Drupal\node\Entity\Node::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

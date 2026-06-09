@@ -1,0 +1,20 @@
+uuid: 04730bd6-e65b-48f7-8482-359ec10ee4e7
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.estado
+  module:
+    - metatag
+id: taxonomy_term.estado.metatag
+field_name: metatag
+entity_type: taxonomy_term
+bundle: estado
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

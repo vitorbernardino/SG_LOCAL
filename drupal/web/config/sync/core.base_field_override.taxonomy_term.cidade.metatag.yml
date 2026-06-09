@@ -1,0 +1,20 @@
+uuid: 58359c67-91ee-4ffa-a527-0e3b31c7eb11
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.cidade
+  module:
+    - metatag
+id: taxonomy_term.cidade.metatag
+field_name: metatag
+entity_type: taxonomy_term
+bundle: cidade
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

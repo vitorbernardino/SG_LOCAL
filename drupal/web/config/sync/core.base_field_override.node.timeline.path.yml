@@ -1,0 +1,20 @@
+uuid: a1d7ab6d-fc10-444b-ac86-80cdcef45395
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.timeline
+  module:
+    - path
+id: node.timeline.path
+field_name: path
+entity_type: node
+bundle: timeline
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

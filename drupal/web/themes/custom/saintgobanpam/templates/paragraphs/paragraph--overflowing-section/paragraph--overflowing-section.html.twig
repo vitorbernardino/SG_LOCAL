@@ -1,0 +1,119 @@
+{#
+/**
+ * @file
+ * Default theme implementation to display a paragraph.
+ *
+ * Available variables:
+ * - paragraph: Full paragraph entity.
+ *   Only method names starting with "get", "has", or "is" and a few common
+ *   methods such as "id", "label", and "bundle" are available. For example:
+ *   - paragraph.getCreatedTime() will return the paragraph creation timestamp.
+ *   - paragraph.id(): The paragraph ID.
+ *   - paragraph.bundle(): The type of the paragraph, for example, "image" or "text".
+ *   - paragraph.getOwnerId(): The user ID of the paragraph author.
+ *   See Drupal\paragraphs\Entity\Paragraph for a full list of public properties
+ *   and methods for the paragraph object.
+ * - content: All paragraph items. Use {{ content }} to print them all,
+ *   or print a subset such as {{ content.field_example }}. Use
+ *   {{ content|without('field_example') }} to temporarily suppress the printing
+ *   of a given child element.
+ * - attributes: HTML attributes for the containing element.
+ *   The attributes.class element may contain one or more of the following
+ *   classes:
+ *   - paragraphs: The current template type (also known as a "theming hook").
+ *   - paragraphs--type-[type]: The current paragraphs type. For example, if the paragraph is an
+ *     "Image" it would result in "paragraphs--type--image". Note that the machine
+ *     name will often be in a short form of the human readable label.
+ *   - paragraphs--view-mode--[view_mode]: The View Mode of the paragraph; for example, a
+ *     preview would result in: "paragraphs--view-mode--preview", and
+ *     default: "paragraphs--view-mode--default".
+ * - view_mode: View mode; for example, "preview" or "full".
+ * - logged_in: Flag for authenticated user status. Will be true when the
+ *   current user is a logged-in member.
+ * - is_admin: Flag for admin user status. Will be true when the current user
+ *   is an administrator.
+ *
+ * @see template_preprocess_paragraph()
+ *
+ * @ingroup themeable
+ */
+#}
+
+{# Removido block-853e7863-d174-4e13-aae6-0e817dcada44 por quebrar css #}
+
+{% block paragraph %}
+{%
+  set classes = [
+    paragraph.bundle|clean_class,
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+    not paragraph.isPublished() ? 'paragraph--unpublished'
+  ]
+%}
+<style>
+.overflowing-background-{{paragraph.uuid.value}} {
+    height: {{paragraph.field_background_height.value}}px;
+    {# top: 118px; #}
+
+    @media (max-width: 768px) {
+        height: 100%;
+        top:0;
+    }
+}
+</style>
+<section
+    {{attributes.addClass(classes)}}
+    data-block-type="{{paragraph.bundle|clean_class}}"
+    data-block-id="{{paragraph.uuid.value}}"
+    {% if paragraph.field_section_id.value %}
+      id="{{paragraph.field_section_id.value}}"
+    {% endif %}
+>
+    <div class="{{classes[2]}}__cover overflowing-background-{{paragraph.uuid.value}}" style="background-image: url({{ file_url(get_image_by_id(paragraph.field_background.value[0].target_id)['uri'])  }});">
+    </div>
+    <div class="container {{classes[2]}}__content">
+        <div class="{{classes[2]}}__card">
+            <h1 class="{{classes[2]}}__card--title">
+                {{paragraph.field_box_title.value}}
+            </h1>
+            <div class="{{classes[2]}}__card--text">
+                {{paragraph.field_box_text.value | raw }}
+            </div>
+            {% if paragraph.field_box_cta.value[0] %}
+              <a class="{{classes[2]}}__card--cta {{ paragraph.field_is_simple_link.value == 1? 'simple':''}}" {{paragraph.field_cta_properties.value}} href="{{handle_cta_uri(paragraph.field_box_cta.value[0].uri)}}">
+                  {{paragraph.field_box_cta.value[0].title}}
+                  {% if paragraph.field_icon.value == 1 %}
+                      <svg width="12" height="11" viewBox="0 0 12 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M8.8656 5.0983H10.1598L9.20177 4.22817L6.61217 1.87617L6.61193 1.87596C6.57228 1.83999 6.54025 1.79644 6.51774 1.74786C6.49524 1.69929 6.48271 1.64669 6.4809 1.59319C6.47909 1.5397 6.48804 1.48637 6.50722 1.43639C6.5264 1.38641 6.55541 1.34079 6.59254 1.30223L6.23663 0.959502L6.59255 1.30223C6.62968 1.26367 6.67417 1.23296 6.72339 1.21191C6.77261 1.19086 6.82556 1.1799 6.87909 1.17969C6.93262 1.17948 6.98565 1.19001 7.03504 1.21067C7.08442 1.23133 7.12916 1.26169 7.1666 1.29996L7.17498 1.30853L7.18377 1.3167L11.3797 5.2129C11.4171 5.24968 11.447 5.29349 11.4676 5.34183C11.4886 5.39132 11.4994 5.44453 11.4994 5.4983C11.4994 5.55206 11.4886 5.60528 11.4676 5.65477C11.447 5.70311 11.4171 5.74692 11.3797 5.7837L7.18377 9.6799L7.17498 9.68807L7.16659 9.69664C7.12916 9.7349 7.08442 9.76527 7.03504 9.78593C6.98565 9.80659 6.93262 9.81712 6.87909 9.81691C6.82556 9.8167 6.77261 9.80574 6.72339 9.78469C6.67417 9.76364 6.62968 9.73293 6.59255 9.69437C6.55541 9.65581 6.5264 9.61019 6.50722 9.56021C6.48804 9.51023 6.47909 9.4569 6.4809 9.4034C6.48271 9.3499 6.49524 9.29731 6.51774 9.24874C6.54025 9.20016 6.57228 9.15661 6.61193 9.12064L6.61216 9.12042L9.20177 6.76842L10.1598 5.8983H8.8656H0.9C0.793914 5.8983 0.692172 5.85616 0.617157 5.78114C0.542143 5.70613 0.5 5.60439 0.5 5.4983C0.5 5.39221 0.542142 5.29047 0.617157 5.21546C0.692172 5.14044 0.793914 5.0983 0.9 5.0983H8.8656Z" fill="#00448A" stroke="#00448A"/>
+                      </svg>
+                  {% endif %}
+                  {% if paragraph.field_icon.value == 3 %}
+                      <svg width="20" height="21" viewBox="0 0 20 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path d="M10.7501 3.25C10.7501 3.05109 10.6711 2.86032 10.5304 2.71967C10.3898 2.57902 10.199 2.5 10.0001 2.5C9.80121 2.5 9.61044 2.57902 9.46979 2.71967C9.32914 2.86032 9.25012 3.05109 9.25012 3.25V11.864L6.29512 8.735C6.2281 8.66102 6.14699 8.60116 6.05654 8.55893C5.96609 8.5167 5.86812 8.49295 5.76838 8.48907C5.66863 8.4852 5.56911 8.50127 5.47566 8.53636C5.38221 8.57144 5.2967 8.62483 5.22414 8.69339C5.15159 8.76195 5.09345 8.8443 5.05314 8.93562C5.01283 9.02694 4.99115 9.12539 4.98938 9.22519C4.9876 9.325 5.00577 9.42416 5.04282 9.51685C5.07987 9.60954 5.13504 9.69391 5.20512 9.765L9.45512 14.265C9.52521 14.3391 9.6097 14.3982 9.70341 14.4386C9.79712 14.4789 9.89808 14.4998 10.0001 14.4998C10.1022 14.4998 10.2031 14.4789 10.2968 14.4386C10.3905 14.3982 10.475 14.3391 10.5451 14.265L14.7951 9.765C14.9268 9.61961 14.9963 9.4284 14.9887 9.23237C14.9811 9.03635 14.897 8.85111 14.7544 8.71637C14.6118 8.58163 14.4221 8.50813 14.2259 8.51161C14.0298 8.51509 13.8428 8.59529 13.7051 8.735L10.7501 11.864V3.25Z" fill="#00448A"/>
+                          <path d="M3.5 13.25C3.5 13.0511 3.42098 12.8603 3.28033 12.7197C3.13968 12.579 2.94891 12.5 2.75 12.5C2.55109 12.5 2.36032 12.579 2.21967 12.7197C2.07902 12.8603 2 13.0511 2 13.25V15.75C2 16.4793 2.28973 17.1788 2.80546 17.6945C3.32118 18.2103 4.02065 18.5 4.75 18.5H15.25C15.9793 18.5 16.6788 18.2103 17.1945 17.6945C17.7103 17.1788 18 16.4793 18 15.75V13.25C18 13.0511 17.921 12.8603 17.7803 12.7197C17.6397 12.579 17.4489 12.5 17.25 12.5C17.0511 12.5 16.8603 12.579 16.7197 12.7197C16.579 12.8603 16.5 13.0511 16.5 13.25V15.75C16.5 16.44 15.94 17 15.25 17H4.75C4.06 17 3.5 16.44 3.5 15.75V13.25Z" fill="#00448A"/>
+                      </svg>
+                  {% endif %}
+              </a>
+            {% endif %}
+        </div>
+        {% block content %}
+          {% if content.field_overflowing_list['#items'].value %}
+            {% set itemsLength = content.field_overflowing_list['#items'].value|length - 1 %}
+            <div class="container {{classes[2]}}__achievement">
+            {% for i in 0..itemsLength %}
+                <p class="{{classes[2]}}__achievement--item">
+                  <span class="{{classes[2]}}__achievement--title">
+                    {{content.field_overflowing_list[i]['#paragraph'].field_text_icon.value|raw}}
+                  </span>
+                  <span class="{{classes[2]}}__achievement--info">
+                    {{content.field_overflowing_list[i]['#paragraph'].field_description.value|raw}}
+                  </span>
+                </p>
+            {% endfor %}
+            </div>
+          {% endif %}
+        {% endblock %}
+    </div>
+</section>
+{% endblock paragraph %}

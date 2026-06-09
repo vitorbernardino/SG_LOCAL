@@ -1,0 +1,9 @@
+uuid: 3aaee03c-53b4-44aa-a078-f249d61be6fb
+langcode: pt-br
+status: true
+dependencies: {  }
+name: 'Tipos de cases'
+vid: tipo
+description: null
+weight: 0
+new_revision: false

@@ -1,0 +1,10 @@
+uuid: 93d6a7a5-d877-4b20-9cef-d005a618784d
+langcode: pt-br
+status: true
+dependencies: {  }
+id: section_download
+label: 'Section Download'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

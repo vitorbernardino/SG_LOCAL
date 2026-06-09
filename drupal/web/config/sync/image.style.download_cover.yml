@@ -1,0 +1,25 @@
+uuid: ebcb8bc9-3080-4b43-b716-6b590bda4ee9
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - image_effects
+name: download_cover
+label: 'Download Cover'
+effects:
+  5bd4b867-d91f-4119-8d3c-e21b5d7475b4:
+    uuid: 5bd4b867-d91f-4119-8d3c-e21b5d7475b4
+    id: image_effects_relative_crop
+    weight: 1
+    data:
+      width: 92
+      height: 132
+      anchor:
+        width: center
+        height: center
+  d355af3b-31a0-4e1e-bcef-6fa45ba9b416:
+    uuid: d355af3b-31a0-4e1e-bcef-6fa45ba9b416
+    id: image_convert
+    weight: 2
+    data:
+      extension: webp

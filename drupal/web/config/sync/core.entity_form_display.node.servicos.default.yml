@@ -1,0 +1,68 @@
+uuid: 95f1eef0-3428-4115-9be5-84f4a8d5775d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.node.servicos.body
+    - field.field.node.servicos.field_conteudo
+    - field.field.node.servicos.field_imagem
+    - image.style.thumbnail
+    - node.type.servicos
+  module:
+    - image
+    - paragraphs
+    - path
+id: node.servicos.default
+targetEntityType: node
+bundle: servicos
+mode: default
+content:
+  field_conteudo:
+    type: paragraphs
+    weight: 1
+    region: content
+    settings:
+      title: Parágrafo
+      title_plural: Paragraphs
+      edit_mode: closed
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: _none
+      features:
+        add_above: add_above
+        collapse_edit_all: collapse_edit_all
+        duplicate: duplicate
+    third_party_settings: {  }
+  field_imagem:
+    type: image_image
+    weight: 2
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  body: true
+  created: true
+  langcode: true
+  promote: true
+  status: true
+  sticky: true
+  uid: true

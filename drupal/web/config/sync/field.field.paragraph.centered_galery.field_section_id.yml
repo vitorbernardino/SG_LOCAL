@@ -1,0 +1,19 @@
+uuid: 11568338-21da-4e59-b0ce-559927d22744
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_section_id
+    - paragraphs.paragraphs_type.centered_galery
+id: paragraph.centered_galery.field_section_id
+field_name: field_section_id
+entity_type: paragraph
+bundle: centered_galery
+label: 'Section ID'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

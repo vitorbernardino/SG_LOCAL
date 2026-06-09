@@ -1,0 +1,29 @@
+uuid: dffaebba-9a58-4a2e-86b6-7ff922315bd7
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - system.menu.copyright
+  module:
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_copyright
+theme: saintgobanpam
+region: footer_bottom
+weight: -22
+provider: null
+plugin: 'system_menu_block:copyright'
+settings:
+  id: 'system_menu_block:copyright'
+  label: 'Copyright Menu'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: null
+  expand_all_items: true
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: /login

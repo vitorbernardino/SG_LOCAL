@@ -1,0 +1,25 @@
+uuid: 7e73135d-f9b9-4d5c-a303-d90bd77420a4
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - pamacademyform
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_pamacademyblock
+theme: saintgobanpam
+region: content
+weight: -16
+provider: null
+plugin: pamacademy_block
+settings:
+  id: pamacademy_block
+  label: 'PAM Academy Block'
+  label_display: visible
+  provider: pamacademyform
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/modulo/*\r\n/servicos/pam-academia-digital"

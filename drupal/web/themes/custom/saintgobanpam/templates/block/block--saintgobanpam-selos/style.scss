@@ -1,0 +1,37 @@
+#block-saintgobanpam-selos {
+    color: color(secondary, base);
+    font-weight: bold;
+    gap: 19px;
+    .text {
+        display: flex;
+        flex-flow: column;
+        gap: 20px;
+        width: 100%;
+        p {
+            width: 100%;
+            strong {
+                @include toRem(font-size, 16);
+            }
+            @media screen and (max-width: $screen-xl-min) {
+                display: flex;
+                flex-flow: row wrap;
+                align-items: center;
+                justify-content: space-between;                
+            }            
+        }   
+        img {
+            max-width: 100%;
+            display: inline-block;
+            margin-bottom: 20px;
+            @media screen and (min-width: $screen-xl-min) {
+                display: block;
+            }
+            @media screen and (max-width: $screen-lg-min) {
+                &:only-of-type {
+                    margin: 0 auto;
+                    display: block;
+                }
+            }
+        }        
+    }
+}

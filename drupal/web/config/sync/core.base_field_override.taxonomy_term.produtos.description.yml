@@ -1,0 +1,21 @@
+uuid: 2a675e5e-b75c-4f2b-bd73-abef4d96e95c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.produtos
+  module:
+    - text
+id: taxonomy_term.produtos.description
+field_name: description
+entity_type: taxonomy_term
+bundle: produtos
+label: Descrição
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

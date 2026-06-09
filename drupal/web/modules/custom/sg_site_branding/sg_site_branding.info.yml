@@ -1,0 +1,8 @@
+name: "SG site branding"
+type: module
+description: "Header tagline per language on basic site settings."
+package: Saintgobain
+core_version_requirement: ^10.3 || ^11
+dependencies:
+  - drupal:language
+  - drupal:system

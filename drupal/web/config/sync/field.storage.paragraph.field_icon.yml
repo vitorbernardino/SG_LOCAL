@@ -1,0 +1,33 @@
+uuid: 79a0fbd7-5d6e-48b3-9dec-0373723ad2e3
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.field_icon
+field_name: field_icon
+entity_type: paragraph
+type: list_integer
+settings:
+  allowed_values:
+    -
+      value: 0
+      label: None
+    -
+      value: 1
+      label: 'Left Arrow'
+    -
+      value: 2
+      label: 'Right Arrow'
+    -
+      value: 3
+      label: Download
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

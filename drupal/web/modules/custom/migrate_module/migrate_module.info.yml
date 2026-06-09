@@ -1,0 +1,7 @@
+name: "Custom Migrate Module"
+type: module
+description: "A module to insert data into Drupal database."
+core_version_requirement: ^10 || ^11
+package: Saintgobain
+dependencies:
+  - drupal:node

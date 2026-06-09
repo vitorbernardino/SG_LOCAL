@@ -1,0 +1,18 @@
+uuid: 57ef7228-54ab-4982-ac64-d6478bda11e6
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.recrut_ai_jobs
+id: paragraph.recrut_ai_jobs.created
+field_name: created
+entity_type: paragraph
+bundle: recrut_ai_jobs
+label: 'Escrito em'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

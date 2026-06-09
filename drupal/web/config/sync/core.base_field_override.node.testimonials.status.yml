@@ -1,0 +1,22 @@
+uuid: e34e4fb4-3643-42f3-89a6-37d84071a1e0
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.testimonials
+id: node.testimonials.status
+field_name: status
+entity_type: node
+bundle: testimonials
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

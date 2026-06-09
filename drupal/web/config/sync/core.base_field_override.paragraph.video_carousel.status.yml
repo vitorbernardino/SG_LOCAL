@@ -1,0 +1,22 @@
+uuid: 85e32feb-8078-4937-9c2f-1473c9270ee7
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.video_carousel
+id: paragraph.video_carousel.status
+field_name: status
+entity_type: paragraph
+bundle: video_carousel
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

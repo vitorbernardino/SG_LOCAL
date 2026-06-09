@@ -1,0 +1,18 @@
+uuid: b40af516-5e2c-4881-a133-4eba5b74f99c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.testimonials
+id: node.testimonials.changed
+field_name: changed
+entity_type: node
+bundle: testimonials
+label: Alterado
+description: 'A hora em que node foi editado pela última vez.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

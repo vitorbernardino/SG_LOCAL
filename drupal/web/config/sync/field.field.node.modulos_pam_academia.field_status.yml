@@ -1,0 +1,23 @@
+uuid: 23a4bf6f-13ab-426a-8ab1-ab0b153c9225
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_status
+    - node.type.modulos_pam_academia
+  module:
+    - options
+id: node.modulos_pam_academia.field_status
+field_name: field_status
+entity_type: node
+bundle: modulos_pam_academia
+label: Status
+description: ''
+required: true
+translatable: true
+default_value:
+  -
+    value: vagas_esgotadas
+default_value_callback: ''
+settings: {  }
+field_type: list_string

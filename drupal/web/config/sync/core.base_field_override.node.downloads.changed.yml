@@ -1,0 +1,18 @@
+uuid: e34280e7-c683-4b6e-afc2-31960d3fd45c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.downloads
+id: node.downloads.changed
+field_name: changed
+entity_type: node
+bundle: downloads
+label: Alterado
+description: 'A hora em que node foi editado pela última vez.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

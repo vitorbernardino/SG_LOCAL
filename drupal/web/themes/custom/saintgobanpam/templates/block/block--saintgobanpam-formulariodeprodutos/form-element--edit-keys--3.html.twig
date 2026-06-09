@@ -1,0 +1,132 @@
+{#
+/**
+ * @file
+ * Default theme implementation for a form element.
+ *
+ * Available variables:
+ * - attributes: HTML attributes for the containing element.
+ * - errors: (optional) Any errors for this form element, may not be set.
+ * - prefix: (optional) The form element prefix, may not be set.
+ * - suffix: (optional) The form element suffix, may not be set.
+ * - required: The required marker, or empty if the associated form element is
+ *   not required.
+ * - type: The type of the element.
+ * - name: The name of the element.
+ * - label: A rendered label element.
+ * - label_display: Label display setting. It can have these values:
+ *   - before: The label is output before the element. This is the default.
+ *     The label includes the #title and the required marker, if #required.
+ *   - after: The label is output after the element. For example, this is used
+ *     for radio and checkbox #type elements. If the #title is empty but the
+ *     field is #required, the label will contain only the required marker.
+ *   - invisible: Labels are critical for screen readers to enable them to
+ *     properly navigate through forms but can be visually distracting. This
+ *     property hides the label for everyone except screen readers.
+ *   - attribute: Set the title attribute on the element to create a tooltip but
+ *     output no label element. This is supported only for checkboxes and radios
+ *     in \Drupal\Core\Render\Element\CompositeFormElementTrait::preRenderCompositeFormElement().
+ *     It is used where a visual label is not needed, such as a table of
+ *     checkboxes where the row and column provide the context. The tooltip will
+ *     include the title and required marker.
+ * - description: (optional) A list of description properties containing:
+ *    - content: A description of the form element, may not be set.
+ *    - attributes: (optional) A list of HTML attributes to apply to the
+ *      description content wrapper. Will only be set when description is set.
+ * - description_display: Description display setting. It can have these values:
+ *   - before: The description is output before the element.
+ *   - after: The description is output after the element. This is the default
+ *     value.
+ *   - invisible: The description is output after the element, hidden visually
+ *     but available to screen readers.
+ * - disabled: True if the element is disabled.
+ * - title_display: Title display setting.
+ *
+ * @see template_preprocess_form_element()
+ *
+ * @ingroup themeable
+ */
+#}
+{%
+  set classes = [
+    'd-flex align-items-center flex-wrap',
+    'js-form-item',
+    'form-item',
+    'js-form-type-' ~ type|clean_class,
+    'form-item-' ~ name|clean_class,
+    'js-form-item-' ~ name|clean_class,
+    title_display not in ['after', 'before'] ? 'form-no-label',
+    disabled == 'disabled' ? 'form-disabled',
+    errors ? 'form-item--error',
+  ]
+%}
+{%
+  set description_classes = [
+    'description',
+    description_display == 'invisible' ? 'visually-hidden',
+  ]
+%}
+<div{{attributes.addClass(classes)}}>
+	<div
+		class="d-flex align-items-center flex-wrap flex-fill {{name|clean_class}}">
+        <div class="flex-fill">
+            {# {% if label_display in ['before', 'invisible'] %}
+                {{ label }}
+            {% endif %} #}
+            {% if prefix is not empty %}
+                <span class="field-prefix">{{ prefix }}</span>
+            {% endif %}
+            {% if description_display == 'before' and description.content %}
+                <div{{description.attributes}}>
+                    {{ description.content }}
+                </div>
+            {% endif %}
+            {{ children }}
+            {% if suffix is not empty %}
+                <span class="field-suffix">{{ suffix }}</span>
+            {% endif %}
+            {% if label_display == 'after' %}
+                {{ label }}
+            {% endif %}
+            {% if errors %}
+                <div class="form-item--error-message">
+                    {{ errors }}
+                </div>
+            {% endif %}
+            {% if description_display in ['after', 'invisible'] and description.content %}
+                <div{{description.attributes.addClass(description_classes)}}>
+                    {{ description.content }}
+                </div>
+            {% endif %}
+        </div>
+        <svg width="21" height="20" viewBox="0 0 21 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M8.8914 14.9993C10.4257 14.9993 11.8389 14.4811 12.9655 13.61L17.4439 18.0885C17.7694 18.4139 18.297 18.4139 18.6224 18.0885L18.6471 18.0638C18.9725 17.7383 18.9725 17.2107 18.6471 16.8853L14.1687 12.4069C15.0398 11.2802 15.5581 9.86697 15.5581 8.33268C15.5581 4.65078 12.5733 1.66602 8.8914 1.66602C5.2095 1.66602 2.22473 4.65078 2.22473 8.33268C2.22473 12.0146 5.2095 14.9993 8.8914 14.9993ZM14.5577 8.33222C14.5577 11.4618 12.0207 13.9989 8.89107 13.9989C5.76146 13.9989 3.22441 11.4618 3.22441 8.33222C3.22441 5.20261 5.76146 2.66556 8.89107 2.66556C12.0207 2.66556 14.5577 5.20261 14.5577 8.33222Z" fill="#424242"/>
+        </svg>
+	</div>
+    <button id="mobileSearchButton" class="btn secondary variation d-none d-md-inline-flex">Buscar</button>
+    <a id="toggleFilters" href="javascript:void(0)" rel="filter-toggle" class="d-inline-flex d-md-none">
+        <svg width="92" height="84" viewBox="0 0 92 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g filter="url(#filter0_d_1054_64960)">
+                <rect x="18" y="17" width="56" height="48" rx="8" fill="white" />
+                <path
+                    d="M44 33H57M44 33C44 33.5304 43.7893 34.0391 43.4142 34.4142C43.0391 34.7893 42.5304 35 42 35C41.4696 35 40.9609 34.7893 40.5858 34.4142C40.2107 34.0391 40 33.5304 40 33M44 33C44 32.4696 43.7893 31.9609 43.4142 31.5858C43.0391 31.2107 42.5304 31 42 31C41.4696 31 40.9609 31.2107 40.5858 31.5858C40.2107 31.9609 40 32.4696 40 33M40 33H35M44 49H57M44 49C44 49.5304 43.7893 50.0391 43.4142 50.4142C43.0391 50.7893 42.5304 51 42 51C41.4696 51 40.9609 50.7893 40.5858 50.4142C40.2107 50.0391 40 49.5304 40 49M44 49C44 48.4696 43.7893 47.9609 43.4142 47.5858C43.0391 47.2107 42.5304 47 42 47C41.4696 47 40.9609 47.2107 40.5858 47.5858C40.2107 47.9609 40 48.4696 40 49M40 49H35M52 41H57M52 41C52 41.5304 51.7893 42.0391 51.4142 42.4142C51.0391 42.7893 50.5304 43 50 43C49.4696 43 48.9609 42.7893 48.5858 42.4142C48.2107 42.0391 48 41.5304 48 41M52 41C52 40.4696 51.7893 39.9609 51.4142 39.5858C51.0391 39.2107 50.5304 39 50 39C49.4696 39 48.9609 39.2107 48.5858 39.5858C48.2107 39.9609 48 40.4696 48 41M48 41H35"
+                    stroke="#424242" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </g>
+            <defs>
+                <filter id="filter0_d_1054_64960" x="0" y="0" width="92" height="84"
+                    filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                    <feColorMatrix in="SourceAlpha" type="matrix"
+                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+                    <feOffset dy="1" />
+                    <feGaussianBlur stdDeviation="9" />
+                    <feComposite in2="hardAlpha" operator="out" />
+                    <feColorMatrix type="matrix"
+                        values="0 0 0 0 0.173299 0 0 0 0 0.227721 0 0 0 0 0.258333 0 0 0 0.1 0" />
+                    <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1054_64960" />
+                    <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1054_64960"
+                        result="shape" />
+                </filter>
+            </defs>
+        </svg>
+    </a>
+</div>

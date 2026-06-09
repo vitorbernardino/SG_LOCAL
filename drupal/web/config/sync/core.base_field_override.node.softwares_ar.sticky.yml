@@ -1,0 +1,22 @@
+uuid: 3d549a8c-eb20-4928-be1e-32e455ef58a7
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.softwares_ar
+id: node.softwares_ar.sticky
+field_name: sticky
+entity_type: node
+bundle: softwares_ar
+label: 'Destacado no topo da página'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

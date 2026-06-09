@@ -1,0 +1,21 @@
+uuid: 23c1d904-f18e-476c-bd05-d60bb3c0f638
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_cor
+    - taxonomy.vocabulary.artigos
+  module:
+    - color_pickr
+id: taxonomy_term.artigos.field_cor
+field_name: field_cor
+entity_type: taxonomy_term
+bundle: artigos
+label: Color
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: color_pickr_code

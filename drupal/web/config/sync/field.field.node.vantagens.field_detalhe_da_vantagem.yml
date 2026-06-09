@@ -1,0 +1,19 @@
+uuid: 6153f458-3a1c-44e7-8d5e-16c6c235686d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_detalhe_da_vantagem
+    - node.type.vantagens
+id: node.vantagens.field_detalhe_da_vantagem
+field_name: field_detalhe_da_vantagem
+entity_type: node
+bundle: vantagens
+label: 'Detalhe da Vantagem'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

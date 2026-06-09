@@ -1,0 +1,33 @@
+name: Saint-Gobain Canalização
+type: theme
+description: 'Antiga Cia. Metalúrgica Barbará, hoje Saint-Gobain Canalização, fabrica tubos, conexões, válvulas e tampões de ferro fundido dúctil com a marca mundial PAM.'
+core_version_requirement: ^10.3 || ^11
+base theme: bootstrap_barrio
+
+libraries:
+  - saintgobanpam/bootstrap
+  - saintgobanpam/hamburgers
+  - saintgobanpam/slickcarousel
+  - saintgobanpam/yu2fvl
+  - saintgobanpam/fileUpload
+  - saintgobanpam/global-styling
+  - saintgobanpam/glide-js
+
+regions:
+  topbar: 'Topbar'
+  header_top: 'Header'
+  header_bottom: 'Footer Bottom'
+  header_main_navigation: 'Main Navigation'
+  content: 'Content'
+  newsletter: 'Newsletter'
+  footer_col_1: 'Footer Column 1'
+  footer_col_2: 'Footer Column 2'
+  footer_col_3: 'Footer Column 3'
+  footer_col_4: 'Footer Column 4'
+  footer_bottom: 'Footer Bottom'
+  sidebar_produtos: 'Sidebar Produtos'
+components:
+  namespaces:
+    partials:
+      - templates/partials
+      - templates/components

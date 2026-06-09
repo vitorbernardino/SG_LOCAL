@@ -1,0 +1,10 @@
+name: "PIM Virtual Page"
+description: ""
+package: "Saintgobain"
+core_version_requirement: ^10 || ^11
+type: module
+version: "1.0"
+libraries:
+  - pimvirtualpage/pimvirtualpagelibrary
+dependencies:
+  - drupal:block

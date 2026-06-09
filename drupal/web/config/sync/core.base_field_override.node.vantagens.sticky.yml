@@ -1,0 +1,22 @@
+uuid: 28ca125e-1abb-4261-951a-7cf91c8f3b71
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.vantagens
+id: node.vantagens.sticky
+field_name: sticky
+entity_type: node
+bundle: vantagens
+label: 'Destacado no topo da página'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

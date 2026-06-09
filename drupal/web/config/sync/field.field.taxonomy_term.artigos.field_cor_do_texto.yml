@@ -1,0 +1,23 @@
+uuid: b10632f2-0a39-4744-b350-7270fe43237c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_cor_do_texto
+    - taxonomy.vocabulary.artigos
+  module:
+    - color_pickr
+id: taxonomy_term.artigos.field_cor_do_texto
+field_name: field_cor_do_texto
+entity_type: taxonomy_term
+bundle: artigos
+label: 'Cor do Texto'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    color_pickr: '#FFFFFF'
+default_value_callback: ''
+settings: {  }
+field_type: color_pickr_code

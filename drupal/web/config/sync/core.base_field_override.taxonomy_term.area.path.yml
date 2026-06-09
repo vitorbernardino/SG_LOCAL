@@ -1,0 +1,20 @@
+uuid: f2790049-0603-4e0d-a6e6-2e4b1d14860a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.area
+  module:
+    - path
+id: taxonomy_term.area.path
+field_name: path
+entity_type: taxonomy_term
+bundle: area
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

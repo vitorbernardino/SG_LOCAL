@@ -1,0 +1,19 @@
+uuid: 5e4dd19b-2204-47b2-b056-562c046bb491
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_media_description
+    - node.type.media_library
+id: node.media_library.field_media_description
+field_name: field_media_description
+entity_type: node
+bundle: media_library
+label: 'Media Description'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

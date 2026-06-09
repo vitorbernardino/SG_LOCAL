@@ -1,0 +1,10 @@
+uuid: f676224a-edb1-4db3-b56f-784e2ba0b57b
+langcode: pt-br
+status: true
+dependencies: {  }
+id: overflowing_section
+label: 'Overflowing section'
+icon_uuid: null
+icon_default: null
+description: 'Allows to add a overflowing section'
+behavior_plugins: {  }

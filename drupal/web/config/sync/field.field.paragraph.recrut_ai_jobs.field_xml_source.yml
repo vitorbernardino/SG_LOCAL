@@ -1,0 +1,19 @@
+uuid: 38e3c77b-ebc2-4509-bec8-54c8b6167d41
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_xml_source
+    - paragraphs.paragraphs_type.recrut_ai_jobs
+id: paragraph.recrut_ai_jobs.field_xml_source
+field_name: field_xml_source
+entity_type: paragraph
+bundle: recrut_ai_jobs
+label: 'XML Source'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

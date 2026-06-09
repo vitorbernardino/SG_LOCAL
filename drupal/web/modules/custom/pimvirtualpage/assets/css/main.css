@@ -1,0 +1,722 @@
+/*!**********************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js!./node_modules/sass-loader/dist/cjs.js!./modules/custom/pimvirtualpage/assets/css/style.scss ***!
+  \**********************************************************************************************************************************************/
+.pim-virtual-page__header {
+  position: relative;
+  height: 368px;
+  padding-top: 48px; }
+  @media (max-width: 768px) {
+    .pim-virtual-page__header {
+      height: unset; } }
+  @media (max-width: 768px) {
+    .pim-virtual-page__header {
+      margin-bottom: 34px; } }
+  .pim-virtual-page__header--content {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 88px; }
+    @media (max-width: 768px) {
+      .pim-virtual-page__header--content {
+        flex-wrap: wrap;
+        margin-top: 77px; } }
+  .pim-virtual-page__header--text {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 113px; }
+    @media (max-width: 768px) {
+      .pim-virtual-page__header--text {
+        order: 1;
+        margin-left: 0;
+        margin-bottom: 17px; } }
+  .pim-virtual-page__header--title {
+    font-family: "Ubuntu" !important;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 50px;
+    text-align: left;
+    color: #fff;
+    max-width: 100%; }
+    @media (max-width: 768px) {
+      .pim-virtual-page__header--title {
+        font-size: 36px;
+        line-height: 40px; } }
+  .pim-virtual-page__header--code {
+    font-family: "Roboto" !important;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    text-align: left;
+    color: #feb258; }
+
+.pim-virtual-page__cover {
+  position: absolute;
+  background-repeat: no-repeat;
+  background-size: cover;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1; }
+  @media (max-width: 768px) {
+    .pim-virtual-page__cover {
+      height: 428px; } }
+  .pim-virtual-page__cover::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #1b232c; }
+
+.pim-virtual-page__breadcrumbs {
+  display: flex; }
+  .pim-virtual-page__breadcrumbs li {
+    font-family: "Roboto" !important;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    color: #fff; }
+    .pim-virtual-page__breadcrumbs li:last-of-type {
+      color: #8095aa; }
+    .pim-virtual-page__breadcrumbs li svg {
+      margin-left: 12px;
+      margin-right: 12px; }
+
+.pim-virtual-page__slider {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; }
+  @media (max-width: 768px) {
+    .pim-virtual-page__slider {
+      order: 2;
+      width: 100%; } }
+  .pim-virtual-page__slider--spotlight {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    width: 464px;
+    height: 291px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    box-shadow: 0px 1px 18px 0px #2c3a421a; }
+    .pim-virtual-page__slider--spotlight img {
+      object-fit: contain;
+      max-width: 100%;
+      max-height: 100%; }
+    @media (max-width: 768px) {
+      .pim-virtual-page__slider--spotlight {
+        margin-bottom: 0;
+        width: 100%; } }
+  .pim-virtual-page__slider--nav {
+    display: flex;
+    justify-content: flex-start;
+    gap: 8px;
+    margin-bottom: 56px;
+    width: 164px; }
+    @media (max-width: 768px) {
+      .pim-virtual-page__slider--nav {
+        margin-top: 32px;
+        margin-bottom: 32px; } }
+  .pim-virtual-page__slider--navitem {
+    cursor: pointer;
+    width: 32px;
+    height: 4px;
+    background-color: #8095aa; }
+    .pim-virtual-page__slider--navitem.active {
+      background-color: #f28212; }
+  .pim-virtual-page__slider--controller {
+    width: 371px;
+    display: flex;
+    justify-content: flex-start;
+    gap: 8px; }
+    @media (max-width: 768px) {
+      .pim-virtual-page__slider--controller {
+        width: 100%; } }
+  .pim-virtual-page__slider--controlleritem {
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    width: 86px;
+    height: 71px;
+    overflow: hidden;
+    border-radius: 12px; }
+    .pim-virtual-page__slider--controlleritem.active {
+      border: 1px solid #feb258; }
+    .pim-virtual-page__slider--controlleritem img {
+      max-height: 100%;
+      object-fit: contain;
+      max-width: 100%; }
+    @media (max-width: 768px) {
+      .pim-virtual-page__slider--controlleritem {
+        width: 84px;
+        height: 57.21px; } }
+
+.pim-virtual-page__content {
+  display: flex;
+  flex-direction: column;
+  padding-top: 22px; }
+  .pim-virtual-page__content--halfsize {
+    width: 100%;
+    max-width: 559px;
+    margin-left: 46%; }
+    @media (max-width: 768px) {
+      .pim-virtual-page__content--halfsize {
+        max-width: 100%;
+        margin-left: 0; } }
+  .pim-virtual-page__content--types {
+    display: flex;
+    margin-top: 32px;
+    margin-bottom: 52px;
+    flex-wrap: wrap;
+    gap: 16px; }
+    @media (max-width: 768px) {
+      .pim-virtual-page__content--types {
+        justify-content: space-between; } }
+    .pim-virtual-page__content--types li {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      font-family: "Roboto" !important;
+      font-size: 19.66px;
+      font-weight: 400;
+      line-height: 31.46px;
+      text-align: left;
+      color: #4b5d6f;
+      margin-right: 14px; }
+      .pim-virtual-page__content--types li svg {
+        margin-right: 11px; }
+
+.pim-virtual-page__tabbed {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  z-index: 10; }
+  .pim-virtual-page__tabbed--nav {
+    width: 100%;
+    display: flex;
+    border-bottom: 2px solid #b2c5d7;
+    margin-bottom: 29px;
+    overflow-x: auto; }
+  .pim-virtual-page__tabbed--nav-item {
+    font-family: "Ubuntu" !important;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    text-align: left;
+    color: #424242;
+    margin-right: 40px;
+    white-space: nowrap;
+    cursor: pointer; }
+    @media (max-width: 768px) {
+      .pim-virtual-page__tabbed--nav-item {
+        margin-right: 5%; }
+        .pim-virtual-page__tabbed--nav-item:last-of-type {
+          margin-right: 0; } }
+    .pim-virtual-page__tabbed--nav-item.active {
+      font-weight: 700;
+      color: #00448a;
+      border-bottom: 4px solid #e14705; }
+  .pim-virtual-page__tabbed--content {
+    width: 100%; }
+    .pim-virtual-page__tabbed--content > * {
+      font-family: "Roboto" !important;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 24px;
+      text-align: left; }
+  .pim-virtual-page__tabbed--content-item {
+    display: none; }
+    .pim-virtual-page__tabbed--content-item.active {
+      display: block; }
+
+.pim-virtual-page__list {
+  list-style: disc !important;
+  padding-left: 20px; }
+  .pim-virtual-page__list li {
+    margin-bottom: 12px; }
+    .pim-virtual-page__list li::marker {
+      color: #00448a; }
+
+.pim-virtual-page__actions {
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px; }
+  @media (max-width: 768px) {
+    .pim-virtual-page__actions {
+      flex-wrap: wrap; } }
+  .pim-virtual-page__actions--one {
+    height: 48px;
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    border: 1.5px solid #e14705;
+    background-color: unset;
+    color: #e14705;
+    font-family: "Ubuntu" !important;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+    text-align: center;
+    border-radius: 8px; }
+    .pim-virtual-page__actions--one svg {
+      margin-right: 10px; }
+  .pim-virtual-page__actions--two {
+    height: 48px;
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    background-color: #e14705;
+    color: #fff;
+    font-family: "Ubuntu" !important;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+    text-align: center;
+    border-radius: 8px; }
+    .pim-virtual-page__actions--two svg {
+      margin-right: 10px; }
+  @media (max-width: 768px) {
+    .pim-virtual-page__actions--one, .pim-virtual-page__actions--two {
+      min-width: 100%; } }
+
+.pim-virtual-page__first-info {
+  padding-bottom: 56px;
+  min-height: 300px; }
+
+.pim-virtual-page__technical-info {
+  padding-top: 64px;
+  padding-bottom: 74px;
+  background: linear-gradient(180deg, #efefef 0%, rgba(239, 239, 239, 0) 100%); }
+
+.pim-virtual-page__title {
+  position: relative;
+  font-family: "Ubuntu" !important;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 44px;
+  text-align: left;
+  color: #4b5d6f;
+  margin-bottom: 37px; }
+  .pim-virtual-page__title::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    height: 3px;
+    width: 24px;
+    background-color: #4b5d6f; }
+
+.pim-virtual-page__text {
+  width: 100%;
+  font-family: "Roboto" !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: left;
+  color: #6c6c6c; }
+
+.pim-virtual-page__technical-drawn {
+  max-width: 100%; }
+
+.pim-virtual-page__technical-list {
+  margin-top: 16px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px; }
+  .pim-virtual-page__technical-list--title {
+    margin-top: 40px;
+    font-family: "Ubuntu" !important;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    text-align: left;
+    color: #565656; }
+    @media (max-width: 768px) {
+      .pim-virtual-page__technical-list--title {
+        margin-top: 15px; } }
+  .pim-virtual-page__technical-list li {
+    font-family: "Roboto" !important;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    color: #6c6c6c;
+    min-width: 176px; }
+    .pim-virtual-page__technical-list li span {
+      font-weight: 700;
+      line-height: 20px;
+      color: #e5531a; }
+
+.pim-virtual-page__technical-form {
+  margin-top: 67px !important;
+  display: flex;
+  gap: 18px; }
+  @media (max-width: 768px) {
+    .pim-virtual-page__technical-form {
+      flex-wrap: wrap; } }
+  .pim-virtual-page__technical-form-group {
+    flex: 1; }
+    @media (max-width: 768px) {
+      .pim-virtual-page__technical-form-group {
+        min-width: 100%; } }
+  .pim-virtual-page__technical-form-label {
+    font-family: "Roboto" !important;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    color: #4b5d6f; }
+  .pim-virtual-page__technical-form-select {
+    width: 100%; }
+
+.pim-virtual-page__technical-data--wrapper {
+  width: 100%;
+  overflow-x: auto; }
+
+.pim-virtual-page__technical-data--table {
+  margin-top: 51px !important;
+  width: 100% !important; }
+  .pim-virtual-page__technical-data--table thead tr:first-of-type th:first-of-type {
+    border-radius: 8px 0 0 0; }
+  .pim-virtual-page__technical-data--table thead tr:first-of-type th:last-of-type {
+    border-radius: 0 8px 0 0; }
+  .pim-virtual-page__technical-data--table thead tr {
+    border-bottom: unset; }
+    .pim-virtual-page__technical-data--table thead tr:last-of-type {
+      border-bottom: 1px solid #000; }
+  .pim-virtual-page__technical-data--table th {
+    border: unset !important;
+    background-color: #00448a !important;
+    font-family: "Roboto" !important;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+    text-align: center;
+    color: #fff;
+    height: 50px;
+    vertical-align: middle; }
+  .pim-virtual-page__technical-data--table tr:nth-of-type(odd) {
+    background-color: rgba(230, 231, 232, 0.3); }
+  .pim-virtual-page__technical-data--table td {
+    font-family: "Ubuntu" !important;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    text-align: center;
+    color: #424242;
+    height: 63px; }
+
+.pim-virtual-page__technical-download--title {
+  font-family: "Ubuntu" !important;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 31.2px;
+  text-align: left;
+  color: #373c41;
+  margin-top: 40px !important; }
+
+.pim-virtual-page__technical-download--subtitle {
+  font-family: "Ubuntu" !important;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 36px;
+  text-align: left;
+  color: #6c6c6c;
+  margin-top: 40px !important; }
+
+.pim-virtual-page__technical-download--list {
+  margin-top: 23px !important;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap; }
+  @media (max-width: 450px) {
+    .pim-virtual-page__technical-download--list {
+      flex-wrap: nowrap;
+      overflow-x: auto; } }
+
+.pim-virtual-page__technical-download--card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 368px;
+  min-height: 198px;
+  border-radius: 8px;
+  border: 1px solid #e6e7e8;
+  box-shadow: 0px 0px 10px 0px #004a8f26;
+  padding: 26px 15px; }
+  .pim-virtual-page__technical-download--card-cover {
+    width: 92px;
+    height: 132px; }
+    .pim-virtual-page__technical-download--card-cover img {
+      width: 100%;
+      max-width: 100%; }
+  .pim-virtual-page__technical-download--card-text {
+    width: 199px; }
+  .pim-virtual-page__technical-download--card-name {
+    font-family: "Ubuntu" !important;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    text-align: left;
+    color: #424242; }
+  .pim-virtual-page__technical-download--card-info {
+    font-family: "Roboto" !important;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: -0.01em;
+    text-align: left;
+    color: #424242; }
+  .pim-virtual-page__technical-download--card-link {
+    font-family: "Roboto" !important;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+    text-align: left;
+    color: #00448a;
+    text-decoration: underline; }
+
+.pim-virtual-page__installation {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center; }
+  @media (max-width: 768px) {
+    .pim-virtual-page__installation {
+      flex-wrap: wrap; } }
+  .pim-virtual-page__installation--video {
+    width: 560px;
+    height: 315px;
+    border-radius: 8px;
+    overflow: hidden; }
+    @media (max-width: 768px) {
+      .pim-virtual-page__installation--video {
+        order: 2; } }
+  .pim-virtual-page__installation--info {
+    width: 464px;
+    margin-left: 112px; }
+    @media (max-width: 768px) {
+      .pim-virtual-page__installation--info {
+        order: 1;
+        margin-left: 0;
+        margin-bottom: 36px; } }
+    .pim-virtual-page__installation--info-title {
+      font-family: "Ubuntu" !important;
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 36px;
+      text-align: left;
+      color: #4b5d6f;
+      margin-bottom: 24px; }
+    .pim-virtual-page__installation--info-text {
+      font-family: "Roboto" !important;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 24px;
+      text-align: left;
+      color: #565656;
+      margin-bottom: 24px; }
+    .pim-virtual-page__installation--info-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 236px;
+      height: 48px;
+      background-color: #e14705;
+      color: #fff;
+      border-radius: 8px; }
+      @media (max-width: 768px) {
+        .pim-virtual-page__installation--info-btn {
+          width: 100%; } }
+
+.pim-virtual-page__certificates {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center; }
+  @media (max-width: 768px) {
+    .pim-virtual-page__certificates {
+      flex-wrap: wrap; } }
+  .pim-virtual-page__certificates--cover {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 16px;
+    width: 464px;
+    height: 372px;
+    position: relative;
+    overflow: hidden;
+    margin-right: 112px; }
+    @media (max-width: 768px) {
+      .pim-virtual-page__certificates--cover {
+        margin-right: 0;
+        height: 216px; } }
+    .pim-virtual-page__certificates--cover img {
+      width: 100%; }
+  .pim-virtual-page__certificates--text {
+    width: 560px; }
+    @media (max-width: 768px) {
+      .pim-virtual-page__certificates--text {
+        margin-top: 16px; } }
+    .pim-virtual-page__certificates--text-title {
+      font-family: "Ubuntu" !important;
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 36px;
+      text-align: left;
+      color: #4b5d6f;
+      margin-bottom: 24px; }
+    .pim-virtual-page__certificates--text-info {
+      font-family: "Roboto" !important;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 24px;
+      text-align: left;
+      color: #6c6c6c;
+      margin-bottom: 16px; }
+    .pim-virtual-page__certificates--text-list {
+      list-style: disc;
+      padding-left: 20px; }
+      .pim-virtual-page__certificates--text-list li {
+        font-family: "Roboto" !important;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        text-align: left;
+        color: #6c6c6c; }
+    .pim-virtual-page__certificates--text-action {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 26px;
+      width: 310px;
+      height: 48px;
+      border-radius: 8px;
+      background-color: #e14705;
+      color: #fff; }
+
+.pim-virtual-page__standards {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px; }
+  @media (max-width: 768px) {
+    .pim-virtual-page__standards {
+      flex-wrap: wrap; } }
+  .pim-virtual-page__standards--title {
+    font-family: "Ubuntu" !important;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 31.2px;
+    text-align: left;
+    color: #4b5d6f; }
+  .pim-virtual-page__standards--content {
+    flex: 1; }
+  .pim-virtual-page__standards--text {
+    margin-top: 30px;
+    width: 100%;
+    font-family: "Roboto" !important;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    color: #6c6c6c; }
+  .pim-virtual-page__standards--list {
+    list-style: disc;
+    padding-left: 20px;
+    margin-top: 30px; }
+    .pim-virtual-page__standards--list li {
+      font-family: "Roboto" !important;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 24px;
+      text-align: left;
+      color: #6c6c6c; }
+
+.pim-virtual-page__product {
+  padding: 104px 0;
+  background: linear-gradient(180deg, #efefef 0%, rgba(239, 239, 239, 0) 100%); }
+  .pim-virtual-page__product--wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; }
+    @media (max-width: 768px) {
+      .pim-virtual-page__product--wrapper {
+        flex-wrap: wrap; } }
+  .pim-virtual-page__product--info {
+    width: 351px;
+    margin-right: 32px; }
+    @media (max-width: 768px) {
+      .pim-virtual-page__product--info {
+        margin-bottom: 15px; } }
+    .pim-virtual-page__product--info h1 {
+      font-family: "Ubuntu" !important;
+      font-size: 36px;
+      font-weight: 700;
+      line-height: 44px;
+      text-align: left;
+      color: #4b5d6f;
+      margin-bottom: 24px; }
+    .pim-virtual-page__product--info p {
+      font-family: "Roboto" !important;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 24px;
+      text-align: left;
+      color: #424242; }
+    .pim-virtual-page__product--info-action {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: "Ubuntu" !important;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 20px;
+      text-align: center;
+      color: #fff;
+      background-color: #e14705;
+      height: 48px;
+      width: 236px;
+      border-radius: 8px;
+      margin-top: 24px; }
+      @media (max-width: 768px) {
+        .pim-virtual-page__product--info-action {
+          width: 100%; } }
+  .pim-virtual-page__product--list {
+    display: flex;
+    justify-content: flex-start;
+    gap: 16px;
+    width: 100%;
+    overflow-x: scroll;
+    padding-bottom: 16px;
+    /* width */
+    /* Track */
+    /* Handle */
+    /* Handle on hover */ }
+    .pim-virtual-page__product--list::-webkit-scrollbar {
+      width: 8px;
+      height: 8px; }
+    .pim-virtual-page__product--list::-webkit-scrollbar-track {
+      border-radius: 10px;
+      background-color: #4b5d6f; }
+    .pim-virtual-page__product--list::-webkit-scrollbar-thumb {
+      background-color: #f26f1f;
+      border-radius: 10px; }
+    .pim-virtual-page__product--list::-webkit-scrollbar-thumb:hover {
+      background-color: #f26f1f; }
+

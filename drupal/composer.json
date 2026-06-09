@@ -1,0 +1,149 @@
+{
+    "name": "drupal/recommended-project",
+    "description": "Project template for Drupal projects with a relocated document root",
+    "type": "project",
+    "license": "GPL-2.0-or-later",
+    "homepage": "https://www.drupal.org/project/drupal",
+    "support": {
+        "docs": "https://www.drupal.org/docs/user_guide/en/index.html",
+        "chat": "https://www.drupal.org/node/314178"
+    },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://packages.drupal.org/8"
+        }
+    ],
+    "require": {
+        "composer/installers": "^2.3",
+        "drupal/admin_toolbar": "^3.6",
+        "drupal/backup_migrate": "^5.1",
+        "drupal/better_exposed_filters": "^7.1",
+        "drupal/better_social_sharing_buttons": "^4.1",
+        "drupal/bootstrap_barrio": "^5.5",
+        "drupal/color_pickr": "^1.1",
+        "drupal/conditional_fields": "^4.0@alpha",
+        "drupal/config_ignore": "^3.3",
+        "drupal/core-composer-scaffold": "^11.3",
+        "drupal/core-project-message": "^11.3",
+        "drupal/core-recipe-unpack": "^11.3",
+        "drupal/core-recommended": "^11.3",
+        "drupal/csv_serialization": "^4.0",
+        "drupal/custom_login_url": "^2.1",
+        "drupal/devel": "^5.5",
+        "drupal/entity_reference_revisions": "^1.14",
+        "drupal/eu_cookie_compliance": "^1.29",
+        "drupal/field_group": "^4.0",
+        "drupal/file_mdm": "^3.2",
+        "drupal/gin": "^5.0",
+        "drupal/google_tag": "^2.0",
+        "drupal/image_effects": "^5.0",
+        "drupal/jquery_ui": "^1.8",
+        "drupal/jquery_ui_datepicker": "^2.1",
+        "drupal/jquery_ui_slider": "^2.1",
+        "drupal/jquery_ui_touch_punch": "^1.1",
+        "drupal/mailsystem": "^4.5",
+        "drupal/menu_item_extras": "^3.0",
+        "drupal/menu_link_attributes": "^1.7",
+        "drupal/metatag": "^2.2",
+        "drupal/minifyhtml": "^2.0",
+        "drupal/node_export": "^1.5",
+        "drupal/node_token": "^1.4",
+        "drupal/paragraphs": "^1.20",
+        "drupal/pathauto": "^1.12",
+        "drupal/quick_node_clone": "^1.22",
+        "drupal/redirect_after_login": "^3.0",
+        "drupal/scroll_top_button": "^2.1",
+        "drupal/smtp": "^1.4",
+        "drupal/stage_file_proxy": "^3.1",
+        "drupal/suggestion": "^4.1",
+        "drupal/svg_image_field": "^2.3",
+        "drupal/twig_hash": "^2.0",
+        "drupal/twig_tweak": "^3.4",
+        "drupal/viewfield": "^3.0@beta",
+        "drupal/views_argument_token": "^2.0",
+        "drupal/views_data_export": "^1.9",
+        "drupal/views_infinite_scroll": "^2.0",
+        "drupal/views_taxonomy_term_name_depth": "^7.3",
+        "drupal/webform": "6.3.x-dev",
+        "drush/drush": "^13.7"
+    },
+    "conflict": {
+        "drupal/drupal": "*"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "allow-plugins": {
+            "composer/installers": true,
+            "drupal/core-composer-scaffold": true,
+            "drupal/core-recipe-unpack": true,
+            "drupal/core-project-message": true,
+            "phpstan/extension-installer": true,
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "php-http/discovery": true,
+            "php-tuf/composer-integration": true
+        },
+        "sort-packages": true
+    },
+    "extra": {
+        "drupal-scaffold": {
+            "locations": {
+                "web-root": "web/"
+            }
+        },
+        "installer-paths": {
+            "web/core": [
+                "type:drupal-core"
+            ],
+            "web/libraries/{$name}": [
+                "type:drupal-library"
+            ],
+            "web/modules/contrib/{$name}": [
+                "type:drupal-module"
+            ],
+            "web/profiles/contrib/{$name}": [
+                "type:drupal-profile"
+            ],
+            "web/themes/contrib/{$name}": [
+                "type:drupal-theme"
+            ],
+            "drush/Commands/contrib/{$name}": [
+                "type:drupal-drush"
+            ],
+            "web/modules/custom/{$name}": [
+                "type:drupal-custom-module"
+            ],
+            "web/profiles/custom/{$name}": [
+                "type:drupal-custom-profile"
+            ],
+            "web/themes/custom/{$name}": [
+                "type:drupal-custom-theme"
+            ],
+            "recipes/{$name}": [
+                "type:drupal-recipe"
+            ]
+        },
+        "drupal-core-project-message": {
+            "include-keys": [
+                "homepage",
+                "support"
+            ],
+            "post-create-project-cmd-message": [
+                "<bg=blue;fg=white>                                                         </>",
+                "<bg=blue;fg=white>  Congratulations, you’ve installed the Drupal codebase  </>",
+                "<bg=blue;fg=white>  from the drupal/recommended-project template!          </>",
+                "<bg=blue;fg=white>                                                         </>",
+                "",
+                "<bg=yellow;fg=black>Next steps</>:",
+                "  * Install the site: https://www.drupal.org/docs/installing-drupal",
+                "  * Read the user guide: https://www.drupal.org/docs/user_guide/en/index.html",
+                "  * Get support: https://www.drupal.org/support",
+                "  * Get involved with the Drupal community:",
+                "      https://www.drupal.org/getting-involved",
+                "  * Remove the plugin that prints this message:",
+                "      composer remove drupal/core-project-message"
+            ]
+        }
+    }
+}

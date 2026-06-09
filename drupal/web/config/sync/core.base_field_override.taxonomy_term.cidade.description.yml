@@ -1,0 +1,21 @@
+uuid: f369ce06-42b1-430d-89c8-1b0297086d45
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.cidade
+  module:
+    - text
+id: taxonomy_term.cidade.description
+field_name: description
+entity_type: taxonomy_term
+bundle: cidade
+label: Descrição
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

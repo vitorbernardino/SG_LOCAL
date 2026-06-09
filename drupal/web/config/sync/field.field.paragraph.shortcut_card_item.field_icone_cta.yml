@@ -1,0 +1,19 @@
+uuid: a7861f5d-7ed8-40f3-bdca-3542725d2a0c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_icone_cta
+    - paragraphs.paragraphs_type.shortcut_card_item
+id: paragraph.shortcut_card_item.field_icone_cta
+field_name: field_icone_cta
+entity_type: paragraph
+bundle: shortcut_card_item
+label: 'Shortcut Icon'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

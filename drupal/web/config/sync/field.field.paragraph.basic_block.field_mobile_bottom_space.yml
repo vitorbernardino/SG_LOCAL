@@ -1,0 +1,21 @@
+uuid: 0e4c8dc2-3c23-4a06-83d1-906c867509bb
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_mobile_bottom_space
+    - paragraphs.paragraphs_type.basic_block
+id: paragraph.basic_block.field_mobile_bottom_space
+field_name: field_mobile_bottom_space
+entity_type: paragraph
+bundle: basic_block
+label: 'Mobile Bottom Space'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 56px
+default_value_callback: ''
+settings: {  }
+field_type: string

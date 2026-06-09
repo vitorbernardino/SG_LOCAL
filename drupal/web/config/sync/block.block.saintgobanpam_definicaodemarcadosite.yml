@@ -1,0 +1,27 @@
+uuid: 952a92f6-5240-4afe-b722-b7716b91c87c
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_definicaodemarcadosite
+theme: saintgobanpam
+region: footer_col_1
+weight: -7
+provider: null
+plugin: system_branding_block
+settings:
+  id: system_branding_block
+  label: 'Definição de marca do site'
+  label_display: '0'
+  provider: system
+  use_site_logo: true
+  use_site_name: true
+  use_site_slogan: true
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: /login

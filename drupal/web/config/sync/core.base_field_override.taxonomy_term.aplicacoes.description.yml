@@ -1,0 +1,21 @@
+uuid: deb3f0e0-88f5-4654-8ddd-6ca55d981984
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.aplicacoes
+  module:
+    - text
+id: taxonomy_term.aplicacoes.description
+field_name: description
+entity_type: taxonomy_term
+bundle: aplicacoes
+label: Descrição
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

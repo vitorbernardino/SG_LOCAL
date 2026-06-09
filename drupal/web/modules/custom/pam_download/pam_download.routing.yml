@@ -1,0 +1,23 @@
+pam_download.formdemo:
+  path: "/pam_download"
+  defaults:
+    _form: '\Drupal\pam_download\Form\PAMDownloadForm'
+    _title: "Form Demo"
+  requirements:
+    _permission: "view pam_download"
+
+pam_download.reports:
+  path: "/admin/reports/pam-download-report"
+  defaults:
+    _controller: '\Drupal\pam_download\Controller\ReportController::report'
+    _title: PAM Download Form Subscriptions
+  requirements:
+    _permission: administer pam_download
+
+pam_download.excel_report:
+  path: "/pam_download/report/excel"
+  defaults:
+    _controller: '\Drupal\pam_download\Controller\ReportController::generateExcelReport'
+    _title: "Download PAM Download Report"
+  requirements:
+    _permission: "access content"

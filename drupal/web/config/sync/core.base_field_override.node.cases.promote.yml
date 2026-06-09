@@ -1,0 +1,22 @@
+uuid: e4123170-8b51-4f70-a0c0-9cf13358774a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.cases
+id: node.cases.promote
+field_name: promote
+entity_type: node
+bundle: cases
+label: 'Promovido para a página inicial'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

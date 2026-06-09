@@ -1,0 +1,21 @@
+uuid: 9e177f35-132e-4e1e-b9ba-a7381c2949e2
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.servicos
+  module:
+    - text
+id: taxonomy_term.servicos.description
+field_name: description
+entity_type: taxonomy_term
+bundle: servicos
+label: Descrição
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

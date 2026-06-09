@@ -1,0 +1,33 @@
+uuid: 4b885c30-b4d2-466e-a02b-40a5068a4418
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - system.menu.footer-es
+  module:
+    - language
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_rodapees
+theme: saintgobanpam
+region: footer_col_2
+weight: 0
+provider: null
+plugin: 'system_menu_block:footer-es'
+settings:
+  id: 'system_menu_block:footer-es'
+  label: 'Rodapé ES'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: null
+  expand_all_items: true
+visibility:
+  language:
+    id: language
+    negate: false
+    context_mapping:
+      language: '@language.current_language_context:language_interface'
+    langcodes:
+      es: es

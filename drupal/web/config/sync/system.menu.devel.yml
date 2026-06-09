@@ -1,0 +1,13 @@
+uuid: 3a40e453-3127-473d-8948-efcc0ac4f7bb
+langcode: pt-br
+status: true
+dependencies:
+  enforced:
+    module:
+      - devel
+_core:
+  default_config_hash: 3V-l1uuTcyirYOGLPZV5HWaDfr02uEbWZJIwc8Byz-c
+id: devel
+label: Desenvolvimento
+description: 'Links relacionados ao módulo Devel.'
+locked: true

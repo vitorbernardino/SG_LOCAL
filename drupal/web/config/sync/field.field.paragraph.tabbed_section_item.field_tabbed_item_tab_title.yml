@@ -1,0 +1,19 @@
+uuid: 9e793ac8-b42d-4fd6-a0c3-d43647ab7e85
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_tabbed_item_tab_title
+    - paragraphs.paragraphs_type.tabbed_section_item
+id: paragraph.tabbed_section_item.field_tabbed_item_tab_title
+field_name: field_tabbed_item_tab_title
+entity_type: paragraph
+bundle: tabbed_section_item
+label: 'Tabbed Item Tab Title'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

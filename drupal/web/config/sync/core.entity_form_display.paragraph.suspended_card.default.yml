@@ -1,0 +1,33 @@
+uuid: 5764396d-65b6-46dd-bb88-a33214cdcd3e
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.suspended_card.field_card_image
+    - field.field.paragraph.suspended_card.field_section_id
+    - paragraphs.paragraphs_type.suspended_card
+  module:
+    - media_library
+id: paragraph.suspended_card.default
+targetEntityType: paragraph
+bundle: suspended_card
+mode: default
+content:
+  field_card_image:
+    type: media_library_widget
+    weight: 1
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_section_id:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

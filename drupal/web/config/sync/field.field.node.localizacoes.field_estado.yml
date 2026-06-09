@@ -1,0 +1,29 @@
+uuid: a2cc0a8f-90af-4ce1-8371-3b54c83e1bfa
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_estado
+    - node.type.localizacoes
+    - taxonomy.vocabulary.estado
+id: node.localizacoes.field_estado
+field_name: field_estado
+entity_type: node
+bundle: localizacoes
+label: Estado
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      estado: estado
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -1,0 +1,21 @@
+uuid: e0f76016-ecf8-4f97-87ac-54f7e38c719d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_upper_space
+    - paragraphs.paragraphs_type.simple_list
+id: paragraph.simple_list.field_upper_space
+field_name: field_upper_space
+entity_type: paragraph
+bundle: simple_list
+label: 'Upper Space'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0px
+default_value_callback: ''
+settings: {  }
+field_type: string

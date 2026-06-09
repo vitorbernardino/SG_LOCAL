@@ -1,0 +1,21 @@
+uuid: f4105a96-12d2-4588-9799-864a1a2a21a7
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.grupo_de_interesse_es
+  module:
+    - text
+id: taxonomy_term.grupo_de_interesse_es.description
+field_name: description
+entity_type: taxonomy_term
+bundle: grupo_de_interesse_es
+label: Descrição
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

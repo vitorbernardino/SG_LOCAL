@@ -1,0 +1,10 @@
+uuid: edf0bed2-205f-4df0-8c33-454d67280d03
+langcode: pt-br
+status: true
+dependencies: {  }
+id: centered_galery
+label: 'Centered Galery'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

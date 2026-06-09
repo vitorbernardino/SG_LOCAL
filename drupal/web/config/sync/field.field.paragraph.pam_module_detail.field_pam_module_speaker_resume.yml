@@ -1,0 +1,19 @@
+uuid: f0af3264-4f77-4342-9071-40efe5e486b6
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_pam_module_speaker_resume
+    - paragraphs.paragraphs_type.pam_module_detail
+id: paragraph.pam_module_detail.field_pam_module_speaker_resume
+field_name: field_pam_module_speaker_resume
+entity_type: paragraph
+bundle: pam_module_detail
+label: 'Pam Module Detail Speaker Resume'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

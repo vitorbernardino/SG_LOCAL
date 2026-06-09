@@ -1,0 +1,9 @@
+uuid: f7fcdf10-e4a3-49b2-a03b-2bb69d256e08
+langcode: pt-br
+status: true
+dependencies: {  }
+name: Cidade
+vid: cidade
+description: null
+weight: 0
+new_revision: false

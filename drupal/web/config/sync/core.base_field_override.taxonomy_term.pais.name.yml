@@ -1,0 +1,18 @@
+uuid: 4052d890-5ad6-4701-b832-4882476e0e78
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.pais
+id: taxonomy_term.pais.name
+field_name: name
+entity_type: taxonomy_term
+bundle: pais
+label: Nome
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

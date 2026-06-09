@@ -1,0 +1,18 @@
+uuid: 2c9ffb50-15e7-4b0f-8920-a7cd7f52d86d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.cidade
+id: taxonomy_term.cidade.changed
+field_name: changed
+entity_type: taxonomy_term
+bundle: cidade
+label: Alterado
+description: 'O horário em que o termo foi editado pela última vez.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

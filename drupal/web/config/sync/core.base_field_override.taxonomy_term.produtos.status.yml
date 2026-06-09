@@ -1,0 +1,22 @@
+uuid: 0f637aca-89ad-4025-8eb7-87d4fd4a231d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.produtos
+id: taxonomy_term.produtos.status
+field_name: status
+entity_type: taxonomy_term
+bundle: produtos
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

@@ -1,0 +1,55 @@
+uuid: 2ef0b422-bcb2-4057-96db-36ec5d9e7a85
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - block_content.type.page_header
+    - field.storage.block_content.field_conteudo
+    - paragraphs.paragraphs_type.page_header
+  module:
+    - entity_reference_revisions
+id: block_content.page_header.field_conteudo
+field_name: field_conteudo
+entity_type: block_content
+bundle: page_header
+label: Conteudo
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      page_header: page_header
+    negate: 0
+    target_bundles_drag_drop:
+      basic_block:
+        weight: 10
+        enabled: false
+      cards_block:
+        weight: 11
+        enabled: false
+      cards_item:
+        weight: 12
+        enabled: false
+      carousel_block:
+        weight: 13
+        enabled: false
+      media_block:
+        weight: 14
+        enabled: false
+      page_header:
+        weight: 15
+        enabled: true
+      post_block:
+        weight: 16
+        enabled: false
+      single_card_panel_block:
+        weight: 17
+        enabled: false
+      view_block:
+        weight: 18
+        enabled: false
+field_type: entity_reference_revisions

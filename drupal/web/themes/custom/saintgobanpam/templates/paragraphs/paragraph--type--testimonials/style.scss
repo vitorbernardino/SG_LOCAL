@@ -1,0 +1,25 @@
+.paragraph--type--testimonials {
+    padding: 16px;
+    background-color: white;
+    border-radius: 10px;   
+    gap: 16px;
+    .testimonial-header {
+        gap: 16px;
+        img {
+            height: 48px;
+            width: 48px;
+            display: block;
+            border-radius: 999px;
+            object-fit: cover;
+            & + div {
+                gap: 8px
+            }
+        }
+        .title {
+            @include toRem(font-size, 20);
+        }
+        .subtitle {
+            @include toRem(font-size, 16);
+        }        
+    }
+}

@@ -1,0 +1,23 @@
+uuid: 038db29e-df74-4b37-ba3e-c89a51d9de28
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_cor_do_texto
+    - taxonomy.vocabulary.tipo
+  module:
+    - color_pickr
+id: taxonomy_term.tipo.field_cor_do_texto
+field_name: field_cor_do_texto
+entity_type: taxonomy_term
+bundle: tipo
+label: 'Cor do Texto'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    color_pickr: '#FFFFFF'
+default_value_callback: ''
+settings: {  }
+field_type: color_pickr_code

@@ -1,0 +1,22 @@
+uuid: 07dbbe7c-41dc-43eb-bf98-85fa0e494f45
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.articulos
+id: node.articulos.sticky
+field_name: sticky
+entity_type: node
+bundle: articulos
+label: 'Destacado no topo da página'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

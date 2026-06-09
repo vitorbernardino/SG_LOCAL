@@ -1,0 +1,19 @@
+uuid: ce2f7b54-ff49-43da-85a4-86ab2fe6f783
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_fax
+    - node.type.localizacoes
+id: node.localizacoes.field_fax
+field_name: field_fax
+entity_type: node
+bundle: localizacoes
+label: Fax
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

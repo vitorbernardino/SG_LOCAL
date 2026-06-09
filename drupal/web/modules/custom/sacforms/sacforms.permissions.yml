@@ -1,0 +1,10 @@
+view sacforms:
+  title: "View Pam SAC Forms"
+  description: "View and submit Pam SAC Forms"
+access sacforms report:
+  title: "Access Subscriptions List"
+  description: "Access List of Pam SAC Forms subscriptions"
+administer sacforms:
+  title: "Administer Pam SAC Forms Subscriptions"
+  description: "Access the Pam SAC Forms administrative settings page."
+  restrict access: true

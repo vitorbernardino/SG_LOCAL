@@ -1,0 +1,19 @@
+uuid: 06cfe3d8-50ac-4740-b267-5c816af6f020
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_section_title
+    - paragraphs.paragraphs_type.recrut_ai_jobs
+id: paragraph.recrut_ai_jobs.field_section_title
+field_name: field_section_title
+entity_type: paragraph
+bundle: recrut_ai_jobs
+label: 'Section Title'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

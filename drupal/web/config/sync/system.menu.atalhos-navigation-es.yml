@@ -1,0 +1,8 @@
+uuid: 80b71380-bcbd-4457-8d6f-602be7715c0c
+langcode: es
+status: true
+dependencies: {  }
+id: atalhos-navigation-es
+label: 'Atalhos Header AR'
+description: ''
+locked: false

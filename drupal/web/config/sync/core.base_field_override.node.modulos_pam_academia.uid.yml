@@ -1,0 +1,20 @@
+uuid: 26c6580e-6895-4853-be12-8d4a013cfbc5
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.modulos_pam_academia
+id: node.modulos_pam_academia.uid
+field_name: uid
+entity_type: node
+bundle: modulos_pam_academia
+label: 'Escrito por'
+description: 'O nome de usuário do autor do conteúdo.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: 'Drupal\node\Entity\Node::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

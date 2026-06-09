@@ -1,0 +1,19 @@
+uuid: 06b6d1d0-8019-495d-880c-de08dc023dba
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_responsavel
+    - node.type.localizacoes
+id: node.localizacoes.field_responsavel
+field_name: field_responsavel
+entity_type: node
+bundle: localizacoes
+label: Responsavel
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

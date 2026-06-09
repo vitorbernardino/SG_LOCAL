@@ -1,0 +1,29 @@
+uuid: 3fc5eb5f-063b-424b-a218-0ab1984706f1
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - views.view.localizacao
+  module:
+    - system
+    - views
+  theme:
+    - saintgobanpam
+id: saintgobanpam_views_block__localizacao_block_1
+theme: saintgobanpam
+region: content
+weight: -6
+provider: null
+plugin: 'views_block:localizacao-block_1'
+settings:
+  id: 'views_block:localizacao-block_1'
+  label: ''
+  label_display: visible
+  provider: views
+  views_label: ''
+  items_per_page: null
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/rede-comercial\r\n/onde-encontrar"

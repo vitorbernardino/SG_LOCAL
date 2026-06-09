@@ -1,0 +1,22 @@
+uuid: 276baa77-1e85-4fd2-ab9c-a2017137a1d1
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.vagas
+id: node.vagas.status
+field_name: status
+entity_type: node
+bundle: vagas
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

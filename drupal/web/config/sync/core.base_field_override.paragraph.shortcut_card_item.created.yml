@@ -1,0 +1,18 @@
+uuid: a0daaaaf-41d4-4149-b769-5485fe7b2431
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.shortcut_card_item
+id: paragraph.shortcut_card_item.created
+field_name: created
+entity_type: paragraph
+bundle: shortcut_card_item
+label: 'Escrito em'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

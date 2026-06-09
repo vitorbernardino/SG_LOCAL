@@ -1,0 +1,21 @@
+uuid: b754ed63-0fd2-4bf3-98a7-2309b162fcbb
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.artigos
+  module:
+    - text
+id: taxonomy_term.artigos.description
+field_name: description
+entity_type: taxonomy_term
+bundle: artigos
+label: Descrição
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

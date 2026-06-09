@@ -1,0 +1,20 @@
+uuid: 77a24d06-6712-4554-aa02-319700c8331a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.segmentos
+  module:
+    - path
+id: taxonomy_term.segmentos.path
+field_name: path
+entity_type: taxonomy_term
+bundle: segmentos
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

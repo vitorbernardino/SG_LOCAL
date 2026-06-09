@@ -1,0 +1,10 @@
+uuid: 5c2034fc-71e3-4557-947f-55f366d572be
+langcode: pt-br
+status: true
+dependencies: {  }
+id: showcase
+label: Showcase
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,22 @@
+uuid: 40a7e4b3-69cd-4773-92ec-03be4a41b033
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.shortcut_card_item
+id: paragraph.shortcut_card_item.status
+field_name: status
+entity_type: paragraph
+bundle: shortcut_card_item
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

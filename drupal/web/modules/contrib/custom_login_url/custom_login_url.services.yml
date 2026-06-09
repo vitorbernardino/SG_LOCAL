@@ -1,0 +1,15 @@
+services:
+  custom_login_url.route_subscriber:
+    class: Drupal\custom_login_url\Routing\RouteSubscriber
+    tags:
+    - { name: event_subscriber }
+
+  custom_login_url.event_subscriber:
+    class: \Drupal\custom_login_url\KernelSubscriber\KernelSubscriber
+    arguments: ['@current_route_match']
+    tags:
+      - { name: event_subscriber }
+
+  Drupal\custom_login_url\Hook\TemplateSuggestions:
+    class: Drupal\custom_login_url\Hook\TemplateSuggestions
+    autowire: true

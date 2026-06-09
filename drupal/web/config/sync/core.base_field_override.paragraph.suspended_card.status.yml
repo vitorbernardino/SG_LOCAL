@@ -1,0 +1,22 @@
+uuid: 2b952376-57a9-40c9-af4a-54adec5e3d95
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.suspended_card
+id: paragraph.suspended_card.status
+field_name: status
+entity_type: paragraph
+bundle: suspended_card
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

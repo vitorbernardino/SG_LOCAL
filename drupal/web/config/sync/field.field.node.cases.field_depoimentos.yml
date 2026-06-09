@@ -1,0 +1,58 @@
+uuid: f2b092c1-5157-44fe-8cee-52aae753b8be
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_depoimentos
+    - node.type.cases
+    - paragraphs.paragraphs_type.testimonials
+  module:
+    - entity_reference_revisions
+id: node.cases.field_depoimentos
+field_name: field_depoimentos
+entity_type: node
+bundle: cases
+label: Depoimentos
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      testimonials: testimonials
+    negate: 0
+    target_bundles_drag_drop:
+      basic_block:
+        weight: 11
+        enabled: false
+      cards_block:
+        weight: 12
+        enabled: false
+      cards_item:
+        weight: 13
+        enabled: false
+      carousel_block:
+        weight: 14
+        enabled: false
+      media_block:
+        weight: 15
+        enabled: false
+      page_header:
+        weight: 16
+        enabled: false
+      post_block:
+        weight: 17
+        enabled: false
+      single_card_panel_block:
+        weight: 18
+        enabled: false
+      testimonials:
+        weight: 19
+        enabled: true
+      view_block:
+        weight: 20
+        enabled: false
+field_type: entity_reference_revisions

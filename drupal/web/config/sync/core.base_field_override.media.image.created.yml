@@ -1,0 +1,18 @@
+uuid: d27c8f3a-56b8-401f-aae1-2ddd7c5e5606
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - media.type.image
+id: media.image.created
+field_name: created
+entity_type: media
+bundle: image
+label: 'Escrito em'
+description: 'A hora que o item de mídia foi criado.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: 'Drupal\media\Entity\Media::getRequestTime'
+settings: {  }
+field_type: created

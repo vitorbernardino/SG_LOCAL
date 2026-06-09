@@ -1,0 +1,29 @@
+uuid: 1789f9f5-bc56-44ae-a79c-8102ac020301
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_conteudo
+    - node.type.article
+    - paragraphs.paragraphs_type.post_block
+id: paragraph.post_block.field_conteudo
+field_name: field_conteudo
+entity_type: paragraph
+bundle: post_block
+label: Conteúdo
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      article: article
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: article
+field_type: entity_reference

@@ -1,0 +1,33 @@
+uuid: dc05d934-f3f6-4a50-b737-a986ad947a27
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.shortcut_card.field_section_id
+    - field.field.paragraph.shortcut_card.field_shortcut_item
+    - paragraphs.paragraphs_type.shortcut_card
+  module:
+    - entity_reference_revisions
+id: paragraph.shortcut_card.default
+targetEntityType: paragraph
+bundle: shortcut_card
+mode: default
+content:
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_shortcut_item:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

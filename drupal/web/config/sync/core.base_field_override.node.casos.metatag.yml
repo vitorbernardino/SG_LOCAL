@@ -1,0 +1,20 @@
+uuid: 7d6746c6-66d0-471d-afbb-a2841827f41e
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.casos
+  module:
+    - metatag
+id: node.casos.metatag
+field_name: metatag
+entity_type: node
+bundle: casos
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

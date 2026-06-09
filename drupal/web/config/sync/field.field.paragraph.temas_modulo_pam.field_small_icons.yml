@@ -1,0 +1,23 @@
+uuid: dbeadbaf-6ec9-4148-ae4d-495290583afa
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_small_icons
+    - paragraphs.paragraphs_type.temas_modulo_pam
+id: paragraph.temas_modulo_pam.field_small_icons
+field_name: field_small_icons
+entity_type: paragraph
+bundle: temas_modulo_pam
+label: 'Small Icons'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

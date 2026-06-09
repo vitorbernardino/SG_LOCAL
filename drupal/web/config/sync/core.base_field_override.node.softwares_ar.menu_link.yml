@@ -1,0 +1,20 @@
+uuid: 236e6cc0-d685-4ebb-8611-100b5b565ea8
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.softwares_ar
+id: node.softwares_ar.menu_link
+field_name: menu_link
+entity_type: node
+bundle: softwares_ar
+label: 'Link de menu'
+description: 'Link de menu computado para o node (disponível apenas durante a gravação do node).'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

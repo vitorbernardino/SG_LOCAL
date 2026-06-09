@@ -1,0 +1,19 @@
+uuid: bab911ce-0f00-4ad2-b496-a994f6ceca9f
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - color_pickr
+    - taxonomy
+id: taxonomy_term.field_cor_do_texto
+field_name: field_cor_do_texto
+entity_type: taxonomy_term
+type: color_pickr_code
+settings: {  }
+module: color_pickr
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

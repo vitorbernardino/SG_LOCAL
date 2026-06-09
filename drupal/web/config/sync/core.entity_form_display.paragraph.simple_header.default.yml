@@ -1,0 +1,41 @@
+uuid: b997564d-1528-4c58-9ef7-7c2044c02246
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.simple_header.field_adicionar_mascara
+    - field.field.paragraph.simple_header.field_background
+    - field.field.paragraph.simple_header.field_section_title
+    - paragraphs.paragraphs_type.simple_header
+  module:
+    - media_library
+id: paragraph.simple_header.default
+targetEntityType: paragraph
+bundle: simple_header
+mode: default
+content:
+  field_adicionar_mascara:
+    type: boolean_checkbox
+    weight: 3
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_background:
+    type: media_library_widget
+    weight: 3
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_section_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

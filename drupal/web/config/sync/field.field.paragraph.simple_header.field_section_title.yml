@@ -1,0 +1,19 @@
+uuid: ffd7a502-0c22-4855-97ed-093bbe538536
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_section_title
+    - paragraphs.paragraphs_type.simple_header
+id: paragraph.simple_header.field_section_title
+field_name: field_section_title
+entity_type: paragraph
+bundle: simple_header
+label: 'Section Title'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

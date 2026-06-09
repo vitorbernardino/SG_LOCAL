@@ -1,0 +1,10 @@
+uuid: 4273ed63-1565-4774-a432-8cdc238ac1b9
+langcode: pt-br
+status: true
+dependencies: {  }
+id: tiles_section
+label: 'Tiles Section'
+icon_uuid: null
+icon_default: null
+description: 'Allows you to create a gallery in tile format'
+behavior_plugins: {  }

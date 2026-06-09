@@ -1,0 +1,20 @@
+uuid: f6faa910-421d-48d9-a5fc-4ba3c071f43c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.tipo
+  module:
+    - path
+id: taxonomy_term.tipo.path
+field_name: path
+entity_type: taxonomy_term
+bundle: tipo
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

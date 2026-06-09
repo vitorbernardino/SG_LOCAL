@@ -1,0 +1,29 @@
+uuid: f491ea01-a882-4411-add0-51976e76e94f
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - system.menu.rodape-extras
+  module:
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_rodapeextras
+theme: saintgobanpam
+region: footer_col_3
+weight: -8
+provider: null
+plugin: 'system_menu_block:rodape-extras'
+settings:
+  id: 'system_menu_block:rodape-extras'
+  label: 'Rodapé Extras'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: null
+  expand_all_items: true
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: /login

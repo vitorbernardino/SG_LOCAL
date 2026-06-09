@@ -1,0 +1,29 @@
+<?php
+
+function saintgobanpamlanguageswitch_preprocess_page(&$variables) {
+  $variables['#attached']['library'][] = 'saintgobanpamlanguageswitch/style';
+     // Get the current language object.
+  $current_language = \Drupal::languageManager()->getCurrentLanguage();
+
+  // Pass language ID and name to the Twig template.
+  $variables['current_language_id'] = $current_language->getId();
+  $variables['current_language_name'] = $current_language->getName();
+}
+
+function saintgobanpamlanguageswitch_theme($existing, $type, $theme, $path) {
+  return [
+    'saintgobanpamlanguageswitch' => [
+      'variables' => [
+        'path' => \Drupal::service('extension.list.module')->getPath('saintgobanpamlanguageswitch'),
+        'baseUrl' => \Drupal::request()->getSchemeAndHttpHost(),
+        'languages' => null,
+        'multisites' => null
+      ],
+    ],
+  ];
+}
+
+
+function saintgobanpamlanguageswitch_preprocess_block__saintgobanpamlanguageswitch_block(&$variables) {
+
+}

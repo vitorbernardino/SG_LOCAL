@@ -1,0 +1,23 @@
+uuid: 227a721c-9455-45c9-b98b-caf401003b66
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_showcase_subitle_alignment
+    - paragraphs.paragraphs_type.showcase
+id: paragraph.showcase.field_showcase_subitle_alignment
+field_name: field_showcase_subitle_alignment
+entity_type: paragraph
+bundle: showcase
+label: 'Showcase Subitle Alignment'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

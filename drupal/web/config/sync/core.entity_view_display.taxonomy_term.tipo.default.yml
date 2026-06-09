@@ -1,0 +1,68 @@
+uuid: a45dd362-670c-4230-9cd6-b543161b3c1b
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.tipo.field_cor
+    - field.field.taxonomy_term.tipo.field_cor_do_texto
+    - taxonomy.vocabulary.tipo
+  module:
+    - color_pickr
+    - field_group
+    - text
+third_party_settings:
+  field_group:
+    group_cor_da_categoria:
+      children:
+        - field_cor
+      label: 'Cor da Categoria'
+      parent_name: ''
+      region: content
+      weight: 1
+      format_type: fieldset
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        description: ''
+    group_cor_do_texto:
+      children:
+        - field_cor_do_texto
+      label: 'Cor do Texto'
+      parent_name: ''
+      region: content
+      weight: 2
+      format_type: fieldset
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        description: ''
+id: taxonomy_term.tipo.default
+targetEntityType: taxonomy_term
+bundle: tipo
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_cor:
+    type: color_pickr_circle
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_cor_do_texto:
+    type: color_pickr_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden:
+  langcode: true

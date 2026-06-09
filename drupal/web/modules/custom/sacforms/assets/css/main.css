@@ -1,0 +1,136 @@
+/*!****************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js!./node_modules/sass-loader/dist/cjs.js!./modules/custom/sacforms/assets/css/style.scss ***!
+  \****************************************************************************************************************************************/
+.pam-sac-forms {
+  background: linear-gradient(180deg, #efefef -2.14%, rgba(239, 239, 239, 0) 32.03%);
+  padding-top: 80px;
+  padding-bottom: 76px; }
+  .pam-sac-forms__title {
+    position: relative;
+    font-family: "Ubuntu" !important;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 44px;
+    text-align: center;
+    color: #4b5d6f;
+    margin-bottom: 59px; }
+    .pam-sac-forms__title::after {
+      position: absolute;
+      bottom: -4px;
+      left: calc(50% - 12px);
+      content: "";
+      height: 3px;
+      width: 24px;
+      background-color: #4b5d6f; }
+  .pam-sac-forms__subtitle {
+    font-family: "Ubuntu" !important;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 30px;
+    color: #4b5d6f;
+    margin-top: 32px;
+    margin-bottom: 15px; }
+  .pam-sac-forms__row {
+    width: 100%;
+    display: flex;
+    gap: 16px;
+    margin-bottom: 21px; }
+    .pam-sac-forms__row.justify-center {
+      justify-content: center; }
+    .pam-sac-forms__row .form-item {
+      flex: 1; }
+      .pam-sac-forms__row .form-item input,
+      .pam-sac-forms__row .form-item select {
+        background-color: unset !important; }
+      .pam-sac-forms__row .form-item input::placeholder {
+        font-family: "Ubuntu" !important;
+        font-size: 14px;
+        font-style: italic;
+        font-weight: 400;
+        line-height: 20px;
+        text-align: left;
+        color: #a6a6a6; }
+      .pam-sac-forms__row .form-item textarea {
+        height: 111px; }
+      .pam-sac-forms__row .form-item textarea::placeholder {
+        font-family: "Ubuntu" !important;
+        font-size: 14px;
+        font-style: italic;
+        font-weight: 400;
+        line-height: 20px;
+        text-align: left;
+        color: #a6a6a6; }
+      .pam-sac-forms__row .form-item label {
+        font-family: "Roboto" !important;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 24px;
+        text-align: left;
+        color: #4b5d6f; }
+      .pam-sac-forms__row .form-item input[type="radio"] {
+        width: 16px;
+        height: 16px;
+        padding: 0;
+        margin-right: 8px; }
+      .pam-sac-forms__row .form-item .description {
+        font-family: "Ubuntu" !important;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 21px;
+        letter-spacing: 0.01em;
+        text-align: left;
+        color: #424242;
+        margin-top: 10px; }
+      .pam-sac-forms__row .form-item select:invalid {
+        color: #a6a6a6; }
+      .pam-sac-forms__row .form-item select option {
+        color: #4b5d6f; }
+      .pam-sac-forms__row .form-item select option[value=""] {
+        color: #a6a6a6; }
+      .pam-sac-forms__row .form-item .form-item--error-message {
+        font-size: 12px;
+        color: #dc3545; }
+    .pam-sac-forms__row fieldset .fieldset-legend {
+      font-family: "Roboto" !important;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 24px;
+      text-align: left;
+      color: #4b5d6f; }
+    .pam-sac-forms__row fieldset .radio {
+      display: flex;
+      justify-content: flex-start;
+      gap: 13px; }
+      .pam-sac-forms__row fieldset .radio .js-form-type-radio {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        flex: unset; }
+        .pam-sac-forms__row fieldset .radio .js-form-type-radio label {
+          font-family: "Roboto" !important;
+          font-size: 14px;
+          font-weight: 400;
+          line-height: 19px;
+          text-align: left;
+          color: #4b5d6f; }
+        .pam-sac-forms__row fieldset .radio .js-form-type-radio input:checked[type="radio"] {
+          background-color: #0d6efd !important; }
+    .pam-sac-forms__row.different .form-item:nth-of-type(2) {
+      max-width: 369px; }
+    .pam-sac-forms__row .button {
+      min-width: 287px;
+      max-width: 287px;
+      height: 48px;
+      background-color: #e14705;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff; }
+    @media (max-width: 768px) {
+      .pam-sac-forms__row {
+        flex-wrap: wrap; }
+        .pam-sac-forms__row .form-item {
+          min-width: 100%; } }
+    .pam-sac-forms__row .my-custom-upload .drag-area {
+      height: 107px; }
+

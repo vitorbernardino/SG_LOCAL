@@ -1,0 +1,46 @@
+uuid: d1b43d6e-3450-45a7-aced-42c7ea87da7d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.accordion_block.field_imagem
+    - field.field.paragraph.accordion_block.field_items
+    - field.field.paragraph.accordion_block.field_largura_completa
+    - field.field.paragraph.accordion_block.field_section_id
+    - field.field.paragraph.accordion_block.field_titulo_alternativo
+    - paragraphs.paragraphs_type.accordion_block
+  module:
+    - entity_reference_revisions
+id: paragraph.accordion_block.default
+targetEntityType: paragraph
+bundle: accordion_block
+mode: default
+content:
+  field_items:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_titulo_alternativo:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_imagem: true
+  field_largura_completa: true

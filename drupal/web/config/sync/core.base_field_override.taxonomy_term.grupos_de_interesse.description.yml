@@ -1,0 +1,21 @@
+uuid: 51da2496-05dc-4e3f-9ff6-3791ded93506
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.grupos_de_interesse
+  module:
+    - text
+id: taxonomy_term.grupos_de_interesse.description
+field_name: description
+entity_type: taxonomy_term
+bundle: grupos_de_interesse
+label: Descrição
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

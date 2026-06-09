@@ -1,0 +1,21 @@
+uuid: 779bda9a-df06-45e0-902b-4b8ad5d23e0f
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_carousel_dots
+    - paragraphs.paragraphs_type.carousel_block
+id: paragraph.carousel_block.field_carousel_dots
+field_name: field_carousel_dots
+entity_type: paragraph
+bundle: carousel_block
+label: Dots
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

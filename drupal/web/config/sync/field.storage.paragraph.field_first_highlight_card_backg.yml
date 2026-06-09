@@ -1,0 +1,20 @@
+uuid: b00ff967-2667-4854-9a6e-4ed3f9a7b398
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - media
+    - paragraphs
+id: paragraph.field_first_highlight_card_backg
+field_name: field_first_highlight_card_backg
+entity_type: paragraph
+type: entity_reference
+settings:
+  target_type: media
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

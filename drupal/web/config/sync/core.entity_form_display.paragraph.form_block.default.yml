@@ -1,0 +1,42 @@
+uuid: 2c62a9a8-e88d-4659-ae23-f8b39f430eac
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.form_block.field_form
+    - field.field.paragraph.form_block.field_largura_completa
+    - field.field.paragraph.form_block.field_titulo_alternativo
+    - paragraphs.paragraphs_type.form_block
+  module:
+    - webform
+id: paragraph.form_block.default
+targetEntityType: paragraph
+bundle: form_block
+mode: default
+content:
+  field_form:
+    type: webform_entity_reference_select
+    weight: 2
+    region: content
+    settings:
+      default_data: true
+      webforms: {  }
+    third_party_settings: {  }
+  field_largura_completa:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_titulo_alternativo:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

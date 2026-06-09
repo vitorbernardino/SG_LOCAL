@@ -1,0 +1,21 @@
+uuid: 26f44738-f0fc-4838-9a69-3b2b28c146be
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_mobile_upper_space
+    - paragraphs.paragraphs_type.media_block
+id: paragraph.media_block.field_mobile_upper_space
+field_name: field_mobile_upper_space
+entity_type: paragraph
+bundle: media_block
+label: 'Mobile Upper Space'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 48px
+default_value_callback: ''
+settings: {  }
+field_type: string

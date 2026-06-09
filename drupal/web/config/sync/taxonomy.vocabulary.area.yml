@@ -1,0 +1,9 @@
+uuid: 4ae2be81-fcb3-41bd-b3ec-cef63019ed9d
+langcode: pt-br
+status: true
+dependencies: {  }
+name: Área
+vid: area
+description: null
+weight: 0
+new_revision: false

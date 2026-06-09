@@ -1,0 +1,18 @@
+uuid: 33201a15-46e0-405d-ac32-acc3c400fdc7
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - system.menu.footer-es
+id: menu_link_content.footer-es.description
+field_name: description
+entity_type: menu_link_content
+bundle: footer-es
+label: Descrição
+description: 'Exibida quando o mouse passar sobre o link de menu.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

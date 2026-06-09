@@ -1,0 +1,31 @@
+pamcomplaint.formdemo:
+  path: "/pamcomplaint"
+  defaults:
+    _form: '\Drupal\pamcomplaint\Form\PAMComplaintForm'
+    _title: "Form Demo"
+  requirements:
+    _permission: "access content"
+
+pamcomplaint.admin_settings:
+  path: /admin/config/content/pam-complaint-form
+  defaults:
+    _form: \Drupal\pamcomplaint\Form\PAMComplaintSettings
+    _title: PAM Complaint Form Settings
+  requirements:
+    _permission: administer pamcomplaint
+
+pamcomplaint.reports:
+  path: "/admin/reports/pam-complaint"
+  defaults:
+    _controller: '\Drupal\pamcomplaint\Controller\ReportController::report'
+    _title: PAM Complaint Form Subscriptions
+  requirements:
+    _permission: administer pamcomplaint
+
+pamcomplaint.excel_report:
+  path: "/pamcomplaint/report/excel"
+  defaults:
+    _controller: '\Drupal\pamcomplaint\Controller\ReportController::generateExcelReport'
+    _title: "Download PAM Complaint Report"
+  requirements:
+    _permission: "access content"

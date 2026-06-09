@@ -1,0 +1,14 @@
+<?php
+
+function pam_download_preprocess_page(&$variables) {
+    $variables['#attached']['library'][] = 'pam_download/style';
+}
+
+function pam_download_theme($existing, $type, $theme, $path) {
+    return [
+        'pam_download_form' => [
+            'render element' => 'form',
+            'template' => 'pam-download-form',
+        ]
+    ];
+}

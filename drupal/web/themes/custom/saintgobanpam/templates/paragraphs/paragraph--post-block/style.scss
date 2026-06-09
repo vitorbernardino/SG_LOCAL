@@ -1,0 +1,110 @@
+.paragraph--type--post-block {
+  .grid {
+    @media screen and (max-width: $screen-lg-min) {
+      overflow: auto !important;
+    }
+    @media screen and (min-width: $screen-lg-min) {
+      margin: 0 -1rem;
+    }
+    row-gap: 36px;
+    column-gap: 16px;
+  }
+  .item {
+    flex: 1;
+    min-width: 48%;
+    @media screen and (max-width: $screen-lg-min) {
+      width: 276px;
+      min-width: 276px;
+      box-shadow: 3px 7px 29px 0px #0000001c;
+    }
+    .inner {
+      .cover {
+        img {
+          height: 224px;
+          width: 273px;
+        }
+        @media screen and (max-width: $screen-lg-min) {
+          height: 200px;
+          width: 100%;
+          img {
+            height: 100%;
+            width: 100%;
+          }
+        }
+      }
+      > div {
+        &.flex-column {
+          gap: 16px;
+          @media screen and (max-width: $screen-lg-min) {
+            min-height: 292px;
+            background-color: white;
+            border-radius: 15px;
+            margin-top: -45px;
+          }
+          .title {
+            font-family: "Ubuntu" !important;
+            font-size: 20px;
+            font-weight: 700;
+            line-height: 28px;
+            text-align: left;
+            color: #424242;
+          }
+          .text {
+            font-family: "Roboto" !important;
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 24px;
+            text-align: left;
+            color: #424242;
+          }
+        }
+      }
+      .icon {
+        height: 24px;
+        width: 24px;
+      }
+      .thumbnail {
+        width: 100%;
+        height: 200px;
+        @media screen and (min-width: $screen-lg-min) {
+          height: 273px;
+        }
+        object-fit: cover;
+        border-radius: 10px;
+      }
+    }
+  }
+
+  .scroll-mobile {
+    padding-bottom: 32px;
+    &::-webkit-scrollbar {
+      width: 4px;
+      height: 8px;
+    }
+
+    /* Track */
+    &::-webkit-scrollbar-track {
+      border-radius: 10px;
+      background-color: #e6e7e8;
+    }
+
+    /* Handle */
+    &::-webkit-scrollbar-thumb {
+      background-color: #f26f1f;
+      border-radius: 10px;
+    }
+
+    /* Handle on hover */
+    &::-webkit-scrollbar-thumb:hover {
+      background-color: #f26f1f;
+    }
+  }
+}
+
+.page--PAM-servicos {
+  .paragraph--type--post-block {
+    background-image: url("../img/post-block-bg.png");
+    background-repeat: no-repeat;
+    background-position: top right;
+  }
+}

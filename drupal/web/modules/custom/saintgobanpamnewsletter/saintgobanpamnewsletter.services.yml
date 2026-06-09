@@ -1,0 +1,5 @@
+services:
+  saintgobanpamnewsletter.twig:
+    class: Drupal\saintgobanpamnewsletter\Utils
+    tags:
+      - { name: twig.extension }    

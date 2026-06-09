@@ -1,0 +1,19 @@
+uuid: a14ccdd4-b896-4bb4-ac42-6294a98a2698
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_header_title
+    - paragraphs.paragraphs_type.slider_hero
+id: paragraph.slider_hero.field_header_title
+field_name: field_header_title
+entity_type: paragraph
+bundle: slider_hero
+label: 'Section Title'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

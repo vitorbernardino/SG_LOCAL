@@ -1,0 +1,136 @@
+{#
+/**
+ * @file
+ * Bootstrap Barrio's theme implementation to display a node.
+ *
+ * Available variables:
+ * - node: The node entity with limited access to object properties and methods.
+     Only "getter" methods (method names starting with "get", "has", or "is")
+     and a few common methods such as "id" and "label" are available. Calling
+     other methods (such as node.delete) will result in an exception.
+ * - label: The title of the node.
+ * - content: All node items. Use {{ content }} to print them all,
+ *   or print a subset such as {{ content.field_example }}. Use
+ *   {{ content|without('field_example') }} to temporarily suppress the printing
+ *   of a given child element.
+ * - author_picture: The node author user entity, rendered using the "compact"
+ *   view mode.
+ * - metadata: Metadata for this node.
+ * - date: Themed creation date field.
+ * - author_name: Themed author name field.
+ * - url: Direct URL of the current node.
+ * - display_submitted: Whether submission information should be displayed.
+ * - attributes: HTML attributes for the containing element.
+ *   The attributes.class element may contain one or more of the following
+ *   classes:
+ *   - node: The current template type (also known as a "theming hook").
+ *   - node--type-[type]: The current node type. For example, if the node is an
+ *     "Article" it would result in "node--type-article". Note that the machine
+ *     name will often be in a short form of the human readable label.
+ *   - node--view-mode-[view_mode]: The View Mode of the node; for example, a
+ *     teaser would result in: "node--view-mode-teaser", and
+ *     full: "node--view-mode-full".
+ *   The following are controlled through the node publishing options.
+ *   - node--promoted: Appears on nodes promoted to the front page.
+ *   - node--sticky: Appears on nodes ordered above other non-sticky nodes in
+ *     teaser listings.
+ *   - node--unpublished: Appears on unpublished nodes visible only to site
+ *     admins.
+ * - title_attributes: Same as attributes, except applied to the main title
+ *   tag that appears in the template.
+ * - content_attributes: Same as attributes, except applied to the main
+ *   content tag that appears in the template.
+ * - author_attributes: Same as attributes, except applied to the author of
+ *   the node tag that appears in the template.
+ * - title_prefix: Additional output populated by modules, intended to be
+ *   displayed in front of the main title tag that appears in the template.
+ * - title_suffix: Additional output populated by modules, intended to be
+ *   displayed after the main title tag that appears in the template.
+ * - view_mode: View mode; for example, "teaser" or "full".
+ * - teaser: Flag for the teaser state. Will be true if view_mode is 'teaser'.
+ * - page: Flag for the full page state. Will be true if view_mode is 'full'.
+ * - readmore: Flag for more state. Will be true if the teaser content of the
+ *   node cannot hold the main body content.
+ * - logged_in: Flag for authenticated user status. Will be true when the
+ *   current user is a logged-in member.
+ * - is_admin: Flag for admin user status. Will be true when the current user
+ *   is an administrator.
+ *
+ * @see template_preprocess_node()
+ */
+#}
+
+<section class="node--type-article__header">
+    <div class="node--type-article__header--bg" style="background-image: url({{file_url(get_image_by_id(content.field_background[0]['#plain_text'])['uri'])}});">
+    </div>
+    <div class="container d-flex flex-column justify-content-end align-items-center">
+        {{ drupal_breadcrumb() }}
+        <div class="node--type-article__header--content">
+          <h1 class="node--type-article__header--title">
+              {{custom_title}}
+          </h1>
+          {{content.field_category}}
+          <div class="node--type-article__header--cover">
+            {{content.field_image}}
+          </div>
+          <div class="node--type-article__header--metadata">
+            <div class="node--type-article__header--metadata-item">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M13.125 5C13.125 5.8288 12.7958 6.62366 12.2097 7.20971C11.6237 7.79576 10.8288 8.125 10 8.125C9.17122 8.125 8.37636 7.79576 7.79031 7.20971C7.20426 6.62366 6.87502 5.8288 6.87502 5C6.87502 4.1712 7.20426 3.37634 7.79031 2.79029C8.37636 2.20424 9.17122 1.875 10 1.875C10.8288 1.875 11.6237 2.20424 12.2097 2.79029C12.7958 3.37634 13.125 4.1712 13.125 5ZM3.75085 16.765C3.77763 15.1253 4.4478 13.5618 5.61684 12.4117C6.78587 11.2616 8.36009 10.6171 10 10.6171C11.6399 10.6171 13.2142 11.2616 14.3832 12.4117C15.5522 13.5618 16.2224 15.1253 16.2492 16.765C14.2887 17.664 12.1568 18.1279 10 18.125C7.77002 18.125 5.65335 17.6383 3.75085 16.765Z" stroke="#E14705" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              {{authorName}}
+            </div>
+            <div class="node--type-article__header--metadata-item">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5.625 2.5V4.375M14.375 2.5V4.375M2.5 15.625V6.25C2.5 5.75272 2.69754 5.27581 3.04917 4.92417C3.40081 4.57254 3.87772 4.375 4.375 4.375H15.625C16.1223 4.375 16.5992 4.57254 16.9508 4.92417C17.3025 5.27581 17.5 5.75272 17.5 6.25V15.625M2.5 15.625C2.5 16.1223 2.69754 16.5992 3.04917 16.9508C3.40081 17.3025 3.87772 17.5 4.375 17.5H15.625C16.1223 17.5 16.5992 17.3025 16.9508 16.9508C17.3025 16.5992 17.5 16.1223 17.5 15.625M2.5 15.625V9.375C2.5 8.87772 2.69754 8.40081 3.04917 8.04917C3.40081 7.69754 3.87772 7.5 4.375 7.5H15.625C16.1223 7.5 16.5992 7.69754 16.9508 8.04917C17.3025 8.40081 17.5 8.87772 17.5 9.375V15.625M10 10.625H10.0067V10.6317H10V10.625ZM10 12.5H10.0067V12.5067H10V12.5ZM10 14.375H10.0067V14.3817H10V14.375ZM8.125 12.5H8.13167V12.5067H8.125V12.5ZM8.125 14.375H8.13167V14.3817H8.125V14.375ZM6.25 12.5H6.25667V12.5067H6.25V12.5ZM6.25 14.375H6.25667V14.3817H6.25V14.375ZM11.875 10.625H11.8817V10.6317H11.875V10.625ZM11.875 12.5H11.8817V12.5067H11.875V12.5ZM11.875 14.375H11.8817V14.3817H11.875V14.375ZM13.75 10.625H13.7567V10.6317H13.75V10.625ZM13.75 12.5H13.7567V12.5067H13.75V12.5Z" stroke="#E14705" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              {{created}}
+            </div>
+          </div>
+          {% if downloadFile %}
+            <a class="node--type-article__header--download" href="{{downloadFile}}" download>
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10.75 2.75C10.75 2.55109 10.671 2.36032 10.5303 2.21967C10.3897 2.07902 10.1989 2 10 2C9.80108 2 9.61032 2.07902 9.46967 2.21967C9.32901 2.36032 9.25 2.55109 9.25 2.75V11.364L6.295 8.235C6.22798 8.16102 6.14687 8.10116 6.05642 8.05893C5.96597 8.0167 5.868 7.99295 5.76826 7.98907C5.66851 7.9852 5.56899 8.00127 5.47554 8.03636C5.38208 8.07144 5.29657 8.12483 5.22402 8.19339C5.15147 8.26195 5.09333 8.3443 5.05302 8.43562C5.0127 8.52694 4.99103 8.62539 4.98925 8.72519C4.98748 8.825 5.00565 8.92416 5.0427 9.01685C5.07974 9.10954 5.13492 9.19391 5.205 9.265L9.455 13.765C9.52509 13.8391 9.60958 13.8982 9.70329 13.9386C9.797 13.9789 9.89796 13.9998 10 13.9998C10.102 13.9998 10.203 13.9789 10.2967 13.9386C10.3904 13.8982 10.4749 13.8391 10.545 13.765L14.795 9.265C14.9267 9.11961 14.9962 8.9284 14.9886 8.73237C14.981 8.53635 14.8968 8.35111 14.7543 8.21637C14.6117 8.08163 14.422 8.00813 14.2258 8.01161C14.0297 8.01509 13.8427 8.09529 13.705 8.235L10.75 11.364V2.75Z" />
+                <path d="M3.5 12.75C3.5 12.5511 3.42098 12.3603 3.28033 12.2197C3.13968 12.079 2.94891 12 2.75 12C2.55109 12 2.36032 12.079 2.21967 12.2197C2.07902 12.3603 2 12.5511 2 12.75V15.25C2 15.9793 2.28973 16.6788 2.80546 17.1945C3.32118 17.7103 4.02065 18 4.75 18H15.25C15.9793 18 16.6788 17.7103 17.1945 17.1945C17.7103 16.6788 18 15.9793 18 15.25V12.75C18 12.5511 17.921 12.3603 17.7803 12.2197C17.6397 12.079 17.4489 12 17.25 12C17.0511 12 16.8603 12.079 16.7197 12.2197C16.579 12.3603 16.5 12.5511 16.5 12.75V15.25C16.5 15.94 15.94 16.5 15.25 16.5H4.75C4.06 16.5 3.5 15.94 3.5 15.25V12.75Z" />
+              </svg>
+              <span class="d-none d-md-inline">
+                Baixar Artigo
+              </span>
+            </a>
+          {% endif %}
+        </div>
+    </div>
+</section>
+<section>
+  <div class="container d-flex justify-content-center">
+    {{ content.body }}
+  </div>
+</section>
+{% block content %}
+
+{{ content.field_article_gallery }}
+
+{% endblock %}
+{{ drupal_block("social_sharing_buttons_block") }}
+<section class="node--type-article__user">
+  <div class="container d-flex justify-content-center">
+    <div class="node--type-article__user--wrapper">
+      <div class="node--type-article__user--avatar">
+        {% if authorAvatar.value[0].target_id %}
+          <img loading="lazy" src="{{file_url(get_image_by_id(authorAvatar.value[0].target_id)['uri'])}}" />
+        {% endif %}
+      </div>
+      <div class="node--type-article__user--info">
+        <div class="node--type-article__user--name">
+          {{authorName}}
+        </div>
+        <div class="node--type-article__user--occupation">
+          {{authorOccupation}}
+        </div>
+        <div class="node--type-article__user--about">
+          {{authorInfo}}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

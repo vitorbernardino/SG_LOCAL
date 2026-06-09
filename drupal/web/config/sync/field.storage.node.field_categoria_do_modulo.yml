@@ -1,0 +1,20 @@
+uuid: 8f36e1bb-0a58-42f6-8c2d-60ae5b0a6d6e
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+id: node.field_categoria_do_modulo
+field_name: field_categoria_do_modulo
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

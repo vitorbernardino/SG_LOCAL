@@ -1,0 +1,151 @@
+{#
+/**
+ * @file
+ * Default theme implementation to display a paragraph.
+ *
+ * Available variables:
+ * - paragraph: Full paragraph entity.
+ *   Only method names starting with "get", "has", or "is" and a few common
+ *   methods such as "id", "label", and "bundle" are available. For example:
+ *   - paragraph.getCreatedTime() will return the paragraph creation timestamp.
+ *   - paragraph.id(): The paragraph ID.
+ *   - paragraph.bundle(): The type of the paragraph, for example, "image" or "text".
+ *   - paragraph.getOwnerId(): The user ID of the paragraph author.
+ *   See Drupal\paragraphs\Entity\Paragraph for a full list of public properties
+ *   and methods for the paragraph object.
+ * - content: All paragraph items. Use {{ content }} to print them all,
+ *   or print a subset such as {{ content.field_example }}. Use
+ *   {{ content|without('field_example') }} to temporarily suppress the printing
+ *   of a given child element.
+ * - attributes: HTML attributes for the containing element.
+ *   The attributes.class element may contain one or more of the following
+ *   classes:
+ *   - paragraphs: The current template type (also known as a "theming hook").
+ *   - paragraphs--type-[type]: The current paragraphs type. For example, if the paragraph is an
+ *     "Image" it would result in "paragraphs--type--image". Note that the machine
+ *     name will often be in a short form of the human readable label.
+ *   - paragraphs--view-mode--[view_mode]: The View Mode of the paragraph; for example, a
+ *     preview would result in: "paragraphs--view-mode--preview", and
+ *     default: "paragraphs--view-mode--default".
+ * - view_mode: View mode; for example, "preview" or "full".
+ * - logged_in: Flag for authenticated user status. Will be true when the
+ *   current user is a logged-in member.
+ * - is_admin: Flag for admin user status. Will be true when the current user
+ *   is an administrator.
+ *
+ * @see template_preprocess_paragraph()
+ *
+ * @ingroup themeable
+ */
+#}
+{{ attach_library('saintgobanpam/node-pam-academia') }}
+{%
+  set classes = [
+    paragraph.bundle|clean_class,
+    "block-" ~ paragraph.uuid.value,
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+    not paragraph.isPublished() ? 'paragraph--unpublished'
+  ]
+%}
+{% block paragraph %}
+    <style>
+		.container-padding-{{paragraph.uuid.value}} {
+			padding-top: {{paragraph.field_mobile_upper_space.value ? paragraph.field_mobile_upper_space.value : '48px'}} !important;
+			padding-bottom: {{paragraph.field_mobile_bottom_space.value ? paragraph.field_mobile_bottom_space.value : '56px'}} !important;
+		}
+
+		@media (min-width: 768px) {
+			.container-padding-{{paragraph.uuid.value}} {
+				padding-top: {{paragraph.field_upper_space.value ? paragraph.field_upper_space.value : '90px'}} !important;
+				padding-bottom: {{paragraph.field_bottom_space.value ? paragraph.field_bottom_space.value : '90px'}} !important;
+			}
+		}
+  	</style>
+    {%
+      set events = [{'day': paragraph.field_pam_module_start_date.value | date('d'),'month': paragraph.field_pam_module_start_date.value | date('m') ,'year': paragraph.field_pam_module_start_date.value | date('Y')}]
+    %}
+    <section {{attributes.addClass(classes)}}
+      {% if paragraph.field_section_id.value %}
+        id="{{paragraph.field_section_id.value}}"
+      {% endif %}
+    >
+        <div class="container container-padding-{{paragraph.uuid.value}}" >
+            <h1 class="paragraph--type--pam-module-detail__title">Inscrições abertas</h1>
+            <div class="paragraph--type--pam-module-detail__row">
+                <div class="paragraph--type--pam-module-detail__column mobile-order-two">
+                    <h2 class="paragraph--type--pam-module-detail__subtitle">{{paragraph.field_pam_module_detail_title.value}}</h2>
+                    <div style="display: none" id="eventsData" data-events="{{events | json_encode()}}"></div>
+                    <span id="calendar-caller" class="paragraph--type--pam-module-detail__dates">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6.75 3V5.25M17.25 3V5.25M3 18.75V7.5C3 6.90326 3.23705 6.33097 3.65901 5.90901C4.08097 5.48705 4.65326 5.25 5.25 5.25H18.75C19.3467 5.25 19.919 5.48705 20.341 5.90901C20.7629 6.33097 21 6.90326 21 7.5V18.75M3 18.75C3 19.3467 3.23705 19.919 3.65901 20.341C4.08097 20.7629 4.65326 21 5.25 21H18.75C19.3467 21 19.919 20.7629 20.341 20.341C20.7629 19.919 21 19.3467 21 18.75M3 18.75V11.25C3 10.6533 3.23705 10.081 3.65901 9.65901C4.08097 9.23705 4.65326 9 5.25 9H18.75C19.3467 9 19.919 9.23705 20.341 9.65901C20.7629 10.081 21 10.6533 21 11.25V18.75M12 12.75H12.008V12.758H12V12.75ZM12 15H12.008V15.008H12V15ZM12 17.25H12.008V17.258H12V17.25ZM9.75 15H9.758V15.008H9.75V15ZM9.75 17.25H9.758V17.258H9.75V17.25ZM7.5 15H7.508V15.008H7.5V15ZM7.5 17.25H7.508V17.258H7.5V17.25ZM14.25 12.75H14.258V12.758H14.25V12.75ZM14.25 15H14.258V15.008H14.25V15ZM14.25 17.25H14.258V17.258H14.25V17.25ZM16.5 12.75H16.508V12.758H16.5V12.75ZM16.5 15H16.508V15.008H16.5V15Z" stroke="#E14705" stroke-width="1.84343" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <time>
+                            {{paragraph.field_pam_module_start_date.value | date('d/m/Y')}}
+                        </time>
+                    </span>
+                    <span class="paragraph--type--pam-module-detail__dates">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 6V12H16.5M21 12C21 13.1819 20.7672 14.3522 20.3149 15.4441C19.8626 16.5361 19.1997 17.5282 18.364 18.364C17.5282 19.1997 16.5361 19.8626 15.4441 20.3149C14.3522 20.7672 13.1819 21 12 21C10.8181 21 9.64778 20.7672 8.55585 20.3149C7.46392 19.8626 6.47177 19.1997 5.63604 18.364C4.80031 17.5282 4.13738 16.5361 3.68508 15.4441C3.23279 14.3522 3 13.1819 3 12C3 9.61305 3.94821 7.32387 5.63604 5.63604C7.32387 3.94821 9.61305 3 12 3C14.3869 3 16.6761 3.94821 18.364 5.63604C20.0518 7.32387 21 9.61305 21 12Z" stroke="#E14705" stroke-width="1.84343" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <time>
+                            {{paragraph.field_pam_module_start_time.value | date('H:i:s')}}
+                        </time>
+                    </span>
+                    <p class="paragraph--type--pam-module-detail__text">
+                        {{paragraph.field_pam_module_detail_descript.value}}
+                    </p>
+                    {% if paragraph.field_pam_module_detail_speaker.value %}
+                      <h3 class="paragraph--type--pam-module-detail__speaker-title">Palestrante</h3>
+                      <p class="paragraph--type--pam-module-detail__speaker-name">
+                          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path d="M15.75 6C15.75 6.99456 15.3549 7.94839 14.6516 8.65165C13.9484 9.35491 12.9945 9.75 12 9.75C11.0054 9.75 10.0516 9.35491 9.34833 8.65165C8.64506 7.94839 8.24998 6.99456 8.24998 6C8.24998 5.00544 8.64506 4.05161 9.34833 3.34835C10.0516 2.64509 11.0054 2.25 12 2.25C12.9945 2.25 13.9484 2.64509 14.6516 3.34835C15.3549 4.05161 15.75 5.00544 15.75 6ZM4.50098 20.118C4.53311 18.1504 5.33731 16.2742 6.74015 14.894C8.14299 13.5139 10.0321 12.7405 12 12.7405C13.9679 12.7405 15.857 13.5139 17.2598 14.894C18.6626 16.2742 19.4668 18.1504 19.499 20.118C17.1464 21.1968 14.5881 21.7535 12 21.75C9.32398 21.75 6.78398 21.166 4.50098 20.118Z" stroke="#E14705" stroke-width="1.84343" stroke-linecap="round" stroke-linejoin="round"/>
+                          </svg>
+                          {{paragraph.field_pam_module_detail_speaker.value}}
+                      </p>
+                      <p class="paragraph--type--pam-module-detail__text">
+                          {{paragraph.field_pam_module_speaker_resume.value}}
+                      </p>
+                    {% endif %}
+                </div>
+                <div class="paragraph--type--pam-module-detail__column mobile-order-one">
+                    <div id="calendar-mask" class="m-calendar__mask"></div>
+                    <div id="calendar-body" class="m-calendar">
+                        <div class="m-calendar__header">
+                            <div id="month" class="m-calendar__header--month"></div>
+                            <div class="m-calendar__header--navs">
+                                <div id="prev" class="m-calendar__header--prev">
+                                    <svg width="7" height="12" viewBox="0 0 7 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M1.03229 6.31672C0.948018 6.23235 0.900684 6.11798 0.900684 5.99872C0.900684 5.87947 0.948018 5.7651 1.03229 5.68073L5.53229 1.18072C5.61759 1.10124 5.73042 1.05796 5.847 1.06002C5.96358 1.06208 6.07481 1.1093 6.15726 1.19175C6.23971 1.2742 6.28694 1.38543 6.28899 1.50201C6.29105 1.61859 6.24778 1.73142 6.16829 1.81673L1.98629 5.99873L6.16829 10.1807C6.24778 10.266 6.29105 10.3789 6.28899 10.4954C6.28694 10.612 6.23971 10.7233 6.15726 10.8057C6.07481 10.8881 5.96358 10.9354 5.847 10.9374C5.73042 10.9395 5.61759 10.8962 5.53229 10.8167L1.03229 6.31672Z"  stroke-width="0.6"/>
+                                    </svg>
+                                </div>
+                                <div id="next" class="m-calendar__header--next">
+                                    <svg width="6" height="12" viewBox="0 0 6 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M5.56781 5.68327C5.65208 5.76765 5.69941 5.88202 5.69941 6.00127C5.69941 6.12053 5.65208 6.2349 5.56781 6.31927L1.06781 10.8193C0.982505 10.8988 0.869678 10.942 0.753097 10.94C0.636516 10.9379 0.525285 10.8907 0.442837 10.8082C0.360389 10.7258 0.313162 10.6146 0.311105 10.498C0.309048 10.3814 0.352322 10.2686 0.43181 10.1833L4.61381 6.00127L0.43181 1.81928C0.352322 1.73397 0.309048 1.62114 0.311105 1.50456C0.313162 1.38798 0.360389 1.27675 0.442837 1.1943C0.525285 1.11185 0.636516 1.06463 0.753097 1.06257C0.869678 1.06051 0.982505 1.10379 1.06781 1.18328L5.56781 5.68327Z" stroke-width="0.6"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <table id="calendar" class="table"></table>
+                    </div>
+                </div>
+            </div>
+            <h3 class="pam-module__schedule--subtitle">Conteúdo</h3>
+            <div class="paragraph--type--pam-module-detail__content">
+                {{paragraph.field_pam_module_detail_content.value | raw}}
+            </div>
+            {% if paragraph.field_cta.value %}
+              <div class="paragraph--type--pam-module-detail__cta">
+                  {% for cta in paragraph.field_cta.value %}
+                      <a href="{{handle_cta_uri(cta.uri)}}"  class="paragraph--type--pam-module-detail__subscribe" target="_blank">{{cta.title}}</a>
+                  {% endfor %}
+              </div>
+            {% else %}
+              <div class="paragraph--type--pam-module-detail__cta">
+                  <a href="#" id="open-subscribe-form" class="paragraph--type--pam-module-detail__subscribe">Inscrever-se</a>
+              </div>
+            {% endif %}
+        </div>
+    </section>
+{% endblock paragraph %}

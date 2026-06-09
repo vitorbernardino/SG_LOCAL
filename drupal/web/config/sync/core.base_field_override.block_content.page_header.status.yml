@@ -1,0 +1,22 @@
+uuid: f1cf8731-bb64-485b-a321-db6e943ee17a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - block_content.type.page_header
+id: block_content.page_header.status
+field_name: status
+entity_type: block_content
+bundle: page_header
+label: Publicado
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

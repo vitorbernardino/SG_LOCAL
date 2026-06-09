@@ -1,0 +1,28 @@
+uuid: 38fce667-cbbe-4bde-8bf2-04de18b0acb9
+langcode: pt-br
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:308260af-1086-4716-9532-a4a71f5a1dd6'
+  module:
+    - block_content
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_downloadsections
+theme: saintgobanpam
+region: content
+weight: -1
+provider: null
+plugin: 'block_content:308260af-1086-4716-9532-a4a71f5a1dd6'
+settings:
+  id: 'block_content:308260af-1086-4716-9532-a4a71f5a1dd6'
+  label: 'Download Sections'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /downloads

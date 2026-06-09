@@ -1,0 +1,9 @@
+uuid: 9994f6f4-8e22-40fc-b1c5-5566bd8de361
+langcode: pt-br
+status: true
+dependencies: {  }
+name: Nível
+vid: nivel
+description: null
+weight: 0
+new_revision: false

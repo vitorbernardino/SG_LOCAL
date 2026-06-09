@@ -1,0 +1,89 @@
+.gallery {
+    [class*="container"] {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+    &.carousel {
+        .slick-list {
+            .slick-track {
+                display: flex;
+                align-items: stretch;
+                .slick-slide {
+                    height: auto;
+                    padding: 48px 24px 0;
+                    @media screen and (min-width: $screen-md-min) {
+                        padding: 48px 48px 0;
+                    }
+                    position: relative;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    flex-flow: column wrap;
+                    opacity: .5;
+                    transition: 250ms ease-in-out all;
+                    > div {
+                        width: 100%;
+                        position: relative;
+                        @extend .image-square;
+                        &::after {
+                            margin: -45px -45px 0 0;
+                            right: 0;
+                            left: initial;
+                        }                        
+                    }
+                    .field--node--field-galeria {
+                        height: inherit;
+                        position: relative;
+                        .img {
+                            position: relative;
+                            border-radius: 10px;
+                            transition: 250ms ease-in-out all;
+                            overflow: hidden;
+                            height: 0;
+                            padding: 0 0 56%;
+                            img {
+                                position: absolute;
+                                top: 0;
+                                left: 0;
+                                width: 100%;
+                                height: 100%;
+                                object-fit: cover;
+                            }
+                        }
+                    }
+                    &.slick-current,
+                    &.slick-active {
+                        opacity: 1;
+
+                        &.slick-center {
+                            > div {
+                                @media screen and (min-width: $screen-lg-min) {
+                                    padding-bottom: 130px;
+                                    &::after {
+                                        height: calc( 100% - 130px);
+                                    }                                     
+                                }
+                                .field--node--field-galeria {
+                                    .img {
+                                        padding: 0 0 67%;
+                                    }
+                                    .caption {
+                                        @media screen and (min-width: $screen-lg-min) {
+                                            display: block !important;
+                                        }
+                                        margin-top: 19px;
+                                        @include toRem(font-size, 16);
+                                        position: absolute;
+                                        bottom: initial;
+                                        top: 100%;
+                                        left: 0;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

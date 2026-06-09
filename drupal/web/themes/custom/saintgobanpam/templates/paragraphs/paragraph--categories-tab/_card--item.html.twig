@@ -1,0 +1,20 @@
+<article class="paragraph--type--categories-tab__category-card">
+    <div class="paragraph--type--categories-tab__cover">
+        <img loading="lazy" width="238px" height="180px" src="{{ item.images[0] ? item.images[0].file_url : "https://placehold.co/600x400?text=Sem+Imagem" }}" />
+    </div>
+    {% if item.product_families[0] %}
+      <h2 class="paragraph--type--categories-tab__affiliation">
+          {{item.product_families[0].name|replace({'_' : ' '})}}
+      </h2>
+    {% endif %}
+    <a href="/produto/item/{{item.id}}/{{item.name}}" class="paragraph--type--categories-tab__name">
+        {{item.display_name}}
+    </a>
+    <div class="paragraph--type--categories-tab__utilities">
+      {% for segments in item.product_segments %}
+        <div class="paragraph--type--categories-tab__utilities--item">
+            {{ include("@saintgobanpam/templates/paragraphs/paragraph--categories-tab/_card--icons.html.twig", { 'icon': segments.id }) }}
+        </div>
+      {% endfor %}
+    </div>
+</article>

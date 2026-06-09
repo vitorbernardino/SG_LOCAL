@@ -1,0 +1,13 @@
+uuid: e75fd4f0-3d02-43b3-ae4c-d76deaf4f3c8
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - webform
+_core:
+  default_config_hash: TBnl4vapW7sy5bRi7TcF-ueJnvz7aZNLif95ifvhfTQ
+id: webform_submission_delete_action
+label: 'Apagar submissão'
+type: webform_submission
+plugin: webform_submission_delete_action
+configuration: {  }

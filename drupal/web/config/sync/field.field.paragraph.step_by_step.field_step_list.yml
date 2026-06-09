@@ -1,0 +1,106 @@
+uuid: e0969b5f-395c-4e4e-869c-535419580f97
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_step_list
+    - paragraphs.paragraphs_type.step_by_step
+    - paragraphs.paragraphs_type.step_item
+  module:
+    - entity_reference_revisions
+id: paragraph.step_by_step.field_step_list
+field_name: field_step_list
+entity_type: paragraph
+bundle: step_by_step
+label: 'Step List'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      step_item: step_item
+    negate: 0
+    target_bundles_drag_drop:
+      accordion_block:
+        weight: 27
+        enabled: false
+      accordion_item:
+        weight: 28
+        enabled: false
+      basic_block:
+        weight: 29
+        enabled: false
+      cards_block:
+        weight: 30
+        enabled: false
+      cards_item:
+        weight: 31
+        enabled: false
+      carousel_block:
+        weight: 32
+        enabled: false
+      categories_tab:
+        weight: 33
+        enabled: false
+      centered_galery:
+        weight: 34
+        enabled: false
+      comparison_tables_section:
+        weight: 35
+        enabled: false
+      form_block:
+        weight: 36
+        enabled: false
+      highlights_block:
+        weight: 37
+        enabled: false
+      media_block:
+        weight: 38
+        enabled: false
+      overflowing_section:
+        weight: 39
+        enabled: false
+      page_header:
+        weight: 40
+        enabled: false
+      post_block:
+        weight: 41
+        enabled: false
+      repeater_block:
+        weight: 42
+        enabled: false
+      simple_info_section:
+        weight: 43
+        enabled: false
+      single_card_panel_block:
+        weight: 44
+        enabled: false
+      step_by_step:
+        weight: 45
+        enabled: false
+      step_item:
+        weight: 46
+        enabled: true
+      suspended_card:
+        weight: 47
+        enabled: false
+      tabbed_section:
+        weight: 48
+        enabled: false
+      tabbed_section_item:
+        weight: 49
+        enabled: false
+      testimonials:
+        weight: 50
+        enabled: false
+      tiles_section:
+        weight: 51
+        enabled: false
+      view_block:
+        weight: 52
+        enabled: false
+field_type: entity_reference_revisions

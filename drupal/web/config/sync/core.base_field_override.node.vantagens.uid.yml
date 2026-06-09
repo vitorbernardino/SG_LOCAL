@@ -1,0 +1,20 @@
+uuid: fea856c5-a914-4109-bf7b-ff6e3c1f787c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.vantagens
+id: node.vantagens.uid
+field_name: uid
+entity_type: node
+bundle: vantagens
+label: 'Escrito por'
+description: 'O nome de usuário do autor do conteúdo.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: 'Drupal\node\Entity\Node::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

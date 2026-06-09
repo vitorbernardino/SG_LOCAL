@@ -1,0 +1,18 @@
+uuid: 5e4fe905-8b1d-4b74-9c84-b3dc3c2c6b4b
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - block_content.type.page_header
+id: block_content.page_header.changed
+field_name: changed
+entity_type: block_content
+bundle: page_header
+label: Alterado
+description: 'The time that the content block was last edited.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

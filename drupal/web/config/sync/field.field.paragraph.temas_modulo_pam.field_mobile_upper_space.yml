@@ -1,0 +1,21 @@
+uuid: 4d8d1bfb-1672-4488-b17f-e11e46d51783
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_mobile_upper_space
+    - paragraphs.paragraphs_type.temas_modulo_pam
+id: paragraph.temas_modulo_pam.field_mobile_upper_space
+field_name: field_mobile_upper_space
+entity_type: paragraph
+bundle: temas_modulo_pam
+label: 'Mobile Upper Space'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 48px
+default_value_callback: ''
+settings: {  }
+field_type: string

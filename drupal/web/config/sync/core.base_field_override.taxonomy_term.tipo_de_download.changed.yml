@@ -1,0 +1,18 @@
+uuid: 5e0f23f7-2767-4899-a981-171b97a221b5
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.tipo_de_download
+id: taxonomy_term.tipo_de_download.changed
+field_name: changed
+entity_type: taxonomy_term
+bundle: tipo_de_download
+label: Alterado
+description: 'O horário em que o termo foi editado pela última vez.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

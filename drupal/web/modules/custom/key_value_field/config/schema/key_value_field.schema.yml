@@ -1,0 +1,12 @@
+
+# Default value.
+field.value.key_value_field:
+  type: mapping
+  label: Default value
+  mapping:
+    first_value:
+      type: string
+      label: First Value
+    second_value:
+      type: string
+      label: Second Value

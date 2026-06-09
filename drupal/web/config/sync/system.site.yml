@@ -1,0 +1,15 @@
+_core:
+  default_config_hash: VDJxTZtQR21qB4lvOq8zszJZLvLKrSPQpdn2E3T71Ww
+langcode: pt-br
+uuid: ce3f77ea-5c9d-40b7-b5b1-4fc282145ae4
+name: 'PAM Saint-Gobain Brasil'
+mail: gabriel.oliveira@madeinweb.app
+slogan: 'Antiga Cia. Metalúrgica Barbará, hoje Saint-Gobain Canalização, fabrica tubos, conexões, válvulas e tampões de ferro fundido dúctil com a marca mundial PAM.'
+page:
+  403: ''
+  404: ''
+  front: /node/530
+admin_compact_mode: false
+weight_select_max: 100
+default_langcode: pt-br
+mail_notification: null

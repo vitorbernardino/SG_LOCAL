@@ -1,0 +1,29 @@
+uuid: 45bb71e1-005e-404d-9382-ed8f33ddb9bf
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.suspended_card.field_card_image
+    - field.field.paragraph.suspended_card.field_section_id
+    - paragraphs.paragraphs_type.suspended_card
+id: paragraph.suspended_card.default
+targetEntityType: paragraph
+bundle: suspended_card
+mode: default
+content:
+  field_card_image:
+    type: entity_reference_entity_id
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 22
+    region: content
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

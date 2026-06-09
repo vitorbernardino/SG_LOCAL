@@ -1,0 +1,9 @@
+pimvirtualpage:
+  dependencies:
+    - core/jquery
+    - core/drupal
+  js:
+    assets/js/scripts.js: { attributes: { type: module } }
+  css:
+    theme:
+      assets/css/main.css: {}

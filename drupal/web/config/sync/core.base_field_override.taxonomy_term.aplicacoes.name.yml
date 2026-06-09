@@ -1,0 +1,18 @@
+uuid: 5b48ce07-039d-45ea-a1ca-ea704d63bfaa
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.aplicacoes
+id: taxonomy_term.aplicacoes.name
+field_name: name
+entity_type: taxonomy_term
+bundle: aplicacoes
+label: Nome
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

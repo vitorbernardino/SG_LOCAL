@@ -1,0 +1,19 @@
+uuid: fe11f955-77dd-4b45-8876-cd532e4f0bbf
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_resumo
+field_name: field_resumo
+entity_type: paragraph
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

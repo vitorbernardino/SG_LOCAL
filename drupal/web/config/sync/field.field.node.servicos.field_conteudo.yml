@@ -1,0 +1,186 @@
+uuid: 2b0b0e1c-c8ad-4096-907e-66d509b16b73
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_conteudo
+    - node.type.servicos
+    - paragraphs.paragraphs_type.accordion_block
+    - paragraphs.paragraphs_type.basic_block
+    - paragraphs.paragraphs_type.cards_block
+    - paragraphs.paragraphs_type.carousel_block
+    - paragraphs.paragraphs_type.categories_tab
+    - paragraphs.paragraphs_type.centered_galery
+    - paragraphs.paragraphs_type.comparison_tables_section
+    - paragraphs.paragraphs_type.form_block
+    - paragraphs.paragraphs_type.header_with_slider
+    - paragraphs.paragraphs_type.highlights_block
+    - paragraphs.paragraphs_type.media_block
+    - paragraphs.paragraphs_type.overflowing_section
+    - paragraphs.paragraphs_type.page_header
+    - paragraphs.paragraphs_type.pam_module_detail
+    - paragraphs.paragraphs_type.post_block
+    - paragraphs.paragraphs_type.products_showcase
+    - paragraphs.paragraphs_type.repeater_block
+    - paragraphs.paragraphs_type.showcase
+    - paragraphs.paragraphs_type.simple_info_section
+    - paragraphs.paragraphs_type.single_card_panel_block
+    - paragraphs.paragraphs_type.step_by_step
+    - paragraphs.paragraphs_type.suspended_banner
+    - paragraphs.paragraphs_type.suspended_card
+    - paragraphs.paragraphs_type.tabbed_section
+    - paragraphs.paragraphs_type.temas_modulo_pam
+    - paragraphs.paragraphs_type.testimonials
+    - paragraphs.paragraphs_type.tiles_section
+    - paragraphs.paragraphs_type.video_carousel
+    - paragraphs.paragraphs_type.view_block
+  module:
+    - entity_reference_revisions
+id: node.servicos.field_conteudo
+field_name: field_conteudo
+entity_type: node
+bundle: servicos
+label: Conteúdo
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      carousel_block: carousel_block
+      cards_block: cards_block
+      media_block: media_block
+      basic_block: basic_block
+      page_header: page_header
+      post_block: post_block
+      single_card_panel_block: single_card_panel_block
+      highlights_block: highlights_block
+      view_block: view_block
+      suspended_card: suspended_card
+      tiles_section: tiles_section
+      comparison_tables_section: comparison_tables_section
+      accordion_block: accordion_block
+      repeater_block: repeater_block
+      testimonials: testimonials
+      form_block: form_block
+      overflowing_section: overflowing_section
+      categories_tab: categories_tab
+      centered_galery: centered_galery
+      tabbed_section: tabbed_section
+      simple_info_section: simple_info_section
+      header_with_slider: header_with_slider
+      showcase: showcase
+      step_by_step: step_by_step
+      suspended_banner: suspended_banner
+      pam_module_detail: pam_module_detail
+      products_showcase: products_showcase
+      temas_modulo_pam: temas_modulo_pam
+      video_carousel: video_carousel
+    negate: 0
+    target_bundles_drag_drop:
+      accordion_block:
+        weight: 15
+        enabled: true
+      accordion_item:
+        weight: 16
+        enabled: false
+      basic_block:
+        weight: -25
+        enabled: true
+      cards_block:
+        weight: -28
+        enabled: true
+      cards_item:
+        weight: -27
+        enabled: false
+      carousel_block:
+        weight: -29
+        enabled: true
+      categories_tab:
+        weight: 28
+        enabled: true
+      centered_galery:
+        weight: 30
+        enabled: true
+      comparison_tables_section:
+        weight: -16
+        enabled: true
+      form_block:
+        weight: 22
+        enabled: true
+      header_with_slider:
+        weight: 42
+        enabled: true
+      highlights_block:
+        weight: -21
+        enabled: true
+      media_block:
+        weight: -26
+        enabled: true
+      overflowing_section:
+        weight: 24
+        enabled: true
+      page_header:
+        weight: -24
+        enabled: true
+      pam_module_detail:
+        weight: 49
+        enabled: true
+      post_block:
+        weight: -23
+        enabled: true
+      products_showcase:
+        weight: 49
+        enabled: true
+      repeater_block:
+        weight: 19
+        enabled: true
+      showcase:
+        weight: 45
+        enabled: true
+      simple_info_section:
+        weight: 41
+        enabled: true
+      single_card_panel_block:
+        weight: -22
+        enabled: true
+      step_by_step:
+        weight: 45
+        enabled: true
+      step_item:
+        weight: 46
+        enabled: false
+      suspended_banner:
+        weight: 48
+        enabled: true
+      suspended_card:
+        weight: -19
+        enabled: true
+      tabbed_section:
+        weight: 31
+        enabled: true
+      tabbed_section_item:
+        weight: 45
+        enabled: false
+      temas_modulo_pam:
+        weight: 56
+        enabled: true
+      temas_modulo_pam_item:
+        weight: 57
+        enabled: false
+      testimonials:
+        weight: 19
+        enabled: true
+      tiles_section:
+        weight: -17
+        enabled: true
+      video_carousel:
+        weight: 67
+        enabled: true
+      view_block:
+        weight: -20
+        enabled: true
+field_type: entity_reference_revisions

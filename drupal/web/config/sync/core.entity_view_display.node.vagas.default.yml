@@ -1,0 +1,44 @@
+uuid: aad4298b-f08e-45aa-8c3d-92d6fa133718
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.node.vagas.field_area
+    - field.field.node.vagas.field_cidade
+    - field.field.node.vagas.field_conteudo
+    - field.field.node.vagas.field_contrato
+    - field.field.node.vagas.field_estado
+    - field.field.node.vagas.field_nivel
+    - field.field.node.vagas.field_pais
+    - field.field.node.vagas.field_restricoes
+    - field.field.node.vagas.field_subtitulo
+    - node.type.vagas
+  module:
+    - entity_reference_revisions
+    - user
+id: node.vagas.default
+targetEntityType: node
+bundle: vagas
+mode: default
+content:
+  field_conteudo:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_area: true
+  field_cidade: true
+  field_contrato: true
+  field_estado: true
+  field_nivel: true
+  field_pais: true
+  field_restricoes: true
+  field_subtitulo: true
+  langcode: true
+  links: true
+  sharing_buttons: true

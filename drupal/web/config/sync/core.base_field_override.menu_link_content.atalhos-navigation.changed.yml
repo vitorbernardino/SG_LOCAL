@@ -1,0 +1,18 @@
+uuid: 9dd7a574-f171-4c6d-8340-1a15857168de
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - system.menu.atalhos-navigation
+id: menu_link_content.atalhos-navigation.changed
+field_name: changed
+entity_type: menu_link_content
+bundle: atalhos-navigation
+label: Alterado
+description: 'O horário em que o link de menu foi editado pela última vez.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

@@ -1,0 +1,22 @@
+uuid: e7b043a4-94ae-4c09-b106-dabbabf6dcdf
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.cases
+id: node.cases.sticky
+field_name: sticky
+entity_type: node
+bundle: cases
+label: 'Destacado no topo da página'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

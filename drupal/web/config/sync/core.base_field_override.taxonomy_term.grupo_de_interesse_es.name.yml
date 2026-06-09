@@ -1,0 +1,18 @@
+uuid: cef3d9cf-0634-446d-8a0f-6d8573d7d836
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.grupo_de_interesse_es
+id: taxonomy_term.grupo_de_interesse_es.name
+field_name: name
+entity_type: taxonomy_term
+bundle: grupo_de_interesse_es
+label: Nome
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

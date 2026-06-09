@@ -1,0 +1,10 @@
+uuid: 2a03fbe4-a900-4f55-833a-d3241f8b29f1
+langcode: pt-br
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: zglzjmYxi0G0ag9MZ02y0LSJOdpWRwJxyP_OvFojFyo
+id: basic
+label: 'Bloco básico'
+revision: false
+description: ''

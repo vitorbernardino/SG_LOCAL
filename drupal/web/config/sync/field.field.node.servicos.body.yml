@@ -1,0 +1,24 @@
+uuid: a65e28d4-86e6-4dd4-99c0-d3834ff2de9c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.servicos
+  module:
+    - text
+id: node.servicos.body
+field_name: body
+entity_type: node
+bundle: servicos
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

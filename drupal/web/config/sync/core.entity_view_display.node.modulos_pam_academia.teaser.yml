@@ -1,0 +1,64 @@
+uuid: 8f6a788a-d37c-464a-9154-afab157f60ad
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.modulos_pam_academia.body
+    - field.field.node.modulos_pam_academia.field_categoria_do_modulo
+    - field.field.node.modulos_pam_academia.field_conteudo_do_modulo
+    - field.field.node.modulos_pam_academia.field_data_de_inicio
+    - field.field.node.modulos_pam_academia.field_data_de_termino
+    - field.field.node.modulos_pam_academia.field_destaque
+    - field.field.node.modulos_pam_academia.field_hora_do_inicio
+    - field.field.node.modulos_pam_academia.field_hora_do_termino
+    - field.field.node.modulos_pam_academia.field_mais_modulos
+    - field.field.node.modulos_pam_academia.field_modalidade
+    - field.field.node.modulos_pam_academia.field_nome_do_palestrante
+    - field.field.node.modulos_pam_academia.field_o_que_inclui
+    - field.field.node.modulos_pam_academia.field_sobre_o_palestrante
+    - field.field.node.modulos_pam_academia.field_status
+    - field.field.node.modulos_pam_academia.field_subscribe_link
+    - node.type.modulos_pam_academia
+  module:
+    - text
+    - user
+id: node.modulos_pam_academia.teaser
+targetEntityType: node
+bundle: modulos_pam_academia
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+  sharing_buttons:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_categoria_do_modulo: true
+  field_conteudo_do_modulo: true
+  field_data_de_inicio: true
+  field_data_de_termino: true
+  field_destaque: true
+  field_hora_do_inicio: true
+  field_hora_do_termino: true
+  field_mais_modulos: true
+  field_modalidade: true
+  field_nome_do_palestrante: true
+  field_o_que_inclui: true
+  field_sobre_o_palestrante: true
+  field_status: true
+  field_subscribe_link: true
+  langcode: true

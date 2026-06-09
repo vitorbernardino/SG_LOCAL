@@ -1,0 +1,56 @@
+.pager {
+    @include toRem(font-size, 16);
+    color: color(gray, dark);
+    @media screen and (min-width: $screen-md-min) {
+        margin-top: 56px;
+    }
+    .container {
+        @media screen and (min-width: $screen-md-min) {
+            border-top: 1px color(black, light) solid;
+            padding-top: 18px;
+            padding-bottom: 18px;
+        }
+    }
+    &__items {
+        gap: 12px;
+        @media screen and (max-width: $screen-md-min) {
+            margin-top: 12px;
+            border-top: 1px color(black, light) solid;
+            border-bottom: 1px color(black, light) solid;
+            padding-top: 10px;
+            padding-bottom: 10px;
+        }
+        .pager__item {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            &:not([class*="pager__item--"]) {
+                a {
+                    padding: 3px 12px;
+                    border-radius: 8px;
+                    text-align: center;
+                    color: inherit;
+                    &[aria-current] {
+                        color: white;
+                        background-color: color(primary, base);
+                    }
+                }
+            }
+            &[class*="pager__item--"] {
+                a {
+                    color: color(primary, base);
+                }
+                &[class*="previous"] {
+                    a {
+                        color: color(gray, light);
+                    }
+                    svg {
+                        path {
+                            fill: color(gray, light)
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

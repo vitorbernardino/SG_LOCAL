@@ -1,0 +1,30 @@
+<?php
+
+/**
+ * @file
+ * Provides functionality to add frontpage per language.
+ */
+
+use Drupal\Core\Form\FormStateInterface;
+use Drupal\Core\Routing\RouteMatchInterface;
+
+/**
+ * Implements hook_help().
+ */
+function frontpage_per_lang_help($route_name, RouteMatchInterface $route_match) {
+  switch ($route_name) {
+    case 'help.page.frontpage_per_lang':
+      $output = '';
+      $output .= '<h3>' . t('About') . '</h3>';
+      $output .= '<p>' . t('The Frontpage Per Language module allows you to configure the front page per language in Multilingual sites. This module requires Language module. For more information, see the <a href=":doc_url">online documentation for the Language module</a>.', [':doc_url' => 'https://www.drupal.org/documentation/modules/language']) . '</p>';
+      return $output;
+  }
+}
+
+/**
+ * Implements hook_form_FORM_ID_alter() for system_site_information_settings_form().
+ */
+function frontpage_per_lang_form_system_site_information_settings_alter(&$form, FormStateInterface $form_state) {
+  $language_front_page = \Drupal::service('frontpage_per_lang.language_front_page');
+  $language_front_page->addLanguageFrontPageElement($form, $form_state);
+}

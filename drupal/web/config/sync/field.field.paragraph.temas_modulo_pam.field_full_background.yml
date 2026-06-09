@@ -1,0 +1,21 @@
+uuid: 178bea96-ebbc-4367-9cfb-fddc45f40b53
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_full_background
+    - paragraphs.paragraphs_type.temas_modulo_pam
+id: paragraph.temas_modulo_pam.field_full_background
+field_name: field_full_background
+entity_type: paragraph
+bundle: temas_modulo_pam
+label: 'Full Background'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

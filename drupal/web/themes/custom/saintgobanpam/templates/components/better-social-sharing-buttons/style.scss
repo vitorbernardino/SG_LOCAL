@@ -1,0 +1,24 @@
+.social-sharing-buttons {
+    gap: 16px;
+    > p {
+        color: color(black, medium-light);
+        @include toRem(font-size, 16);
+        font-weight: bold;
+        margin-bottom: 24px;
+    }
+    border-top: 2px color(black, light) solid;
+    padding: 32px 0 0;
+    margin: 32px 0 0;
+    a {
+        border-radius: 8px;
+        border: 1px color(black, light) solid;
+        padding: 10px;
+        color: color(black, medium-light);
+        &.share-copy {
+            display: flex;
+            gap: 8px;
+            padding: 5px 10px;
+            border-color: color(black, medium-light);
+        }
+    }
+}

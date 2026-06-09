@@ -1,0 +1,28 @@
+uuid: 868320f5-9757-49f3-972e-f453ed42be3c
+langcode: pt-br
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:1e712d33-c9b1-47cf-8e11-c8384283aaa4'
+  module:
+    - block_content
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_artigosrelacionados
+theme: saintgobanpam
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:1e712d33-c9b1-47cf-8e11-c8384283aaa4'
+settings:
+  id: 'block_content:1e712d33-c9b1-47cf-8e11-c8384283aaa4'
+  label: 'Artigos Relacionados'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/artigos/*'

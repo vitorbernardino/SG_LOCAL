@@ -1,0 +1,18 @@
+uuid: 0b46768e-52a1-4de4-99a3-105ac41944c5
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.articulos
+id: node.articulos.changed
+field_name: changed
+entity_type: node
+bundle: articulos
+label: Alterado
+description: 'A hora em que node foi editado pela última vez.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

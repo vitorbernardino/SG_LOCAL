@@ -1,0 +1,21 @@
+uuid: e8ecd65f-7234-4375-960f-08fd30950c7c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_centralizar_conteudo
+    - paragraphs.paragraphs_type.cards_block
+id: paragraph.cards_block.field_centralizar_conteudo
+field_name: field_centralizar_conteudo
+entity_type: paragraph
+bundle: cards_block
+label: 'Centralizar conteúdo'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

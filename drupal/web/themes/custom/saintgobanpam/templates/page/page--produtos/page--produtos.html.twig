@@ -1,0 +1,260 @@
+{{ attach_library('saintgobanpam/page--produtos') }}
+
+{#
+/**
+ * @file
+ * Bootstrap Barrio's theme implementation to display a single page.
+ *
+ * The doctype, html, head and body tags are not in this template. Instead they
+ * can be found in the html.html.twig template normally located in the
+ * core/modules/system directory.
+ *
+ * Available variables:
+ *
+ * General utility variables:
+ * - base_path: The base URL path of the Drupal installation. Will usually be
+ *   "/" unless you have installed Drupal in a sub-directory.
+ * - is_front: A flag indicating if the current page is the front page.
+ * - logged_in: A flag indicating if the user is registered and signed in.
+ * - is_admin: A flag indicating if the user has permission to access
+ *   administration pages.
+ *
+ * Site identity:
+ * - front_page: The URL of the front page. Use this instead of base_path when
+ *   linking to the front page. This includes the language domain or prefix.
+ * - logo: The url of the logo image, as defined in theme settings.
+ * - site_name: The name of the site. This is empty when displaying the site
+ *   name has been disabled in the theme settings.
+ * - site_slogan: The slogan of the site. This is empty when displaying the site
+ *   slogan has been disabled in theme settings.
+
+ * Page content (in order of occurrence in the default page.html.twig):
+ * - node: Fully loaded node, if there is an automatically-loaded node
+ *   associated with the page and the node ID is the second argument in the
+ *   page's path (e.g. node/12345 and node/12345/revisions, but not
+ *   comment/reply/12345).
+ *
+ * Regions:
+ * - page.top_header: Items for the top header region.
+ * - page.top_header_form: Items for the top header form region.
+ * - page.header: Items for the header region.
+ * - page.header_form: Items for the header form region.
+ * - page.highlighted: Items for the highlighted region.
+ * - page.primary_menu: Items for the primary menu region.
+ * - page.secondary_menu: Items for the secondary menu region.
+ * - page.featured_top: Items for the featured top region.
+ * - page.content: The main content of the current page.
+ * - page.sidebar_first: Items for the first sidebar.
+ * - page.sidebar_second: Items for the second sidebar.
+ * - page.featured_bottom_first: Items for the first featured bottom region.
+ * - page.featured_bottom_second: Items for the second featured bottom region.
+ * - page.featured_bottom_third: Items for the third featured bottom region.
+ * - page.footer_first: Items for the first footer column.
+ * - page.footer_second: Items for the second footer column.
+ * - page.footer_third: Items for the third footer column.
+ * - page.footer_fourth: Items for the fourth footer column.
+ * - page.footer_fifth: Items for the fifth footer column.
+ * - page.breadcrumb: Items for the breadcrumb region.
+ *
+ * Theme variables:
+ * - navbar_top_attributes: Items for the header region.
+ * - navbar_attributes: Items for the header region.
+ * - content_attributes: Items for the header region.
+ * - sidebar_first_attributes: Items for the highlighted region.
+ * - sidebar_second_attributes: Items for the primary menu region.
+ * - sidebar_collapse: If the sidebar_first will collapse.
+ *
+ * @see template_preprocess_page()
+ * @see bootstrap_barrio_preprocess_page()
+ * @see html.html.twig
+ */
+#}
+
+<section class="page-content">
+    <div class="container d-flex flex-wrap align-items-start">
+        <aside class="sidebar col-12 col-md-3 d-md-block order-2 order-md-1">
+          <div id="filter-wrapper" class="products-filter-container d-none d-md-flex">
+            <ul  class="products-filter col-12 d-none d-md-flex" tabindex="-1">
+              <li class="products-filter-header d-block d-md-none">
+                  <h3 class="title d-flex align-items-center justify-content-between">
+                      <a rel="close">
+                          <svg width="17" height="10" viewBox="0 0 17 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path d="M7.82395 9.01297C7.76918 8.98969 7.71958 8.95578 7.67802 8.91322L0.881239 1.71663L0.881262 1.71661L0.87645 1.71161C0.793752 1.62565 0.748563 1.51038 0.750813 1.39112C0.753061 1.27198 0.802479 1.15859 0.888218 1.07583C0.974147 0.993285 1.08931 0.948185 1.20845 0.950433C1.32663 0.952662 1.43914 1.00129 1.52171 1.08574L7.45408 7.38269L7.99998 7.96214L8.54588 7.38269L14.4819 1.08189L14.4867 1.07674L14.4915 1.07149C14.532 1.02688 14.581 0.990853 14.6356 0.965533C14.6902 0.940213 14.7494 0.926119 14.8096 0.924085C14.8698 0.922051 14.9298 0.93212 14.986 0.953694C15.0422 0.975268 15.0936 1.00791 15.1369 1.04968C15.1803 1.09146 15.2149 1.14151 15.2385 1.19689C15.2622 1.25226 15.2746 1.31182 15.2748 1.37205C15.275 1.43227 15.2632 1.49193 15.2399 1.54749C15.2167 1.60305 15.1825 1.65338 15.1395 1.69549L15.1289 1.70586L15.1187 1.71663L8.32196 8.9132C8.28039 8.95578 8.23078 8.98969 8.17601 9.01297C8.12034 9.03663 8.06047 9.04883 7.99998 9.04883C7.93949 9.04883 7.87962 9.03663 7.82395 9.01297Z" fill="#E14705" stroke="#E14705" stroke-width="1.5"/>
+                          </svg>
+                      </a>
+
+                      <span>Filtros</span>
+
+                      <a class="ms-2" rel="clear" href="javascript:void(0)">Limpar</a>
+                  </h3>
+              </li>
+              <li class="active">
+                  <h3 class="title filter-title">
+                      Linha
+                      <svg width="11" height="7" viewBox="0 0 11 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M0.229992 1.21048C0.373251 1.07265 0.56537 0.997335 0.764132 1.00109C0.962893 1.00484 1.15203 1.08734 1.28999 1.23048L4.99999 5.16848L8.70999 1.23048C8.77743 1.15614 8.8591 1.09608 8.95017 1.05388C9.04125 1.01168 9.13986 0.988191 9.24018 0.984801C9.34049 0.981412 9.44047 0.998194 9.53418 1.03415C9.62789 1.07011 9.71343 1.12451 9.78573 1.19413C9.85804 1.26376 9.91563 1.34718 9.95509 1.43947C9.99456 1.53176 10.0151 1.63103 10.0155 1.73141C10.0159 1.83178 9.99614 1.93121 9.9574 2.02381C9.91867 2.11641 9.86174 2.20029 9.78999 2.27048L5.53999 6.77048C5.47003 6.84307 5.38615 6.9008 5.29337 6.94024C5.20059 6.97968 5.10081 7 4.99999 7C4.89918 7 4.7994 6.97968 4.70662 6.94024C4.61383 6.9008 4.52996 6.84307 4.45999 6.77048L0.209992 2.27048C0.0721626 2.12722 -0.00315285 1.9351 0.000597 1.73634C0.00434685 1.53758 0.0868559 1.34844 0.229992 1.21048Z" fill="#4B5D6F"/>
+                      </svg>
+                  </h3>
+                  <ul class="d-flex" id="lineFilters">
+                    {% set productLine = get_product_line() %}
+                    {% for item in productLine %}
+                      <li>
+                          <div class="custom-checkbox">
+                              <span class="input">
+                                  <input value="{{item['display_name']}}" data-id="{{item['id']}}" data-type="line" type="checkbox" />
+                                  <span></span>
+                              </span>
+                              <label>{{item['display_name']}}</label>
+                          </div>
+                      </li>
+                    {% endfor %}
+                  </ul>
+              </li>
+              <li>
+                  <h3 class="title filter-title">
+                      Famílias
+                      <svg width="11" height="7" viewBox="0 0 11 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M0.229992 1.21048C0.373251 1.07265 0.56537 0.997335 0.764132 1.00109C0.962893 1.00484 1.15203 1.08734 1.28999 1.23048L4.99999 5.16848L8.70999 1.23048C8.77743 1.15614 8.8591 1.09608 8.95017 1.05388C9.04125 1.01168 9.13986 0.988191 9.24018 0.984801C9.34049 0.981412 9.44047 0.998194 9.53418 1.03415C9.62789 1.07011 9.71343 1.12451 9.78573 1.19413C9.85804 1.26376 9.91563 1.34718 9.95509 1.43947C9.99456 1.53176 10.0151 1.63103 10.0155 1.73141C10.0159 1.83178 9.99614 1.93121 9.9574 2.02381C9.91867 2.11641 9.86174 2.20029 9.78999 2.27048L5.53999 6.77048C5.47003 6.84307 5.38615 6.9008 5.29337 6.94024C5.20059 6.97968 5.10081 7 4.99999 7C4.89918 7 4.7994 6.97968 4.70662 6.94024C4.61383 6.9008 4.52996 6.84307 4.45999 6.77048L0.209992 2.27048C0.0721626 2.12722 -0.00315285 1.9351 0.000597 1.73634C0.00434685 1.53758 0.0868559 1.34844 0.229992 1.21048Z" fill="#4B5D6F"/>
+                      </svg>
+                  </h3>
+                  <ul class="d-none" id="familyFilters">
+                    {% set productFamily = get_product_family() %}
+                    {% for item in productFamily %}
+                      <li>
+                        <div class="custom-checkbox">
+                          <span class="input">
+                            <input value="{{item['name']|trim}}" type="checkbox" data-id="{{item['id']}}" data-type="family"  />
+                            <span></span>
+                          </span>
+                          <label>{{item['name']|trim}}</label>
+                        </div>
+                      </li>
+                    {% endfor %}
+                  </ul>
+              </li>
+              <li>
+                  <h3 class="title filter-title">
+                      Segmentos
+                      <svg width="11" height="7" viewBox="0 0 11 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M0.229992 1.21048C0.373251 1.07265 0.56537 0.997335 0.764132 1.00109C0.962893 1.00484 1.15203 1.08734 1.28999 1.23048L4.99999 5.16848L8.70999 1.23048C8.77743 1.15614 8.8591 1.09608 8.95017 1.05388C9.04125 1.01168 9.13986 0.988191 9.24018 0.984801C9.34049 0.981412 9.44047 0.998194 9.53418 1.03415C9.62789 1.07011 9.71343 1.12451 9.78573 1.19413C9.85804 1.26376 9.91563 1.34718 9.95509 1.43947C9.99456 1.53176 10.0151 1.63103 10.0155 1.73141C10.0159 1.83178 9.99614 1.93121 9.9574 2.02381C9.91867 2.11641 9.86174 2.20029 9.78999 2.27048L5.53999 6.77048C5.47003 6.84307 5.38615 6.9008 5.29337 6.94024C5.20059 6.97968 5.10081 7 4.99999 7C4.89918 7 4.7994 6.97968 4.70662 6.94024C4.61383 6.9008 4.52996 6.84307 4.45999 6.77048L0.209992 2.27048C0.0721626 2.12722 -0.00315285 1.9351 0.000597 1.73634C0.00434685 1.53758 0.0868559 1.34844 0.229992 1.21048Z" fill="#4B5D6F"/>
+                      </svg>
+                  </h3>
+                  <ul class="d-none" id="segmentFilters">
+                    {% set productSegments = get_product_segment() %}
+                    {% for item in productSegments %}
+                      <li>
+                        <div class="custom-checkbox">
+                          <span class="input">
+                              <input value="{{item['name']|trim}}" data-id="{{item['id']}}" data-type="segment" type="checkbox" />
+                              <span></span>
+                          </span>
+                          <label>
+                            {% if item['name'] == 'Saneamento' %}
+                              <svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <g clip-path="url(#clip0_5328_32122)">
+                                  <path d="M6.1579 8.79092H2.60526C2.40916 8.79092 2.25 8.63176 2.25 8.43566V5.59355C2.25 5.39744 2.40916 5.23828 2.60526 5.23828H6.1579C6.35401 5.23828 6.51317 5.39744 6.51317 5.59355V8.43566C6.51317 8.63176 6.35401 8.79092 6.1579 8.79092ZM2.96053 8.08039H5.80264V5.94881H2.96053V8.08039Z" fill="#424242" stroke="#424242" stroke-width="0.2"/>
+                                  <path d="M8.99999 10.2112H7.57893C6.59982 10.2112 5.80261 9.41395 5.80261 8.43484V5.59273C5.80261 4.61362 6.59982 3.81641 7.57893 3.81641H8.99999C9.9791 3.81641 10.7763 4.61362 10.7763 5.59273V8.43484C10.7763 9.41395 9.9791 10.2112 8.99999 10.2112ZM7.57893 4.52693C6.99133 4.52693 6.51314 5.00512 6.51314 5.59273V8.43484C6.51314 9.02245 6.99133 9.50063 7.57893 9.50063H8.99999C9.58759 9.50063 10.0658 9.02245 10.0658 8.43484V5.59273C10.0658 5.00512 9.58759 4.52693 8.99999 4.52693H7.57893Z" fill="#424242" stroke="#424242" stroke-width="0.2"/>
+                                  <path d="M15.3948 11.633H12.5526C12.3565 11.633 12.1974 11.4739 12.1974 11.2778V9.85671C12.1974 9.26911 11.7192 8.79092 11.1316 8.79092H10.4211C10.225 8.79092 10.0658 8.63176 10.0658 8.43566V5.59355C10.0658 5.39744 10.225 5.23828 10.4211 5.23828H11.8421C13.9971 5.23828 15.75 6.99115 15.75 9.14619V11.2778C15.75 11.4739 15.5909 11.633 15.3948 11.633ZM12.9079 10.9225H15.0395V9.14619C15.0395 7.38337 13.6049 5.94881 11.8421 5.94881H10.7763V8.08039H11.1316C12.1107 8.08039 12.9079 8.87761 12.9079 9.85671V10.9225Z" fill="#424242" stroke="#424242" stroke-width="0.2"/>
+                                  <path d="M13.9737 18.0271C12.9946 18.0271 12.1974 17.2299 12.1974 16.2508C12.1974 15.3982 13.4337 13.5657 13.681 13.2069C13.8145 13.0144 14.1329 13.0144 14.2657 13.2069C14.5137 13.5657 15.75 15.3982 15.75 16.2508C15.75 17.2299 14.9528 18.0271 13.9737 18.0271ZM13.9737 14.051C13.4621 14.8504 12.9079 15.8629 12.9079 16.2508C12.9079 16.8384 13.3861 17.3166 13.9737 17.3166C14.5613 17.3166 15.0395 16.8384 15.0395 16.2508C15.0395 15.8622 14.4853 14.8497 13.9737 14.051Z" fill="#424242" stroke="#424242" stroke-width="0.2"/>
+                                  <path d="M10.421 3.10619C10.1581 3.10619 9.08166 2.98114 8.28942 2.78148C7.49718 2.98114 6.42073 3.10619 6.15783 3.10619C5.57023 3.10619 5.09204 2.62801 5.09204 2.0404C5.09204 1.45279 5.57023 0.974609 6.15783 0.974609C6.42073 0.974609 7.49718 1.09966 8.28942 1.29932C9.08166 1.09966 10.1581 0.974609 10.421 0.974609C11.0086 0.974609 11.4868 1.45279 11.4868 2.0404C11.4868 2.62801 11.0086 3.10619 10.421 3.10619ZM8.28942 2.05888C8.31997 2.05888 8.35123 2.06314 8.38107 2.07095C9.1186 2.26848 10.2086 2.39567 10.421 2.39567C10.6171 2.39567 10.7763 2.23651 10.7763 2.0404C10.7763 1.8443 10.6171 1.68514 10.421 1.68514C10.2086 1.68514 9.1186 1.81232 8.38107 2.00985C8.32139 2.02548 8.25744 2.02548 8.19776 2.00985C7.46023 1.81232 6.37028 1.68514 6.15783 1.68514C5.96173 1.68514 5.80257 1.8443 5.80257 2.0404C5.80257 2.23651 5.96173 2.39567 6.15783 2.39567C6.37028 2.39567 7.46023 2.26848 8.19776 2.07095C8.2276 2.06314 8.25886 2.05888 8.28942 2.05888Z" fill="#424242" stroke="#424242" stroke-width="0.2"/>
+                                  <path d="M8.28947 4.52697C8.09336 4.52697 7.9342 4.36781 7.9342 4.1717V2.41386C7.9342 2.21775 8.09336 2.05859 8.28947 2.05859C8.48557 2.05859 8.64473 2.21775 8.64473 2.41386V4.1717C8.64473 4.36781 8.48557 4.52697 8.28947 4.52697Z" fill="#424242" stroke="#424242" stroke-width="0.2"/>
+                                </g>
+                                  <defs>
+                                    <clipPath id="clip0_5328_32122">
+                                    <rect width="18" height="18" fill="white" transform="translate(0 0.5)"/>
+                                    </clipPath>
+                                  </defs>
+                              </svg>
+                            {% endif %}
+                            {% if item['name'] == 'Irrigação' %}
+                              <svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M3.90796 11.5679C3.90796 8.86017 7.29264 4.79855 8.98499 2.16602C10.6773 4.61051 14.2501 8.18324 14.2501 11.5679C14.2501 14.9526 11.4295 16.833 8.98499 16.833C6.54049 16.833 3.90796 14.7646 3.90796 11.5679Z" stroke="#424242" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M6.54053 12.3203C6.72857 14.2007 8.04483 14.5768 8.98502 14.3887" stroke="#424242" stroke-width="1.1" stroke-linecap="round"/>
+                              </svg>
+                            {% endif %}
+                            {% if item['name'] == 'Mineração' %}
+                              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M14.3126 12.7501H3.68736C3.54923 12.7501 3.42735 12.6595 3.38797 12.5276L1.49996 6.74931C1.35283 6.25561 1.49996 5.875 2.24994 5.875H15.75C16.3731 5.875 16.6307 6.16433 16.5 6.74931L14.6119 12.5276C14.5726 12.6595 14.4507 12.7501 14.3126 12.7501ZM3.91986 12.1251H14.08L15.3814 7.78736C15.5739 7.14575 15.0934 6.50001 14.4235 6.50001H3.4598C2.77966 6.50001 2.29795 7.16431 2.50931 7.81077L3.91986 12.1251Z" fill="#424242" stroke="#424242" stroke-width="0.5"/>
+                                <path d="M5.2499 15.875C4.56051 15.875 3.99988 15.3144 3.99988 14.625C3.99988 13.9356 4.56051 13.375 5.2499 13.375C5.93929 13.375 6.49992 13.9356 6.49992 14.625C6.49992 15.3144 5.93929 15.875 5.2499 15.875ZM5.2499 14C4.90552 14 4.62489 14.2806 4.62489 14.625C4.62489 14.9694 4.90552 15.25 5.2499 15.25C5.59428 15.25 5.87491 14.9694 5.87491 14.625C5.87491 14.2806 5.59428 14 5.2499 14Z" fill="#424242" stroke="#424242" stroke-width="0.5"/>
+                                <path d="M12.75 15.875C12.0606 15.875 11.5 15.3144 11.5 14.625C11.5 13.9356 12.0606 13.375 12.75 13.375C13.4394 13.375 14 13.9356 14 14.625C14 15.3144 13.4394 15.875 12.75 15.875ZM12.75 14C12.4056 14 12.125 14.2806 12.125 14.625C12.125 14.9694 12.4056 15.25 12.75 15.25C13.0944 15.25 13.375 14.9694 13.375 14.625C13.375 14.2806 13.0944 14 12.75 14Z" fill="#424242" stroke="#424242" stroke-width="0.5"/>
+                                <path d="M14.9376 6.50008C14.7651 6.50008 14.6251 6.36008 14.6251 6.18757C14.6251 5.67069 14.2045 5.25006 13.6876 5.25006C13.5151 5.25006 13.3751 5.11005 13.3751 4.93755C13.3751 4.42067 12.9544 4.00003 12.4376 4.00003C12.2651 4.00003 12.125 3.86003 12.125 3.68753C12.125 3.17064 11.7044 2.75001 11.1875 2.75001C10.8482 2.75001 10.5338 2.93876 10.3681 3.24377C10.2588 3.4444 9.92876 3.4444 9.81938 3.24377C9.65375 2.93939 9.33937 2.75001 8.99999 2.75001C8.66061 2.75001 8.34623 2.93876 8.1806 3.24377C8.07123 3.4444 7.74122 3.4444 7.63184 3.24377C7.46621 2.93876 7.15183 2.75001 6.81245 2.75001C6.29557 2.75001 5.87493 3.17064 5.87493 3.68753C5.87493 3.86003 5.73493 4.00003 5.56243 4.00003C5.04554 4.00003 4.62491 4.42067 4.62491 4.93755C4.62491 5.11005 4.48491 5.25006 4.31241 5.25006C3.79552 5.25006 3.37489 5.67069 3.37489 6.18757C3.37489 6.36008 3.23489 6.50008 3.06238 6.50008C2.88988 6.50008 2.74988 6.36008 2.74988 6.18757C2.74988 5.42381 3.30051 4.7863 4.02615 4.6513C4.14365 4.01878 4.64366 3.51878 5.27617 3.40127C5.41118 2.67563 6.04869 2.125 6.81245 2.125C7.22746 2.125 7.61809 2.29188 7.90622 2.57813C8.48248 2.00562 9.5175 2.00562 10.0938 2.57813C10.3819 2.29188 10.7725 2.125 11.1875 2.125C11.9513 2.125 12.5888 2.67563 12.7238 3.40127C13.3563 3.51878 13.8563 4.01878 13.9738 4.6513C14.6995 4.7863 15.2501 5.42381 15.2501 6.18757C15.2501 6.36008 15.1101 6.50008 14.9376 6.50008Z" fill="#424242" stroke="#424242" stroke-width="0.5"/>
+                              </svg>
+                            {% endif %}
+                            {% if item['name'] == 'Indústria' %}
+                              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M6.49967 7.12506H2.7493C2.57678 7.12506 2.43677 6.98505 2.43677 6.81253C2.43677 6.64001 2.57678 6.5 2.7493 6.5H6.49967C6.67219 6.5 6.8122 6.64001 6.8122 6.81253C6.8122 6.98505 6.67219 7.12506 6.49967 7.12506Z" fill="#424242"/>
+                                <path d="M7.43669 16.5015H7.43357H1.81176C1.72425 16.5015 1.64049 16.4646 1.58111 16.4002C1.52173 16.3359 1.49235 16.249 1.50048 16.1621L2.7506 1.78565C2.76435 1.62376 2.89999 1.5 3.06188 1.5H6.18719C6.34909 1.5 6.48472 1.62376 6.49848 1.78565L7.31918 11.2228L9.73005 9.08013C9.82131 8.99887 10.0125 8.94937 10.125 9C10.2369 9.05 10.125 9 10.875 9.75L12.4481 11.4424C13.875 10.5 15 9.75 15.9932 9.06888C16.0869 8.99387 16.2144 8.97887 16.3238 9.03138C16.432 9.08326 16.5007 9.19264 16.5007 9.31328V16.189C16.5007 16.3615 16.3607 16.5015 16.1882 16.5015H7.44044H7.43669ZM7.7236 15.8764H15.8757V9.96397C15 10.5 13.9193 11.2875 12.75 12C12.4481 12.1839 12.2242 12.2243 11.625 11.625C11.4204 11.4204 9.74997 9.75 9.74997 9.75L7.38669 11.9986L7.7236 15.8764ZM2.15242 15.8764H7.09604L6.77038 12.1261H2.4787L2.15242 15.8764ZM2.53308 11.501H6.71537L5.90029 2.12506H3.34816L2.53308 11.501Z" fill="#424242" stroke="#424242" stroke-width="0.3"/>
+                              </svg>
+                            {% endif %}
+                            {% if item['name'] == 'Construção Civil' %}
+                              <svg width="18" height="19" viewBox="0 0 18 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16.0589 3.67773H1.94165C1.69813 3.67773 1.50049 3.87538 1.50049 4.1189V14.7068C1.50049 14.9503 1.69813 15.148 1.94165 15.148H16.0589C16.3024 15.148 16.5 14.9503 16.5 14.7068V4.1189C16.5 3.87538 16.3024 3.67773 16.0589 3.67773ZM2.38281 8.08936H8.5591V10.7363H2.38281V8.08936ZM5.91212 7.20704V4.56006H12.0884V7.20704H5.91212ZM12.0884 11.6187V14.2656H5.91212V11.6187H12.0884ZM9.44142 10.7363V8.08936H15.6177V10.7363H9.44142ZM15.6177 7.20704H12.9707V4.56006H15.6177V7.20704ZM5.02979 4.56006V7.20704H2.38281V4.56006H5.02979ZM2.38281 11.6187H5.02979V14.2656H2.38281V11.6187ZM12.9707 14.2656V11.6187H15.6177V14.2656H12.9707Z" fill="#424242"/>
+                              </svg>
+                            {% endif %}
+                            {{item['name']|trim}}
+                          </label>
+                        </div>
+                      </li>
+                    {% endfor %}
+                  </ul>
+              </li>
+              <li>
+                  <h3 class="title filter-title">
+                      Aplicação
+                      <svg width="11" height="7" viewBox="0 0 11 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M0.229992 1.21048C0.373251 1.07265 0.56537 0.997335 0.764132 1.00109C0.962893 1.00484 1.15203 1.08734 1.28999 1.23048L4.99999 5.16848L8.70999 1.23048C8.77743 1.15614 8.8591 1.09608 8.95017 1.05388C9.04125 1.01168 9.13986 0.988191 9.24018 0.984801C9.34049 0.981412 9.44047 0.998194 9.53418 1.03415C9.62789 1.07011 9.71343 1.12451 9.78573 1.19413C9.85804 1.26376 9.91563 1.34718 9.95509 1.43947C9.99456 1.53176 10.0151 1.63103 10.0155 1.73141C10.0159 1.83178 9.99614 1.93121 9.9574 2.02381C9.91867 2.11641 9.86174 2.20029 9.78999 2.27048L5.53999 6.77048C5.47003 6.84307 5.38615 6.9008 5.29337 6.94024C5.20059 6.97968 5.10081 7 4.99999 7C4.89918 7 4.7994 6.97968 4.70662 6.94024C4.61383 6.9008 4.52996 6.84307 4.45999 6.77048L0.209992 2.27048C0.0721626 2.12722 -0.00315285 1.9351 0.000597 1.73634C0.00434685 1.53758 0.0868559 1.34844 0.229992 1.21048Z" fill="#4B5D6F"/>
+                      </svg>
+                  </h3>
+                  <ul class="d-none" id="applicationFilters">
+                    {% set productApplications = get_product_application() %}
+                    {% for item in productApplications %}
+                      <li>
+                          <div class="custom-checkbox">
+                              <span class="input">
+                                  <input value="{{item['name']|trim}}" data-id="{{item['id']}}" data-type="application" type="checkbox" />
+                                  <span></span>
+                              </span>
+                              <label>{{item['name']|trim}}</label>
+                          </div>
+                      </li>
+                    {% endfor %}
+                  </ul>
+              </li>
+              <li>
+                  <h3 class="title filter-title">
+                      Tipo
+                      <svg width="11" height="7" viewBox="0 0 11 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M0.229992 1.21048C0.373251 1.07265 0.56537 0.997335 0.764132 1.00109C0.962893 1.00484 1.15203 1.08734 1.28999 1.23048L4.99999 5.16848L8.70999 1.23048C8.77743 1.15614 8.8591 1.09608 8.95017 1.05388C9.04125 1.01168 9.13986 0.988191 9.24018 0.984801C9.34049 0.981412 9.44047 0.998194 9.53418 1.03415C9.62789 1.07011 9.71343 1.12451 9.78573 1.19413C9.85804 1.26376 9.91563 1.34718 9.95509 1.43947C9.99456 1.53176 10.0151 1.63103 10.0155 1.73141C10.0159 1.83178 9.99614 1.93121 9.9574 2.02381C9.91867 2.11641 9.86174 2.20029 9.78999 2.27048L5.53999 6.77048C5.47003 6.84307 5.38615 6.9008 5.29337 6.94024C5.20059 6.97968 5.10081 7 4.99999 7C4.89918 7 4.7994 6.97968 4.70662 6.94024C4.61383 6.9008 4.52996 6.84307 4.45999 6.77048L0.209992 2.27048C0.0721626 2.12722 -0.00315285 1.9351 0.000597 1.73634C0.00434685 1.53758 0.0868559 1.34844 0.229992 1.21048Z" fill="#4B5D6F"/>
+                      </svg>
+                  </h3>
+                  <ul class="d-none" id="typeFilters">
+                    {% set productApplications = get_product_type() %}
+                    {% for item in productApplications %}
+                      <li>
+                          <div class="custom-checkbox">
+                              <span class="input">
+                                  <input value="{{item['name']|trim}}" data-id="{{item['id']}}" data-type="type" type="checkbox" />
+                                  <span></span>
+                              </span>
+                              <label>{{item['name']|trim}}</label>
+                          </div>
+                      </li>
+                    {% endfor %}
+                  </ul>
+              </li>
+              <li class=" justify-content-center align-items-center mt-auto">
+              </li>
+            </ul>
+            <button id="submit-filter-search" class="btn justify-content-center align-items-center text-center secondary variation d-flex d-md-none">
+              Ver resultados
+            </button>
+          </div>
+            {{ page.sidebar_produtos.saintgobanpam_destaquedeprodutos }}
+        </aside>
+        <div class="flex-fill order-1 order-md-2">
+            {% block content %}
+                {{ page.content }}
+            {% endblock %}
+        </div>
+    </div>
+</section>

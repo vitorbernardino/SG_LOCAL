@@ -1,0 +1,49 @@
+uuid: 83d5b3bd-44a0-4d0c-bb04-0799f78db2a2
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.node.page.body
+    - field.field.node.page.field_conteudo
+    - field.field.node.page.field_image
+    - field.field.node.page.field_page_header
+    - field.field.node.page.field_view
+    - node.type.page
+  module:
+    - entity_reference_revisions
+    - responsive_image
+    - user
+_core:
+  default_config_hash: M_Y8L5tfmhx7DR143E05YyZSpvgil6VFvqcfBWykalg
+id: node.page.default
+targetEntityType: node
+bundle: page
+mode: default
+content:
+  field_conteudo:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_image:
+    type: responsive_image
+    label: hidden
+    settings:
+      responsive_image_style: ''
+      image_link: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden:
+  body: true
+  field_page_header: true
+  field_view: true
+  langcode: true
+  links: true
+  sharing_buttons: true

@@ -1,0 +1,214 @@
+@import "util";
+@import "variables";
+@import "breakpoints";
+
+.saintgobanpamnewsletter {
+  position: relative;
+  z-index: 10;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center 0;
+  padding: 64px 20px 0;
+  .flex-fill {
+    flex: 1 !important;
+  }
+  .btn {
+    font-weight: bold;
+    text-align: center;
+    padding: 10px 17px;
+    gap: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    border: 1.5px solid transparent;
+    text-align: center;
+    width: 100%;
+    min-width: initial;
+    span {
+      @extend .flex-fill;
+    }
+    &.secondary {
+      color: color(primary, base) !important;
+      border-color: color(primary, base);
+      &.variation,
+      &:hover {
+        color: white !important;
+        background-color: color(primary, base);
+        svg {
+          color: white;
+          path {
+            stroke: white;
+          }
+        }
+      }
+    }
+  }
+  .form-item--error-message {
+    display: none !important;
+  }
+  .container {
+    background-color: white;
+    padding: 20px 32px;
+    border-radius: 8px;
+    box-shadow: 0px 1px 18px 0px rgba(44, 58, 66, 0.1);
+    display: flex;
+    flex-flow: column;
+    gap: 11px 0;
+    z-index: 2;
+    position: relative;
+
+    .title {
+      font-family: "Ubuntu" !important;
+      @include toRem(font-size, 24);
+      @media screen and (min-width: $screen-lg-min) {
+        @include toRem(font-size, 28);
+      }
+      color: #4b5d6f;
+      font-weight: 700;
+    }
+    .text {
+      color: #424242;
+      font-family: "Roboto" !important;
+      font-weight: 400;
+      @include toRem(font-size, 14);
+      @media screen and (min-width: $screen-lg-min) {
+        @include toRem(font-size, 16);
+      }
+      &.success {
+        color: mediumseagreen;
+      }
+    }
+    .webform-submission-newsletter-form,
+    .webform-submission-newsletter-es-form {
+      display: flex;
+      flex-flow: column;
+      gap: 16px 0;
+      width: 100%;
+
+      .webform-confirmation {
+        width: 100%;
+        &__message {
+          color: color(primary, base);
+        }
+        &__back {
+          margin: 0;
+          a {
+            @extend .btn;
+            @extend .secondary;
+            display: inline-flex;
+            justify-content: center;
+          }
+        }
+      }
+
+      @media screen and (min-width: $screen-lg-min) {
+        flex-flow: row wrap;
+        gap: 0;
+      }
+
+      @media screen and (min-width: $screen-lg-min) {
+        // margin: 0 -15px;
+        gap: 0 15px;
+        &.is-invalid {
+          margin-bottom: 34px;
+        }
+      }
+
+      align-items: flex-end;
+      > .webform-flex {
+        @extend .flex-fill;
+        width: 100%;
+        @media screen and (min-width: $screen-lg-min) {
+          width: auto;
+        }
+        &:nth-child(4) {
+          @media screen and (min-width: $screen-lg-min) {
+            flex: 0 0 auto !important;
+            .btn {
+              width: 158px;
+              height: 44px;
+              line-height: 20px;
+              min-width: initial;
+              padding: 12px;
+              @include toRem(font-size, 16);
+              text-align: center;
+              justify-content: center;
+            }
+          }
+        }
+        .webform-flex--container {
+          position: relative;
+          @media screen and (max-width: $screen-lg-min) {
+            margin: 0;
+          }
+          .errors {
+            font-weight: 400;
+            @include toRem(font-size, 12);
+            gap: 4px;
+            @media screen and (min-width: $screen-lg-min) {
+              position: absolute;
+              top: 100%;
+            }
+            left: 0;
+            padding-top: 8px;
+            .error {
+              overflow: hidden;
+              text-overflow: ellipsis;
+              white-space: nowrap;
+              color: red;
+              &:not(:last-child) {
+                padding-right: 8px;
+              }
+              &:last-child {
+                flex: 1;
+              }
+            }
+          }
+        }
+        label {
+          font-family: "Roboto" !important;
+          font-size: 16px;
+          font-weight: 400;
+          line-height: 24px;
+          text-align: left;
+          color: #4b5d6f;
+        }
+        select,
+        input {
+          @include toRem(font-size, 14);
+          &:not([type="submit"]) {
+            padding: 13px;
+            height: 44px;
+            border-radius: 10px;
+            font-style: italic;
+            color: color(black, medium-light);
+            border: 1px color(black, medium-light) solid;
+          }
+        }
+      }
+    }
+  }
+  .background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 175px;
+    width: 100%;
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 768px) {
+  .saintgobanpamnewsletter {
+    .container {
+      padding: 24px 24px;
+      .title {
+        text-align: center;
+      }
+      .text {
+        text-align: center;
+      }
+    }
+  }
+}

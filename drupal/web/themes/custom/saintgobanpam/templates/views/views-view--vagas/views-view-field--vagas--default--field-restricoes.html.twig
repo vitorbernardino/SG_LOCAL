@@ -1,0 +1,30 @@
+{#
+    /**
+     * @file
+     * Default theme implementation for a single field in a view.
+     *
+     * Available variables:
+     * - view: The view that the field belongs to.
+     * - field: The field handler that can process the input.
+     * - row: The raw result of the database query that generated this field.
+     * - output: The processed output that will normally be used.
+     *
+     * When fetching output from the row this construct should be used:
+     * data = row[field.field_alias]
+     *
+     * The above will guarantee that you'll always get the correct data, regardless
+     * of any changes in the aliasing that might happen if the view is modified.
+     *
+     * @see template_preprocess_views_view_field()
+     *
+     * @ingroup themeable
+     */
+    #}
+    <li class="d-flex align-items-center item">
+        <svg width="22" height="17" viewbox="0 0 22 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 5.5H17.75M14 8.5H17.75M14 11.5H17.75M3.5 16H18.5C19.0967 16 19.669 15.7629 20.091 15.341C20.5129 14.919 20.75 14.3467 20.75 13.75V3.25C20.75 2.65326 20.5129 2.08097 20.091 1.65901C19.669 1.23705 19.0967 1 18.5 1H3.5C2.90326 1 2.33097 1.23705 1.90901 1.65901C1.48705 2.08097 1.25 2.65326 1.25 3.25V13.75C1.25 14.3467 1.48705 14.919 1.90901 15.341C2.33097 15.7629 2.90326 16 3.5 16ZM9.5 5.875C9.5 6.12123 9.4515 6.36505 9.35727 6.59253C9.26305 6.82002 9.12494 7.02672 8.95083 7.20083C8.77672 7.37494 8.57002 7.51305 8.34253 7.60727C8.11505 7.7015 7.87123 7.75 7.625 7.75C7.37877 7.75 7.13495 7.7015 6.90747 7.60727C6.67998 7.51305 6.47328 7.37494 6.29917 7.20083C6.12506 7.02672 5.98695 6.82002 5.89273 6.59253C5.7985 6.36505 5.75 6.12123 5.75 5.875C5.75 5.37772 5.94754 4.90081 6.29917 4.54918C6.65081 4.19754 7.12772 4 7.625 4C8.12228 4 8.59919 4.19754 8.95082 4.54918C9.30246 4.90081 9.5 5.37772 9.5 5.875ZM10.794 12.211C9.8183 12.7307 8.72947 13.0017 7.624 13C6.5192 13.0014 5.4311 12.7304 4.456 12.211C4.69429 11.5622 5.12594 11.0023 5.69267 10.6067C6.25939 10.2111 6.93387 9.99897 7.625 9.99897C8.31613 9.99897 8.99061 10.2111 9.55733 10.6067C10.1241 11.0023 10.5557 11.5622 10.794 12.211Z" stroke="#E14705" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+
+        {{ output -}}
+    </li>
+</ul>

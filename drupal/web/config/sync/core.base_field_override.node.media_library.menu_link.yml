@@ -1,0 +1,20 @@
+uuid: 55d84562-56ca-4177-ae70-f726e2bfd071
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.media_library
+id: node.media_library.menu_link
+field_name: menu_link
+entity_type: node
+bundle: media_library
+label: 'Link de menu'
+description: 'Link de menu computado para o node (disponível apenas durante a gravação do node).'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

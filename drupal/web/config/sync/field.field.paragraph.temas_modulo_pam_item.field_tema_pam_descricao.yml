@@ -1,0 +1,19 @@
+uuid: 4530c03c-babf-4c4b-850a-005b57d3ad35
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_tema_pam_descricao
+    - paragraphs.paragraphs_type.temas_modulo_pam_item
+id: paragraph.temas_modulo_pam_item.field_tema_pam_descricao
+field_name: field_tema_pam_descricao
+entity_type: paragraph
+bundle: temas_modulo_pam_item
+label: 'Tema Pam Descrição'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

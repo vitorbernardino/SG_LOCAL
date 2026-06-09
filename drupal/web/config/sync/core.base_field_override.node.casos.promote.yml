@@ -1,0 +1,22 @@
+uuid: 1572478f-270d-4aa9-bda3-2b6e3ee6dfc4
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.casos
+id: node.casos.promote
+field_name: promote
+entity_type: node
+bundle: casos
+label: 'Promovido para a página inicial'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

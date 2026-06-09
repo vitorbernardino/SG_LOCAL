@@ -1,0 +1,47 @@
+uuid: 78b451f9-ac96-4e24-836b-ce6f4e181d78
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - system.menu.main
+  module:
+    - blocache
+    - language
+    - system
+  theme:
+    - saintgobanpam
+third_party_settings:
+  blocache:
+    overridden: true
+    metadata:
+      max-age: 0
+      contexts:
+        - 'languages:language_interface'
+      tags:
+        - 'config:block.block.navegacaoprincipal_2'
+id: navegacaoprincipal_2
+theme: saintgobanpam
+region: header_bottom
+weight: -22
+provider: null
+plugin: 'system_menu_block:main'
+settings:
+  id: 'system_menu_block:main'
+  label: 'Navegação principal'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: null
+  expand_all_items: true
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: /login
+  language:
+    id: language
+    negate: false
+    context_mapping:
+      language: '@language.current_language_context:language_interface'
+    langcodes:
+      pt-br: pt-br

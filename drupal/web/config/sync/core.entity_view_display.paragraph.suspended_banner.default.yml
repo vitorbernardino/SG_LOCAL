@@ -1,0 +1,73 @@
+uuid: 1a3d848c-5e58-4b6e-8178-4747d6cde8fe
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.suspended_banner.field_banner_cta
+    - field.field.paragraph.suspended_banner.field_banner_image
+    - field.field.paragraph.suspended_banner.field_banner_text
+    - field.field.paragraph.suspended_banner.field_image_max_height
+    - field.field.paragraph.suspended_banner.field_image_max_width
+    - field.field.paragraph.suspended_banner.field_section_id
+    - paragraphs.paragraphs_type.suspended_banner
+  module:
+    - link
+    - text
+id: paragraph.suspended_banner.default
+targetEntityType: paragraph
+bundle: suspended_banner
+mode: default
+content:
+  field_banner_cta:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_banner_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_banner_text:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_image_max_height:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_image_max_width:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

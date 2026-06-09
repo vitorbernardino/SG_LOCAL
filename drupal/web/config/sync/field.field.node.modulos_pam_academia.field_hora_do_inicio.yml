@@ -1,0 +1,19 @@
+uuid: e0bf663f-f400-4a5a-9af3-f4a39040d0fd
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hora_do_inicio
+    - node.type.modulos_pam_academia
+id: node.modulos_pam_academia.field_hora_do_inicio
+field_name: field_hora_do_inicio
+entity_type: node
+bundle: modulos_pam_academia
+label: 'Hora Do Inicio'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: timestamp

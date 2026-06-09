@@ -1,0 +1,18 @@
+uuid: 4b9140bb-0812-440d-9e03-03a88f32b89c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - system.menu.main
+id: menu_link_content.main.description
+field_name: description
+entity_type: menu_link_content
+bundle: main
+label: Descrição
+description: 'Exibida quando o mouse passar sobre o link de menu.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,10 @@
+view pamcomplaint:
+  title: "View Pam Complaint Form"
+  description: "View and submit PAM Complaint Forms"
+access pamcomplaint report:
+  title: "Access Subscriptions List"
+  description: "Access List of PAM Complaint subscriptions"
+administer pamcomplaint:
+  title: "Administer Pam Complaint Subscriptions"
+  description: "Access the Pam Complaint Form administrative settings page."
+  restrict access: true

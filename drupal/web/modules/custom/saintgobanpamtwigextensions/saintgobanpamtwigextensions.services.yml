@@ -1,0 +1,6 @@
+services:
+  saintgobanpamtwigextensions.twig:
+    class: Drupal\saintgobanpamtwigextensions\Utils
+    arguments: ["@form_builder"]
+    tags:
+      - { name: twig.extension }

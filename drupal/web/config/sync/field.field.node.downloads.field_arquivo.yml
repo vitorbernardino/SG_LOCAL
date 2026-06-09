@@ -1,0 +1,27 @@
+uuid: d20f12ea-ad93-4457-b1aa-eb04482ebaf8
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_arquivo
+    - node.type.downloads
+  module:
+    - file
+id: node.downloads.field_arquivo
+field_name: field_arquivo
+entity_type: node
+bundle: downloads
+label: Arquivo
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'txt pdf doc docx xls zip exe'
+  max_filesize: ''
+  description_field: false
+field_type: file

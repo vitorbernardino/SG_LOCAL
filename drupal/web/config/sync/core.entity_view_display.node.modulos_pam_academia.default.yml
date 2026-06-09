@@ -1,0 +1,189 @@
+uuid: 1b7b3038-38fd-42dc-b52a-2ea814cedeb7
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.node.modulos_pam_academia.body
+    - field.field.node.modulos_pam_academia.field_categoria_do_modulo
+    - field.field.node.modulos_pam_academia.field_conteudo_do_modulo
+    - field.field.node.modulos_pam_academia.field_data_de_inicio
+    - field.field.node.modulos_pam_academia.field_data_de_termino
+    - field.field.node.modulos_pam_academia.field_destaque
+    - field.field.node.modulos_pam_academia.field_hora_do_inicio
+    - field.field.node.modulos_pam_academia.field_hora_do_termino
+    - field.field.node.modulos_pam_academia.field_mais_modulos
+    - field.field.node.modulos_pam_academia.field_modalidade
+    - field.field.node.modulos_pam_academia.field_nome_do_palestrante
+    - field.field.node.modulos_pam_academia.field_o_que_inclui
+    - field.field.node.modulos_pam_academia.field_sobre_o_palestrante
+    - field.field.node.modulos_pam_academia.field_status
+    - field.field.node.modulos_pam_academia.field_subscribe_link
+    - node.type.modulos_pam_academia
+  module:
+    - datetime
+    - entity_reference_revisions
+    - link
+    - options
+    - text
+    - user
+id: node.modulos_pam_academia.default
+targetEntityType: node
+bundle: modulos_pam_academia
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_categoria_do_modulo:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_conteudo_do_modulo:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 13
+    region: content
+  field_data_de_inicio:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_data_de_termino:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 14
+    region: content
+  field_destaque:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_hora_do_inicio:
+    type: timestamp
+    label: above
+    settings:
+      date_format: medium
+      custom_date_format: ''
+      timezone: ''
+      tooltip:
+        date_format: long
+        custom_date_format: ''
+      time_diff:
+        enabled: false
+        future_format: '@interval hence'
+        past_format: '@interval ago'
+        granularity: 2
+        refresh: 60
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_hora_do_termino:
+    type: timestamp
+    label: above
+    settings:
+      date_format: medium
+      custom_date_format: ''
+      timezone: ''
+      tooltip:
+        date_format: long
+        custom_date_format: ''
+      time_diff:
+        enabled: false
+        future_format: '@interval hence'
+        past_format: '@interval ago'
+        granularity: 2
+        refresh: 60
+    third_party_settings: {  }
+    weight: 15
+    region: content
+  field_mais_modulos:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 16
+    region: content
+  field_modalidade:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_nome_do_palestrante:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  field_o_que_inclui:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_sobre_o_palestrante:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_status:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_subscribe_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 17
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  sharing_buttons:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  langcode: true

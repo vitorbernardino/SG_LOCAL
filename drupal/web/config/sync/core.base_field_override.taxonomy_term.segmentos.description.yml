@@ -1,0 +1,21 @@
+uuid: a378b45a-2a3b-48f3-a20c-3418a2691f59
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.segmentos
+  module:
+    - text
+id: taxonomy_term.segmentos.description
+field_name: description
+entity_type: taxonomy_term
+bundle: segmentos
+label: Descrição
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

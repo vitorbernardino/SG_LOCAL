@@ -1,0 +1,19 @@
+uuid: a47b0615-a84b-4047-be65-cd6122474f18
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_section_id
+    - paragraphs.paragraphs_type.single_card_panel_block
+id: paragraph.single_card_panel_block.field_section_id
+field_name: field_section_id
+entity_type: paragraph
+bundle: single_card_panel_block
+label: 'Section ID'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

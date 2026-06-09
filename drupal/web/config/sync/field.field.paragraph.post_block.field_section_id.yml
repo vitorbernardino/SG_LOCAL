@@ -1,0 +1,19 @@
+uuid: 67b8479b-1926-4765-a3e8-2a48ff13ddc4
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_section_id
+    - paragraphs.paragraphs_type.post_block
+id: paragraph.post_block.field_section_id
+field_name: field_section_id
+entity_type: paragraph
+bundle: post_block
+label: 'Section ID'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

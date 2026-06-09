@@ -1,0 +1,18 @@
+uuid: c328e3bc-7df1-4ef8-b71a-a157a4aac3a0
+langcode: es
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - menu-principal-es
+    parent: 'menu-principal-es:'
+name: 'Downloads AR'
+type: downloads_ar
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

@@ -1,0 +1,29 @@
+uuid: 4e0d0e85-0641-48f6-9823-6a5a217e3697
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_subcategoria
+    - node.type.cases
+    - taxonomy.vocabulary.segmentos
+id: node.cases.field_subcategoria
+field_name: field_subcategoria
+entity_type: node
+bundle: cases
+label: Subcategoria
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      segmentos: segmentos
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

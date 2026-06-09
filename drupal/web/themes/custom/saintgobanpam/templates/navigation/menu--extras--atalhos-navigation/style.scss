@@ -1,0 +1,48 @@
+$gap: 12px;
+
+[class*="menu--atalhos"] {
+  justify-content: flex-end;
+
+  .menu {
+    display: inherit;
+    justify-content: inherit;
+    align-items: center;
+    &-item {
+      display: inherit;
+      justify-content: inherit;
+      align-items: inherit;
+      flex-flow: row-reverse;
+      gap: $gap;
+      color: color(black, medium);
+      @include toRem(font-size, 14);
+      &:nth-child(3n + 2) {
+        border-left: 1px color(black, medium) solid;
+        border-right: 1px color(black, medium) solid;
+        padding: 0 8px;
+      }
+      &:hover {
+        color: color(gray, lightest);
+        svg {
+          path {
+            stroke: color(gray, lightest);
+          }
+        }
+      }
+      &-link {
+        color: inherit;
+        display: flex;
+        align-items: center;
+        text-transform: capitalize;
+        span {
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          flex: 1;
+        }
+        svg {
+          width: 30px;
+        }
+      }
+    }
+  }
+}

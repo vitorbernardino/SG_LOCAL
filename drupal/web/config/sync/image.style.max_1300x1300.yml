@@ -1,0 +1,26 @@
+uuid: 577affa7-1f29-4723-adb5-e030985d7c12
+langcode: pt-br
+status: true
+dependencies:
+  enforced:
+    module:
+      - responsive_image
+_core:
+  default_config_hash: TD595kkS8PAS0v5TKF6ylAqyG4uSO1y52SQqy7zdTIw
+name: max_1300x1300
+label: 'Máx 1300x1300'
+effects:
+  04caae9a-fa3e-4ea6-ae09-9c26aec7d308:
+    uuid: 04caae9a-fa3e-4ea6-ae09-9c26aec7d308
+    id: image_scale
+    weight: 1
+    data:
+      width: 1300
+      height: 1300
+      upscale: false
+  b1ae5440-0e50-4a10-a083-7951be0485b0:
+    uuid: b1ae5440-0e50-4a10-a083-7951be0485b0
+    id: image_convert
+    weight: 2
+    data:
+      extension: webp

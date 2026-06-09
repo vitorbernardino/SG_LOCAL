@@ -1,0 +1,18 @@
+uuid: c5e9097a-a29c-488d-8baf-27b1b7d25d21
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - system.menu.atalhos-navigation
+id: menu_link_content.atalhos-navigation.title
+field_name: title
+entity_type: menu_link_content
+bundle: atalhos-navigation
+label: 'Título do link do menu'
+description: 'O texto a ser usado para este link no menu.'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

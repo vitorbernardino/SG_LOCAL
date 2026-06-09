@@ -1,0 +1,20 @@
+<article class="paragraph--type--categories-tab__category-card">
+    <div class="paragraph--type--categories-tab__cover">
+        <img src="{{ item.images[0].file_url }}" />
+    </div>
+    {% if item.product_families[0] %}
+      <h2 class="paragraph--type--categories-tab__affiliation">
+          {{item.product_families[0].name|replace({'_' : ' '})}}
+      </h2>
+    {% endif %}
+    <h1 class="paragraph--type--categories-tab__name">
+        {{item.display_name}}
+    </h1>
+    <div class="paragraph--type--categories-tab__utilities">
+      {% for segments in item.product_segments %}
+        <div class="paragraph--type--categories-tab__utilities--item">
+            {{ include("@saintgobanpam/templates/paragraphs/paragraph--categories-tab/_card--icons.html.twig", { 'icon': segments.id, 'color': '#E14705' }) }}
+        </div>
+      {% endfor %}
+    </div>
+</article>

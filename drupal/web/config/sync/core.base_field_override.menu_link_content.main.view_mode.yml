@@ -1,0 +1,20 @@
+uuid: 4e451e88-e456-447f-ac6e-de040d6b9562
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - system.menu.main
+  module:
+    - menu_item_extras
+id: menu_link_content.main.view_mode
+field_name: view_mode
+entity_type: menu_link_content
+bundle: main
+label: 'Modo de exibição'
+description: 'Per item view mode selector.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

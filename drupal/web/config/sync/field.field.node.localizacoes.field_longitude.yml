@@ -1,0 +1,19 @@
+uuid: 4d1ec5cd-6b4f-4251-be0b-57317ec0ec65
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_longitude
+    - node.type.localizacoes
+id: node.localizacoes.field_longitude
+field_name: field_longitude
+entity_type: node
+bundle: localizacoes
+label: Longitude
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

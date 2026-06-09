@@ -1,0 +1,21 @@
+uuid: 75f2ae1c-aa46-4dbe-8192-dee83fcab5bc
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_icon
+    - paragraphs.paragraphs_type.overflowing_section
+  module:
+    - options
+id: paragraph.overflowing_section.field_icon
+field_name: field_icon
+entity_type: paragraph
+bundle: overflowing_section
+label: 'Cta Icon'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_integer

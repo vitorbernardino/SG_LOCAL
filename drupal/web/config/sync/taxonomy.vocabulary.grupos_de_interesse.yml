@@ -1,0 +1,9 @@
+uuid: 61df419c-7d2d-4e36-847b-228edaec250d
+langcode: pt-br
+status: true
+dependencies: {  }
+name: 'Grupos de Interesse'
+vid: grupos_de_interesse
+description: null
+weight: 0
+new_revision: false

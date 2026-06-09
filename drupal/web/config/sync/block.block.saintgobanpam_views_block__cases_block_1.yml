@@ -1,0 +1,29 @@
+uuid: 467d3b72-62df-4495-bcc2-9edf5ead0f08
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - views.view.cases
+  module:
+    - system
+    - views
+  theme:
+    - saintgobanpam
+id: saintgobanpam_views_block__cases_block_1
+theme: saintgobanpam
+region: content
+weight: -12
+provider: null
+plugin: 'views_block:cases-block_1'
+settings:
+  id: 'views_block:cases-block_1'
+  label: ''
+  label_display: visible
+  provider: views
+  views_label: ''
+  items_per_page: null
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /casos-de-sucesso

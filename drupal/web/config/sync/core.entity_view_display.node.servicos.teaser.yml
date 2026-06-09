@@ -1,0 +1,40 @@
+uuid: ea6d6024-e7d2-4985-adcd-52d2b2a60c76
+langcode: pt-br
+status: false
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.servicos.body
+    - field.field.node.servicos.field_conteudo
+    - field.field.node.servicos.field_imagem
+    - node.type.servicos
+  module:
+    - text
+    - user
+id: node.servicos.teaser
+targetEntityType: node
+bundle: servicos
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+  sharing_buttons:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_conteudo: true
+  field_imagem: true
+  langcode: true

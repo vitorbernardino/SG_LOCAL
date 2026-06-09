@@ -1,0 +1,12 @@
+name: Custom Login Url
+type: module
+description: 'Back office custom url Security'
+core_version_requirement: ^9 || ^10 || ^11
+package: Security
+dependencies:
+  - drupal:user
+
+# Information added by Drupal.org packaging script on 2026-02-11
+version: '2.1.0'
+project: 'custom_login_url'
+datestamp: 1770833001

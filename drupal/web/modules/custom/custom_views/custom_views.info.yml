@@ -1,0 +1,9 @@
+name: "Custom Views"
+type: module
+description: "Adds custom pagination information to Views REST API."
+core_version_requirement: ^10 || ^11
+package: Saintgobain
+dependencies:
+  - drupal:views
+  - drupal:rest
+  - drupal:serialization

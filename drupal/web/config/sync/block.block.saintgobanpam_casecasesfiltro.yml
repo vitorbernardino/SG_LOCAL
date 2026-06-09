@@ -1,0 +1,28 @@
+uuid: dc78a9a6-a3f9-4592-b136-72fce1b17c3b
+langcode: pt-br
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:5ef94c5d-5b6d-4b1f-a0ab-cef56e9d5ae7'
+  module:
+    - block_content
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_casecasesfiltro
+theme: saintgobanpam
+region: content
+weight: -19
+provider: null
+plugin: 'block_content:5ef94c5d-5b6d-4b1f-a0ab-cef56e9d5ae7'
+settings:
+  id: 'block_content:5ef94c5d-5b6d-4b1f-a0ab-cef56e9d5ae7'
+  label: 'Case - Cases (Filtro)'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/case/*'

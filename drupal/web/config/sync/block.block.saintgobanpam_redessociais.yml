@@ -1,0 +1,28 @@
+uuid: d65b3200-2318-4102-a71a-5e459e6abb0a
+langcode: pt-br
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:5e57671e-b63c-4e14-9c90-f007424e113b'
+  module:
+    - block_content
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_redessociais
+theme: saintgobanpam
+region: footer_col_1
+weight: -6
+provider: null
+plugin: 'block_content:5e57671e-b63c-4e14-9c90-f007424e113b'
+settings:
+  id: 'block_content:5e57671e-b63c-4e14-9c90-f007424e113b'
+  label: 'Redes Sociais'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: /login

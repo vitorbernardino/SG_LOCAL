@@ -1,0 +1,20 @@
+uuid: a1cb6849-c9df-4b6d-94a0-8d70d901a66c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.servicos
+  module:
+    - metatag
+id: node.servicos.metatag
+field_name: metatag
+entity_type: node
+bundle: servicos
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

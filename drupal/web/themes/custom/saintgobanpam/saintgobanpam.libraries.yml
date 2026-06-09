@@ -1,0 +1,264 @@
+global-styling:
+  dependencies:
+    - core/drupal.dialog
+    - core/jquery
+    - core/drupal
+  js:
+    //cdnjs.cloudflare.com/ajax/libs/jquery.inputmask/5.0.8/jquery.inputmask.min.js:
+      {}
+    assets/js/scripts.js: {}
+  css:
+    theme:
+      assets/css/main.css: {}
+
+slickcarousel:
+  dependencies:
+    - core/jquery
+    - core/drupal
+  js:
+    assets/js/jquery-type-polyfill.js: { weight: -10 }
+    //cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js: {}
+  css:
+    component:
+      //cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.min.css:
+        {}
+      //cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css: {}
+
+yu2fvl:
+  dependencies:
+    - core/jquery
+  css:
+    theme:
+      assets/css/jquery.yu2fvl.css: {}
+  js:
+    assets/js/jquery.yu2fvl.min.js: {}
+
+fileUpload:
+  dependencies:
+    - core/jquery
+  css:
+    theme:
+      assets/css/fileUpload.css: {}
+  js:
+    assets/js/fileUpload.js: {}
+
+gallery:
+  dependencies:
+    - core/jquery
+  js:
+    templates/components/gallery/scripts.js: {}
+
+testimonials:
+  dependencies:
+    - core/jquery
+  js:
+    templates/components/testimonials/scripts.js: {}
+
+hamburgers:
+  css:
+    theme:
+      assets/css/hamburgers.min.css: {}
+
+bootstrap:
+  dependencies:
+    - core/jquery
+  js:
+    //cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.1/js/bootstrap.min.js: {}
+  css:
+    component:
+      //cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.1/css/bootstrap.min.css: {}
+      //cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.1/css/bootstrap-grid.min.css:
+        {}
+      //cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.1/css/bootstrap-reboot.min.css:
+        {}
+      //cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.1/css/bootstrap-utilities.min.css:
+        {}
+
+custom-scrollbar:
+  dependencies:
+    - core/jquery
+  js:
+    //cdnjs.cloudflare.com/ajax/libs/malihu-custom-scrollbar-plugin/3.1.5/jquery.mCustomScrollbar.min.js:
+      {}
+  css:
+    component:
+      //cdnjs.cloudflare.com/ajax/libs/malihu-custom-scrollbar-plugin/3.1.5/jquery.mCustomScrollbar.min.css:
+        {}
+
+page--a-sanintgobam-canalizacao:
+  dependencies:
+    - core/jquery
+  js:
+    templates/page/page--a-sanintgobam-canalizacao/scripts.js: {}
+
+page--trabalhe-conosco:
+  dependencies:
+    - core/jquery
+  js:
+    templates/page/page--trabalhe-conosco/scripts.js: {}
+
+page--cases:
+  dependencies:
+    - core/jquery
+  js:
+    templates/page/page--cases/scripts.js: {}
+
+paragraph--media-block:
+  dependencies:
+    - core/jquery
+  js:
+    templates/paragraphs/paragraph--media-block/scripts.js: {}
+
+paragraph--accordion-block:
+  dependencies:
+    - core/jquery
+  js:
+    templates/paragraphs/paragraph--accordion-block/scripts.js: {}
+
+paragraph--carousel-block:
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - saintgobanpam/slickcarousel
+  js:
+    templates/paragraphs/paragraph--carousel-block/scripts.js: {}
+
+field--node--field-depoimentos:
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - saintgobanpam/slickcarousel
+  js:
+    templates/fields/field--node--field-depoimentos/scripts.js: {}
+
+page--produtos:
+  dependencies:
+    - core/jquery
+  js:
+    templates/page/page--produtos/scripts.js: {}
+    templates/block/block--saintgobanpam-filtrodeprodutos/scripts.js:
+      { attributes: { type: module } }
+
+field--node--field-galeria:
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - saintgobanpam/slickcarousel
+  js:
+    templates/fields/field--node--field-galeria/scripts.js: {}
+
+paragraph--tabbed-section:
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - core/once
+    - saintgobanpam/slickcarousel
+  js:
+    templates/paragraphs/paragraph--tabbed-section/scripts.js: {}
+
+paragraph--centered-galery:
+  dependencies:
+    - core/jquery
+    - core/drupal
+    - core/once
+    - saintgobanpam/slickcarousel
+    - saintgobanpam/glide-js
+  js:
+    templates/paragraphs/paragraph--centered-galery/scripts.js: {}
+
+paragraph--suspended-banner:
+  dependencies:
+    - core/jquery
+  js:
+    templates/paragraphs/paragraph--suspended-banner/scripts.js: {}
+
+node-pam-academia:
+  dependencies:
+    - core/jquery
+  js:
+    templates/node/node--modulos-pam-academia/scripts.js: {}
+
+paragraph--header-with-slider:
+  dependencies:
+    - core/jquery
+  js:
+    templates/paragraphs/paragraph--header-with-slider/scripts.js: {}
+
+paragraph--products-showcase:
+  dependencies:
+    - core/jquery
+  js:
+    templates/paragraphs/paragraph--products-showcase/scripts.js:
+      { attributes: { type: module } }
+
+paragraph--video-carousel:
+  dependencies:
+    - core/jquery
+  js:
+    templates/paragraphs/paragraph--video-carousel/scripts.js: {}
+
+paragraph--tiles-section:
+  dependencies:
+    - core/jquery
+  js:
+    templates/paragraphs/paragraph--tiles-section/scripts.js: {}
+
+glide-js:
+  dependencies:
+    - core/jquery
+  js:
+    https://unpkg.com/@glidejs/glide@3.6.0/dist/glide.js: {}
+  css:
+    component:
+      https://cdn.jsdelivr.net/npm/@glidejs/glide/dist/css/glide.core.css: {}
+      https://cdn.jsdelivr.net/npm/@glidejs/glide/dist/css/glide.theme.css: {}
+
+paragraph--categories-tab:
+  dependencies:
+    - core/jquery
+  js:
+    templates/paragraphs/paragraph--categories-tab/scripts.js: {}
+
+paragraph--contact-sidebar:
+  dependencies:
+    - core/jquery
+  js:
+    templates/paragraphs/paragraph--contact-sidebar/scripts.js: {}
+
+paragraph--contact-channels:
+  dependencies:
+    - core/jquery
+  js:
+    templates/paragraphs/paragraph--contact-channels/scripts.js: {}
+
+paragraph--tab-form-subject:
+  dependencies:
+    - core/jquery
+  js:
+    templates/paragraphs/paragraph--tab-form-subject/scripts.js: {}
+
+map-location:
+  dependencies:
+    - core/jquery
+  js:
+    templates/block/block--views-exposed-filter-block--localizacao-block-1/scripts.js:
+      {}
+
+paragraph--section-download:
+  dependencies:
+    - core/jquery
+  js:
+    templates/paragraphs/paragraph--section-download/scripts.js:
+      { attributes: { type: module } }
+
+paragraph--slider-hero:
+  dependencies:
+    - core/jquery
+  js:
+    templates/paragraphs/paragraph--slider-hero/scripts.js: {}
+
+paragraph--recrut-ai-jobs:
+  dependencies:
+    - core/jquery
+  js:
+    templates/paragraphs/paragraph--recrut-ai-jobs/scripts.js: {}

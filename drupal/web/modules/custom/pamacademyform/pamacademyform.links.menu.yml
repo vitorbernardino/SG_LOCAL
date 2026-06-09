@@ -1,0 +1,13 @@
+pamacademyform.admin_settings_link:
+  title: PAM Academy Settings
+  description: Control display of PAM Academy Form
+  route_name: pamacademyform.admin_settings
+  parent: system.admin_config_content
+  weight: 10
+
+pamacademyform.report_link:
+  title: PAM Academy Subscriptions List
+  description: View PAM Academy Form Subscriptions list
+  route_name: pamacademyform.reports
+  parent: system.admin_reports
+  weight: -5

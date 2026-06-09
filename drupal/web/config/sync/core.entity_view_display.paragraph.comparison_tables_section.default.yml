@@ -1,0 +1,77 @@
+uuid: 9144fa6b-38d2-4b77-8f90-2ab660d48e50
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.comparison_tables_section.field_left_table_image
+    - field.field.paragraph.comparison_tables_section.field_left_table_title
+    - field.field.paragraph.comparison_tables_section.field_left_table_values
+    - field.field.paragraph.comparison_tables_section.field_right_table_image
+    - field.field.paragraph.comparison_tables_section.field_right_table_title
+    - field.field.paragraph.comparison_tables_section.field_right_table_values
+    - field.field.paragraph.comparison_tables_section.field_section_id
+    - paragraphs.paragraphs_type.comparison_tables_section
+  module:
+    - key_value_field
+id: paragraph.comparison_tables_section.default
+targetEntityType: paragraph
+bundle: comparison_tables_section
+mode: default
+content:
+  field_left_table_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_left_table_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_left_table_values:
+    type: key_value_field_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_right_table_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_right_table_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_right_table_values:
+    type: key_value_field_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

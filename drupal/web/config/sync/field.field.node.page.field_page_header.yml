@@ -1,0 +1,31 @@
+uuid: 86c09d82-7dc8-4769-9986-788176ff06d5
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_page_header
+    - node.type.page
+    - paragraphs.paragraphs_type.page_header
+  module:
+    - entity_reference_revisions
+id: node.page.field_page_header
+field_name: field_page_header
+entity_type: node
+bundle: page
+label: 'Page Header'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      page_header: page_header
+    negate: 0
+    target_bundles_drag_drop:
+      page_header:
+        weight: 2
+        enabled: true
+field_type: entity_reference_revisions

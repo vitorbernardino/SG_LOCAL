@@ -1,0 +1,20 @@
+uuid: 505720b4-96ac-4957-ae5b-31eb8ecce96f
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - media.type.audio
+id: media.audio.uid
+field_name: uid
+entity_type: media
+bundle: audio
+label: 'Escrito por'
+description: 'O ID do usuário do autor.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: 'Drupal\media\Entity\Media::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

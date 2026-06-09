@@ -1,0 +1,18 @@
+uuid: 07a1624a-9464-4ef4-838b-92ad32936487
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - media.type.audio
+id: media.audio.created
+field_name: created
+entity_type: media
+bundle: audio
+label: 'Escrito em'
+description: 'A hora que o item de mídia foi criado.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: 'Drupal\media\Entity\Media::getRequestTime'
+settings: {  }
+field_type: created

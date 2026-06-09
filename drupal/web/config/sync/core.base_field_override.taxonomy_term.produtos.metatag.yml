@@ -1,0 +1,20 @@
+uuid: 5472a73d-1b74-4291-a53b-6841e7af6ed2
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.produtos
+  module:
+    - metatag
+id: taxonomy_term.produtos.metatag
+field_name: metatag
+entity_type: taxonomy_term
+bundle: produtos
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

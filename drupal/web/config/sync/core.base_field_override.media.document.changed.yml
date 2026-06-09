@@ -1,0 +1,18 @@
+uuid: 47630d96-51a4-41ef-8a13-827453eba81a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - media.type.document
+id: media.document.changed
+field_name: changed
+entity_type: media
+bundle: document
+label: Alterado
+description: 'A hora que o item de mídia foi editado pela última vez.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

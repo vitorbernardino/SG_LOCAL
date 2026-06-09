@@ -1,0 +1,20 @@
+uuid: fe10bdc8-17c9-41e2-b0f9-01fd19017ebe
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - media.type.video
+  module:
+    - path
+id: media.video.path
+field_name: path
+entity_type: media
+bundle: video
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

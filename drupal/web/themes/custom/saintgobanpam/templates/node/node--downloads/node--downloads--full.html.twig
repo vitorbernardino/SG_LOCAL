@@ -1,0 +1,11 @@
+{% block content %}
+<div class="container page-view-buscar-no-site__wrapper search-download">
+  <div>
+    {{content.body}}
+  </div>
+  <div id="download-search-item" class="download-search-item" data-tipo="{{content.field_tipo_de_download[0]['#title']}}">
+    {{ content.field_arquivo }}
+  </div>
+</div>
+
+{% endblock %}

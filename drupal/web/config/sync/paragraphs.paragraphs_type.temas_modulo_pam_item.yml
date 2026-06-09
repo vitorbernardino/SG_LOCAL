@@ -1,0 +1,10 @@
+uuid: a288074b-8601-42aa-9643-d251dde8d1e7
+langcode: pt-br
+status: true
+dependencies: {  }
+id: temas_modulo_pam_item
+label: 'Temas Modulo PAM - Item'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

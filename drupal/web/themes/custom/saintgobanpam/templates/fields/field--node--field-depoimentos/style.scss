@@ -1,0 +1,13 @@
+.testimonials {
+    &.carousel {
+        margin-top: 48px;
+        .slick-list {
+            margin: 0 -16px;
+            .slick-track {
+                .slick-slide {
+                    padding: 0 16px;
+                }
+            }
+        }
+    }
+}

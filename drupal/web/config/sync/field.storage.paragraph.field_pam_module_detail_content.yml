@@ -1,0 +1,19 @@
+uuid: 891827cf-42d6-4181-afab-bb1596685b36
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - text
+id: paragraph.field_pam_module_detail_content
+field_name: field_pam_module_detail_content
+entity_type: paragraph
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

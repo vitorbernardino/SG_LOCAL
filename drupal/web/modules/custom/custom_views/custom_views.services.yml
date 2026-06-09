@@ -1,0 +1,5 @@
+services:
+  custom_views.views_style.custom_json_api:
+    class: Drupal\custom_views\Plugin\views\style\CustomJsonApi
+    tags:
+      - { name: views.style, id: custom_json_api }

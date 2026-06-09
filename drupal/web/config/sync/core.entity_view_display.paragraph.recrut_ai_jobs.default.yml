@@ -1,0 +1,92 @@
+uuid: 70785037-5169-4aa1-8fd5-3deb8fada5e9
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.recrut_ai_jobs.field_bottom_space
+    - field.field.paragraph.recrut_ai_jobs.field_filter_label
+    - field.field.paragraph.recrut_ai_jobs.field_mobile_bottom_space
+    - field.field.paragraph.recrut_ai_jobs.field_mobile_upper_space
+    - field.field.paragraph.recrut_ai_jobs.field_section_description
+    - field.field.paragraph.recrut_ai_jobs.field_section_id
+    - field.field.paragraph.recrut_ai_jobs.field_section_title
+    - field.field.paragraph.recrut_ai_jobs.field_upper_space
+    - field.field.paragraph.recrut_ai_jobs.field_xml_source
+    - paragraphs.paragraphs_type.recrut_ai_jobs
+id: paragraph.recrut_ai_jobs.default
+targetEntityType: paragraph
+bundle: recrut_ai_jobs
+mode: default
+content:
+  field_bottom_space:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_filter_label:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_mobile_bottom_space:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  field_mobile_upper_space:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_section_description:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_section_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_upper_space:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_xml_source:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden: {  }

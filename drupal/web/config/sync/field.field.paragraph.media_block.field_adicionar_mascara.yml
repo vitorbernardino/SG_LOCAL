@@ -1,0 +1,23 @@
+uuid: e7478cdd-db1f-4d23-aa90-2aaa2c022b10
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_adicionar_mascara
+    - paragraphs.paragraphs_type.media_block
+id: paragraph.media_block.field_adicionar_mascara
+field_name: field_adicionar_mascara
+entity_type: paragraph
+bundle: media_block
+label: 'Adicionar Detalhe'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

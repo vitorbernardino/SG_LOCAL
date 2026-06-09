@@ -1,0 +1,30 @@
+uuid: f3981d9d-1f04-4d36-b2b0-193bc99a5327
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.field_showcase_title_alignment
+field_name: field_showcase_title_alignment
+entity_type: paragraph
+type: list_integer
+settings:
+  allowed_values:
+    -
+      value: 0
+      label: Start
+    -
+      value: 1
+      label: Center
+    -
+      value: 2
+      label: End
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

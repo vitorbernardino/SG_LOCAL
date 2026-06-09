@@ -1,0 +1,9 @@
+uuid: c3bfafb8-a0a9-4cc6-a0bb-5c24b934bd28
+langcode: pt-br
+status: true
+dependencies: {  }
+name: Aplicações
+vid: aplicacoes
+description: null
+weight: 0
+new_revision: false

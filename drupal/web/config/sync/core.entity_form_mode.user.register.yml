@@ -1,0 +1,13 @@
+uuid: 9d6249ed-1502-4b49-b84b-cc6c53890316
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - user
+_core:
+  default_config_hash: flXhTcp55yLcyy7ZLOhPGKGZobZQJdkAFVWV3LseiuI
+id: user.register
+label: Registro
+description: null
+targetEntityType: user
+cache: true

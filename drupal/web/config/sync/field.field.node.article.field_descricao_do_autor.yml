@@ -1,0 +1,19 @@
+uuid: f48baf0b-ca48-4a67-b18c-aa2665005576
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_descricao_do_autor
+    - node.type.article
+id: node.article.field_descricao_do_autor
+field_name: field_descricao_do_autor
+entity_type: node
+bundle: article
+label: 'Descrição do Autor'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

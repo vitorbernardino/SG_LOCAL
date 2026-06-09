@@ -1,0 +1,22 @@
+uuid: fd4d8943-0423-402f-9e25-042dc3fc538e
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.vantagens
+id: node.vantagens.promote
+field_name: promote
+entity_type: node
+bundle: vantagens
+label: 'Promovido para a página inicial'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

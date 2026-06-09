@@ -1,0 +1,23 @@
+uuid: fb6917e6-9b46-49de-bbe6-1a80c8ad70d4
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_avaliacao
+    - node.type.testimonials
+id: node.testimonials.field_avaliacao
+field_name: field_avaliacao
+entity_type: node
+bundle: testimonials
+label: Avaliação
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: 0
+  max: 5
+  prefix: ''
+  suffix: ''
+field_type: integer

@@ -1,0 +1,13 @@
+uuid: 48da59b1-2321-4431-891c-0f4692c11070
+langcode: pt-br
+status: false
+dependencies:
+  module:
+    - user
+_core:
+  default_config_hash: mQIF_foYjmnVSr9MpcD4CTaJE_FpO1AyDd_DskztGhM
+id: user.full
+label: 'Conta de usuário'
+description: ''
+targetEntityType: user
+cache: true

@@ -1,0 +1,28 @@
+uuid: 1c42f9e4-48f1-492a-99e6-5fbe3a063d1e
+langcode: pt-br
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:e70f24c3-a3a5-41e3-9436-df64f69d678c'
+  module:
+    - block_content
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_contatos
+theme: saintgobanpam
+region: footer_col_3
+weight: -7
+provider: null
+plugin: 'block_content:e70f24c3-a3a5-41e3-9436-df64f69d678c'
+settings:
+  id: 'block_content:e70f24c3-a3a5-41e3-9436-df64f69d678c'
+  label: 'Fale com a gente'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: /login

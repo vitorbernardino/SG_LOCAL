@@ -1,0 +1,28 @@
+uuid: 2fb72548-4d65-4027-b6e5-77784f6adf3e
+langcode: pt-br
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:531e7af5-5853-4464-8cee-5877f2641527'
+  module:
+    - block_content
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_destaquedeprodutos
+theme: saintgobanpam
+region: sidebar_produtos
+weight: 0
+provider: null
+plugin: 'block_content:531e7af5-5853-4464-8cee-5877f2641527'
+settings:
+  id: 'block_content:531e7af5-5853-4464-8cee-5877f2641527'
+  label: 'Destaque de Produtos'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /produtos

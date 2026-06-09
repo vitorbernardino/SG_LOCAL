@@ -1,0 +1,9 @@
+uuid: a1a3eacb-0d92-44bc-8690-5ebf06e755ad
+langcode: pt-br
+status: true
+dependencies: {  }
+name: Serviços
+vid: servicos
+description: null
+weight: 0
+new_revision: false

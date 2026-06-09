@@ -1,0 +1,20 @@
+uuid: d189f8af-3462-4c2c-8119-cf407d797d62
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.pais
+  module:
+    - path
+id: taxonomy_term.pais.path
+field_name: path
+entity_type: taxonomy_term
+bundle: pais
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

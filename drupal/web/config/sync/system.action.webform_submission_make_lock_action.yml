@@ -1,0 +1,13 @@
+uuid: 8a6d39e6-c3c7-4df5-b0e6-34b94ce0ea3e
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - webform
+_core:
+  default_config_hash: MKmZlPRk3OJKNcYdYxSeZGQUh7LMah6MRShfkzch4bk
+id: webform_submission_make_lock_action
+label: 'Travar submissão'
+type: webform_submission
+plugin: webform_submission_make_lock_action
+configuration: {  }

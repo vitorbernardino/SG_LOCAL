@@ -1,0 +1,39 @@
+uuid: d03bb676-68b3-48c2-bb9c-f9a97bd9aa33
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_conteudo
+    - node.type.article
+    - node.type.downloads
+    - node.type.servicos
+    - node.type.testimonials
+    - node.type.timeline
+    - node.type.vantagens
+    - paragraphs.paragraphs_type.carousel_block
+id: paragraph.carousel_block.field_conteudo
+field_name: field_conteudo
+entity_type: paragraph
+bundle: carousel_block
+label: Conteúdo
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      article: article
+      downloads: downloads
+      servicos: servicos
+      testimonials: testimonials
+      timeline: timeline
+      vantagens: vantagens
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: article
+field_type: entity_reference

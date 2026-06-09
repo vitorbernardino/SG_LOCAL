@@ -1,0 +1,19 @@
+uuid: 384fcf6e-3c6e-4e36-893a-c907248a28b2
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_right_table_title
+    - paragraphs.paragraphs_type.comparison_tables_section
+id: paragraph.comparison_tables_section.field_right_table_title
+field_name: field_right_table_title
+entity_type: paragraph
+bundle: comparison_tables_section
+label: 'Right Table Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

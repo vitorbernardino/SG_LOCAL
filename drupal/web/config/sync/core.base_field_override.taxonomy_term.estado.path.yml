@@ -1,0 +1,20 @@
+uuid: a5de5f87-447e-412b-9c6f-77b7215685af
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.estado
+  module:
+    - path
+id: taxonomy_term.estado.path
+field_name: path
+entity_type: taxonomy_term
+bundle: estado
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

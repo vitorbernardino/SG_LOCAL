@@ -1,0 +1,18 @@
+uuid: 593eaf73-b6f3-4793-8dfb-b0883696b74e
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.contact_sidebar
+id: paragraph.contact_sidebar.created
+field_name: created
+entity_type: paragraph
+bundle: contact_sidebar
+label: 'Escrito em'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

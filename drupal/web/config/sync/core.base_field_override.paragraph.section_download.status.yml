@@ -1,0 +1,22 @@
+uuid: 9c569a58-9d2b-49f0-be2f-db8dfb4ed5f2
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.section_download
+id: paragraph.section_download.status
+field_name: status
+entity_type: paragraph
+bundle: section_download
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

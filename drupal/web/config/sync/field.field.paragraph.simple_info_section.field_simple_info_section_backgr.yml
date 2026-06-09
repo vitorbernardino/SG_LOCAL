@@ -1,0 +1,29 @@
+uuid: 2a9fc377-e369-4989-9049-117a58ba66a6
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_simple_info_section_backgr
+    - media.type.image
+    - paragraphs.paragraphs_type.simple_info_section
+id: paragraph.simple_info_section.field_simple_info_section_backgr
+field_name: field_simple_info_section_backgr
+entity_type: paragraph
+bundle: simple_info_section
+label: 'Simple Info Section Background'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

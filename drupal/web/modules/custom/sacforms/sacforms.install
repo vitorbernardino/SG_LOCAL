@@ -1,0 +1,524 @@
+<?php
+
+/**
+ * @file
+ * Manage database
+ */
+
+function sacforms_schema() {
+  $schema['doubtsform'] = [
+    'description' => 'Stores submissions to PAM SAC Form.',
+    'fields' => [
+      'id' => [
+          'description' =>  'The primary key',
+          'type' =>  'serial',
+          'size' =>  'small',
+          'unsigned' =>  TRUE,
+          'not null' => TRUE,
+      ],
+      'uid' => [
+          'description' =>  'The {users}.uid that added this register',
+          'type' =>  'int',
+          'not null' => TRUE,
+          'default' => 0,
+      ],
+      'nid' => [
+          'description' =>  'The {node}.uid that added this register',
+          'type' =>  'int',
+          'unsigned' =>  TRUE,
+          'not null' => TRUE,
+          'default' => 0,
+      ],
+      'name' => [
+          'description' =>  'User\'s name',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'company_name' => [
+          'description' =>  'Company\'s name',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'phone' => [
+          'description' =>  'User\'s phone',
+          'type' =>  'varchar',
+          'length' => 30,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'email' => [
+          'description' =>  'User\'s email',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'market' => [
+          'description' =>  'User\'s market',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'segment' => [
+          'description' =>  'User\'s segment',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'type' => [
+          'description' =>  'User\'s segment',
+          'type' =>  'varchar',
+          'length' => 1,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'subject' => [
+          'description' =>  'User\'s segment',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'message' => [
+          'description' =>  'User\'s segment',
+          'type' =>  'text',
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'created' => [
+          'description' =>  'Timestamp for when the register was created',
+          'type' =>  'int',
+          'not null' => TRUE,
+          'default' => 0,
+      ],
+    ],
+    'primary key' => ['id'],
+    'indexes' => [
+        'node' => ['nid'],
+        'node_user' => ['nid', 'uid'],
+    ],
+  ];
+
+  $schema['doubtsform_enabled'] = [
+    'description' => 'Stores submissions to PAM Academy courses.',
+    'fields' => [
+      'nid' => [
+        'description' =>  'The {node}.uid that has the form enabled',
+        'type' =>  'int',
+        'unsigned' =>  TRUE,
+        'not null' => TRUE,
+        'default' => 0,
+      ],
+    ],
+    'primary key' => ['nid'],
+  ];
+
+  $schema['pamquoteform'] = [
+    'description' => 'Stores submissions to PAM Price Form.',
+    'fields' => [
+      'id' => [
+          'description' =>  'The primary key',
+          'type' =>  'serial',
+          'size' =>  'small',
+          'unsigned' =>  TRUE,
+          'not null' => TRUE,
+      ],
+      'uid' => [
+          'description' =>  'The {users}.uid that added this register',
+          'type' =>  'int',
+          'not null' => TRUE,
+          'default' => 0,
+      ],
+      'nid' => [
+          'description' =>  'The {node}.uid that added this register',
+          'type' =>  'int',
+          'unsigned' =>  TRUE,
+          'not null' => TRUE,
+          'default' => 0,
+      ],
+      'name' => [
+          'description' =>  'User\'s name',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'company_name' => [
+          'description' =>  'Company\'s name',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'phone' => [
+          'description' =>  'User\'s phone',
+          'type' =>  'varchar',
+          'length' => 30,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'email' => [
+          'description' =>  'User\'s email',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'market' => [
+          'description' =>  'User\'s market',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'segment' => [
+          'description' =>  'User\'s segment',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'type' => [
+          'description' =>  'User\'s request type',
+          'type' =>  'varchar',
+          'length' => 1,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'project_name' => [
+          'description' =>  'User\'s project',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'start_forecast' => [
+          'description' =>  'User\'s project start',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'cep' => [
+          'description' =>  'User\'s project start',
+          'type' =>  'varchar',
+          'length' => 30,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'country' => [
+          'description' =>  'User\'s country',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'state' => [
+          'description' =>  'User\'s state',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'message' => [
+          'description' =>  'User\'s message',
+          'type' =>  'text',
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'document' => [
+          'description' =>  'User\'s document',
+          'type' =>  'text',
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'created' => [
+          'description' =>  'Timestamp for when the register was created',
+          'type' =>  'int',
+          'not null' => TRUE,
+          'default' => 0,
+      ],
+    ],
+    'primary key' => ['id'],
+    'indexes' => [
+        'node' => ['nid'],
+        'node_user' => ['nid', 'uid'],
+    ],
+  ];
+
+  $schema['pamquoteform_enabled'] = [
+    'description' => 'Stores submissions to PAM Academy courses.',
+    'fields' => [
+      'nid' => [
+        'description' =>  'The {node}.uid that has the form enabled',
+        'type' =>  'int',
+        'unsigned' =>  TRUE,
+        'not null' => TRUE,
+        'default' => 0,
+      ],
+    ],
+    'primary key' => ['nid'],
+  ];
+
+  $schema['pamothersform'] = [
+    'description' => 'Stores submissions to PAM Other Form.',
+    'fields' => [
+      'id' => [
+          'description' =>  'The primary key',
+          'type' =>  'serial',
+          'size' =>  'small',
+          'unsigned' =>  TRUE,
+          'not null' => TRUE,
+      ],
+      'uid' => [
+          'description' =>  'The {users}.uid that added this register',
+          'type' =>  'int',
+          'not null' => TRUE,
+          'default' => 0,
+      ],
+      'nid' => [
+          'description' =>  'The {node}.uid that added this register',
+          'type' =>  'int',
+          'unsigned' =>  TRUE,
+          'not null' => TRUE,
+          'default' => 0,
+      ],
+      'name' => [
+          'description' =>  'User\'s name',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'company_name' => [
+          'description' =>  'Company\'s name',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'phone' => [
+          'description' =>  'User\'s phone',
+          'type' =>  'varchar',
+          'length' => 30,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'email' => [
+          'description' =>  'User\'s email',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'market' => [
+          'description' =>  'User\'s market',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'segment' => [
+          'description' =>  'User\'s segment',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'message' => [
+          'description' =>  'User\'s segment',
+          'type' =>  'text',
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'created' => [
+          'description' =>  'Timestamp for when the register was created',
+          'type' =>  'int',
+          'not null' => TRUE,
+          'default' => 0,
+      ],
+    ],
+    'primary key' => ['id'],
+    'indexes' => [
+        'node' => ['nid'],
+        'node_user' => ['nid', 'uid'],
+    ],
+  ];
+
+  $schema['pamothersform_enabled'] = [
+    'description' => 'Stores submissions to PAM Academy courses.',
+    'fields' => [
+      'nid' => [
+        'description' =>  'The {node}.uid that has the form enabled',
+        'type' =>  'int',
+        'unsigned' =>  TRUE,
+        'not null' => TRUE,
+        'default' => 0,
+      ],
+    ],
+    'primary key' => ['nid'],
+  ];
+
+  $schema['pampartnerform'] = [
+    'description' => 'Stores submissions to PAM Other Form.',
+    'fields' => [
+      'id' => [
+          'description' =>  'The primary key',
+          'type' =>  'serial',
+          'size' =>  'small',
+          'unsigned' =>  TRUE,
+          'not null' => TRUE,
+      ],
+      'uid' => [
+          'description' =>  'The {users}.uid that added this register',
+          'type' =>  'int',
+          'not null' => TRUE,
+          'default' => 0,
+      ],
+      'nid' => [
+          'description' =>  'The {node}.uid that added this register',
+          'type' =>  'int',
+          'unsigned' =>  TRUE,
+          'not null' => TRUE,
+          'default' => 0,
+      ],
+      'name' => [
+          'description' =>  'User\'s name',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'company_name' => [
+          'description' =>  'Company\'s name',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'phone' => [
+          'description' =>  'User\'s phone',
+          'type' =>  'varchar',
+          'length' => 30,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'email' => [
+          'description' =>  'User\'s email',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'cnpj' => [
+          'description' =>  'User\'s cnpj',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'role' => [
+          'description' =>  'User\'s cnpj',
+          'type' =>  'varchar',
+          'length' => 130,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'cep' => [
+          'description' =>  'User\'s segment',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'interest' => [
+          'description' =>  'User\'s segment',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'message' => [
+        'description' =>  'User\'s segment',
+        'type' =>  'text',
+        'not null' => FALSE,
+        'default' => '',
+      ],
+      'subject' => [
+          'description' =>  'User\'s subject',
+          'type' =>  'varchar',
+          'length' => 100,
+          'not null' => FALSE,
+          'default' => '',
+      ],
+      'created' => [
+          'description' =>  'Timestamp for when the register was created',
+          'type' =>  'int',
+          'not null' => TRUE,
+          'default' => 0,
+      ],
+    ],
+    'primary key' => ['id'],
+    'indexes' => [
+        'node' => ['nid'],
+        'node_user' => ['nid', 'uid'],
+    ],
+  ];
+
+  $schema['pampartnerform_enabled'] = [
+    'description' => 'Stores submissions to PAM Academy courses.',
+    'fields' => [
+      'nid' => [
+        'description' =>  'The {node}.uid that has the form enabled',
+        'type' =>  'int',
+        'unsigned' =>  TRUE,
+        'not null' => TRUE,
+        'default' => 0,
+      ],
+    ],
+    'primary key' => ['nid'],
+  ];
+
+  return $schema;
+}
+
+function sacforms_update_8001() {
+  $schema = \Drupal::database()->schema();
+
+  if($schema->tableExists('doubtsform')) {
+    $schema->addField('doubtsform', 'acting', [
+      'description' =>  'User\'s acting',
+      'type' =>  'varchar',
+      'length' => 40,
+      'not null' => FALSE,
+      'default' => '',
+    ]);
+  }
+
+  if($schema->tableExists('pamquoteform')) {
+    $schema->addField('pamquoteform', 'acting', [
+      'description' =>  'User\'s acting',
+      'type' =>  'varchar',
+      'length' => 40,
+      'not null' => FALSE,
+      'default' => '',
+    ]);
+  }
+
+  if($schema->tableExists('pamothersform')) {
+    $schema->addField('pamothersform', 'acting', [
+      'description' =>  'User\'s acting',
+      'type' =>  'varchar',
+      'length' => 40,
+      'not null' => FALSE,
+      'default' => '',
+    ]);
+  }
+
+}

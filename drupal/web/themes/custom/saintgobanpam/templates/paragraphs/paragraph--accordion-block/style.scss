@@ -1,0 +1,32 @@
+.paragraph--type--accordion-block {
+  [class*="container"] {
+    > div {
+      &:first-of-type {
+        padding-right: 60px;
+        @media screen and (min-width: $screen-md-min) {
+          padding-right: 119px;
+        }
+      }
+    }
+  }
+  .paragraph--type--accordion-item {
+    cursor: pointer;
+    border-bottom: 1px color(black, light) solid;
+    .title {
+      font-weight: 500;
+      @include toRem(font-size, 20);
+      @media (max-width: 768px) {
+        width: 83%;
+      }
+    }
+    .text-wrapper {
+      padding-bottom: 12px;
+    }
+    &.active {
+      svg {
+        transform: rotate(180deg);
+        transform-origin: center;
+      }
+    }
+  }
+}

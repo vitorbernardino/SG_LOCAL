@@ -1,0 +1,14 @@
+{{ attach_library('saintgobanpam/field--node--field-depoimentos') }}
+
+<section class="testimonials">
+    <div class="container">
+        <h2 class="title section-title">Depoimentos sobre o projeto</h2>
+        <div class="carousel testimonials">
+            {% for item in items %}
+                <article{{ item.attributes.addClass("item field--node--field-depoimentos") }}>
+                    {{ item.content }}
+                </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>

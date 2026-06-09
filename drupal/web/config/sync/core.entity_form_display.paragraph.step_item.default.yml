@@ -1,0 +1,23 @@
+uuid: e0467fe9-349b-41ce-a5cf-5ecddc1974f3
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.step_item.field_step_item_title
+    - paragraphs.paragraphs_type.step_item
+id: paragraph.step_item.default
+targetEntityType: paragraph
+bundle: step_item
+mode: default
+content:
+  field_step_item_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

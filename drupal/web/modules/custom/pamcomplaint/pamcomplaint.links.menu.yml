@@ -1,0 +1,13 @@
+pamcomplaint.report_link:
+  title: PAM Complaint Subscriptions List
+  description: View PAM Complaint Form Subscriptions list
+  route_name: pamcomplaint.reports
+  parent: system.admin_reports
+  weight: -5
+
+pamcomplaint.admin_settings_link:
+  title: PAM Complaint Settings
+  description: Control display of PAM Complaint Form
+  route_name: pamcomplaint.admin_settings
+  parent: system.admin_config_content
+  weight: 10

@@ -1,0 +1,18 @@
+uuid: 303dc438-fe2b-4d9c-b51e-38f984505c40
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.nivel
+id: taxonomy_term.nivel.name
+field_name: name
+entity_type: taxonomy_term
+bundle: nivel
+label: Nome
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

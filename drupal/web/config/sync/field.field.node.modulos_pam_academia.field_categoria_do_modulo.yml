@@ -1,0 +1,29 @@
+uuid: 0d170a05-b970-4cae-bd71-4e6c69e4ebb4
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_categoria_do_modulo
+    - node.type.modulos_pam_academia
+    - taxonomy.vocabulary.servicos
+id: node.modulos_pam_academia.field_categoria_do_modulo
+field_name: field_categoria_do_modulo
+entity_type: node
+bundle: modulos_pam_academia
+label: 'Categoria do Modulo'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      servicos: servicos
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -1,0 +1,69 @@
+.paragraph--type--simple-list {
+  &__title {
+    font-family: "Ubuntu" !important;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 31.2px;
+    text-align: left;
+    margin-bottom: 24px;
+    color: #65686c;
+  }
+
+  &__list {
+    display: flex;
+    max-height: 150px;
+    flex-direction: column;
+    flex-wrap: wrap;
+    list-style: disc;
+
+    @media (max-width: 768px) {
+      max-height: unset;
+    }
+
+    li {
+      font-family: "Roboto" !important;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 24px;
+      text-align: left;
+      margin-bottom: 12px;
+      margin-left: 20px;
+      max-width: 33%;
+      color: #65686c;
+
+      @media (max-width: 768px) {
+        max-width: 100%;
+      }
+
+      &::marker {
+        color: #00448a;
+      }
+    }
+  }
+
+  a {
+    text-decoration: underline;
+    font-family: "Roboto" !important;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+    color: #00448a;
+    display: flex;
+    align-items: center;
+  }
+
+  a[download] {
+    &::after {
+      height: 20px;
+      margin-left: 4px;
+      line-height: 0;
+      content: url("../img/download-link.svg");
+    }
+  }
+
+  &__links {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+  }
+}

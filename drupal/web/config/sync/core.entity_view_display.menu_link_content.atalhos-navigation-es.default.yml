@@ -1,0 +1,26 @@
+uuid: 15844d5a-6d0c-4a3c-8807-61b513dd28b9
+langcode: es
+status: true
+dependencies:
+  config:
+    - field.field.menu_link_content.atalhos-navigation-es.field_icone
+    - system.menu.atalhos-navigation-es
+id: menu_link_content.atalhos-navigation-es.default
+targetEntityType: menu_link_content
+bundle: atalhos-navigation-es
+mode: default
+content:
+  children:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_icone:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  langcode: true

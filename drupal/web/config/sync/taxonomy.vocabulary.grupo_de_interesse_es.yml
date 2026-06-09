@@ -1,0 +1,9 @@
+uuid: 2da2d53e-70e4-440f-857a-80df70f85cf1
+langcode: es
+status: true
+dependencies: {  }
+name: 'Grupo de Interesse ES'
+vid: grupo_de_interesse_es
+description: null
+weight: 0
+new_revision: false

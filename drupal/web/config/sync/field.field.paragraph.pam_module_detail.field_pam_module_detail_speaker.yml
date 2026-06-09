@@ -1,0 +1,19 @@
+uuid: 0f716153-5c24-432e-8f88-401892b8de8b
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_pam_module_detail_speaker
+    - paragraphs.paragraphs_type.pam_module_detail
+id: paragraph.pam_module_detail.field_pam_module_detail_speaker
+field_name: field_pam_module_detail_speaker
+entity_type: paragraph
+bundle: pam_module_detail
+label: 'Pam Module Detail Speaker Name'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

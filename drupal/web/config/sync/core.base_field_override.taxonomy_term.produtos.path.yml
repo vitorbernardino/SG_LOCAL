@@ -1,0 +1,20 @@
+uuid: faf8656e-d583-46a8-a818-5085c59176ec
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.produtos
+  module:
+    - path
+id: taxonomy_term.produtos.path
+field_name: path
+entity_type: taxonomy_term
+bundle: produtos
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

@@ -1,0 +1,21 @@
+uuid: 425bfe75-46f9-44ba-b62f-a8d143fbbf82
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_mobile_bottom_space
+    - paragraphs.paragraphs_type.recrut_ai_jobs
+id: paragraph.recrut_ai_jobs.field_mobile_bottom_space
+field_name: field_mobile_bottom_space
+entity_type: paragraph
+bundle: recrut_ai_jobs
+label: 'Mobile Bottom Space'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 56px
+default_value_callback: ''
+settings: {  }
+field_type: string

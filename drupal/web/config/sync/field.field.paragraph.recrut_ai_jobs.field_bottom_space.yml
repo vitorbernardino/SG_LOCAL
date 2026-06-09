@@ -1,0 +1,21 @@
+uuid: fc848454-a88c-4ff9-83d7-ff463980149f
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_bottom_space
+    - paragraphs.paragraphs_type.recrut_ai_jobs
+id: paragraph.recrut_ai_jobs.field_bottom_space
+field_name: field_bottom_space
+entity_type: paragraph
+bundle: recrut_ai_jobs
+label: 'Bottom Space'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 80px
+default_value_callback: ''
+settings: {  }
+field_type: string

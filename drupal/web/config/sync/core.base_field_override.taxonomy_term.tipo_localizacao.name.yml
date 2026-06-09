@@ -1,0 +1,18 @@
+uuid: e2b0d9ab-9f58-4206-a871-3cdafd79024c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.tipo_localizacao
+id: taxonomy_term.tipo_localizacao.name
+field_name: name
+entity_type: taxonomy_term
+bundle: tipo_localizacao
+label: Nome
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

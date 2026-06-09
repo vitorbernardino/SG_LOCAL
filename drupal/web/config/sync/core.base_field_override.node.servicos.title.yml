@@ -1,0 +1,18 @@
+uuid: 2c5eb007-f1b5-40fe-9e51-03a4d46fc6a4
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.servicos
+id: node.servicos.title
+field_name: title
+entity_type: node
+bundle: servicos
+label: Título
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

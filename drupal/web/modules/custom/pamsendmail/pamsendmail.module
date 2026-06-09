@@ -1,0 +1,51 @@
+<?php
+
+use PHPMailer\PHPMailer\PHPMailer;
+use PHPMailer\PHPMailer\Exception;
+
+/**
+ * Implements hook_help().
+ */
+function my_custom_smtp_help($route_name, \Drupal\Core\Routing\RouteMatchInterface $route_match) {
+  switch ($route_name) {
+    case 'help.page.my_custom_smtp':
+      return '<p>' . t('This is a custom module to send emails using SMTP.') . '</p>';
+  }
+}
+
+/**
+ * Function to send email using SMTP settings.
+ */
+function my_custom_smtp_send_email($to, $subject, $body) {
+  // Load SMTP module settings.
+  $config = \Drupal::config('smtp.settings');
+
+  // Create a new PHPMailer instance.
+  $mail = new PHPMailer(true);
+
+  try {
+    // Server settings.
+    $mail->isSMTP();
+    $mail->Host = $config->get('smtp_host');
+    $mail->SMTPAuth = true;
+    $mail->Username = $config->get('smtp_username');
+    $mail->Password = $config->get('smtp_password');
+    $mail->SMTPSecure = $config->get('smtp_protocol');
+    $mail->Port = $config->get('smtp_port');
+
+    // Recipients.
+    $mail->setFrom($config->get('smtp_from'), 'Your Name');
+    $mail->addAddress($to);
+
+    // Content.
+    $mail->isHTML(true);
+    $mail->Subject = $subject;
+    $mail->Body = $body;
+
+    // Send the email.
+    $mail->send();
+    \Drupal::messenger()->addMessage(t('Email has been sent.'));
+  } catch (Exception $e) {
+    \Drupal::messenger()->addError(t('Email could not be sent. Mailer Error: %error', ['%error' => $mail->ErrorInfo]));
+  }
+}

@@ -1,0 +1,5 @@
+name: "Key value field"
+type: module
+description: "Allow to use key value field"
+package: "SaintGoban"
+core_version_requirement: ^10 || ^11

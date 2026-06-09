@@ -1,0 +1,87 @@
+{#
+/**
+ * @file
+ * Default theme implementation to display a paragraph.
+ *
+ * Available variables:
+ * - paragraph: Full paragraph entity.
+ *   Only method names starting with "get", "has", or "is" and a few common
+ *   methods such as "id", "label", and "bundle" are available. For example:
+ *   - paragraph.getCreatedTime() will return the paragraph creation timestamp.
+ *   - paragraph.id(): The paragraph ID.
+ *   - paragraph.bundle(): The type of the paragraph, for example, "image" or "text".
+ *   - paragraph.getOwnerId(): The user ID of the paragraph author.
+ *   See Drupal\paragraphs\Entity\Paragraph for a full list of public properties
+ *   and methods for the paragraph object.
+ * - content: All paragraph items. Use {{ content }} to print them all,
+ *   or print a subset such as {{ content.field_example }}. Use
+ *   {{ content|without('field_example') }} to temporarily suppress the printing
+ *   of a given child element.
+ * - attributes: HTML attributes for the containing element.
+ *   The attributes.class element may contain one or more of the following
+ *   classes:
+ *   - paragraphs: The current template type (also known as a "theming hook").
+ *   - paragraphs--type-[type]: The current paragraphs type. For example, if the paragraph is an
+ *     "Image" it would result in "paragraphs--type--image". Note that the machine
+ *     name will often be in a short form of the human readable label.
+ *   - paragraphs--view-mode--[view_mode]: The View Mode of the paragraph; for example, a
+ *     preview would result in: "paragraphs--view-mode--preview", and
+ *     default: "paragraphs--view-mode--default".
+ * - view_mode: View mode; for example, "preview" or "full".
+ * - logged_in: Flag for authenticated user status. Will be true when the
+ *   current user is a logged-in member.
+ * - is_admin: Flag for admin user status. Will be true when the current user
+ *   is an administrator.
+ *
+ * @see template_preprocess_paragraph()
+ *
+ * @ingroup themeable
+ */
+#}
+
+{% block paragraph %}
+{%
+  set classes = [
+    paragraph.bundle|clean_class,
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+    not paragraph.isPublished() ? 'paragraph--unpublished'
+  ]
+%}
+
+<section {{attributes.addClass(classes)}}
+  {% if paragraph.field_section_id.value %}
+    id="{{paragraph.field_section_id.value}}"
+  {% endif %}
+>
+  <div class="container position-relative">
+    <div class="paragraph--type--shortcut-card__list">
+      {% block content %}
+        {% set itemsLength = content.field_shortcut_item['#items'].value|length - 1 %}
+        {% for i in 0..itemsLength %}
+          <div class="paragraph--type--shortcut-card__item">
+            {{content.field_shortcut_item[i]['#paragraph'].field_icone_cta.value|raw}}
+            {% for item in content.field_shortcut_item[i]['#paragraph'].field_box_cta.value %}
+              <a href="{{handle_cta_uri(item.uri)}}" class="paragraph--type--shortcut-card__item--cta">
+                {{item.title}}
+                {% if content.field_shortcut_item[i]['#paragraph'].field_is_donwload_buttom.value %}
+                  <svg width="21" height="22" viewBox="0 0 21 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M11.2874 3.38711C11.2874 3.17825 11.2045 2.97795 11.0568 2.83026C10.9091 2.68258 10.7088 2.59961 10.4999 2.59961C10.2911 2.59961 10.0908 2.68258 9.94308 2.83026C9.7954 2.97795 9.71243 3.17825 9.71243 3.38711V12.4318L6.60968 9.14636C6.53931 9.06868 6.45415 9.00582 6.35918 8.96148C6.2642 8.91714 6.16133 8.89221 6.0566 8.88814C5.95187 8.88407 5.84737 8.90095 5.74925 8.93778C5.65112 8.97462 5.56134 9.03068 5.48515 9.10267C5.40897 9.17465 5.34793 9.26112 5.3056 9.35701C5.26327 9.4529 5.24051 9.55627 5.23865 9.66106C5.23679 9.76586 5.25587 9.86997 5.29477 9.9673C5.33366 10.0646 5.3916 10.1532 5.46518 10.2279L9.92768 14.9529C10.0013 15.0307 10.09 15.0927 10.1884 15.1351C10.2868 15.1775 10.3928 15.1994 10.4999 15.1994C10.6071 15.1994 10.7131 15.1775 10.8115 15.1351C10.9099 15.0927 10.9986 15.0307 11.0722 14.9529L15.5347 10.2279C15.673 10.0752 15.7459 9.87443 15.7379 9.6686C15.7299 9.46277 15.6416 9.26827 15.4919 9.1268C15.3422 8.98533 15.143 8.90814 14.937 8.9118C14.7311 8.91546 14.5348 8.99966 14.3902 9.14636L11.2874 12.4318V3.38711Z" fill="#00448A"/>
+                    <path d="M3.6751 13.8871C3.6751 13.6783 3.59213 13.4779 3.44444 13.3303C3.29676 13.1826 3.09646 13.0996 2.8876 13.0996C2.67874 13.0996 2.47844 13.1826 2.33075 13.3303C2.18307 13.4779 2.1001 13.6783 2.1001 13.8871V16.5121C2.1001 17.2779 2.40432 18.0124 2.94583 18.5539C3.48734 19.0954 4.22179 19.3996 4.9876 19.3996H16.0126C16.7784 19.3996 17.5129 19.0954 18.0544 18.5539C18.5959 18.0124 18.9001 17.2779 18.9001 16.5121V13.8871C18.9001 13.6783 18.8171 13.4779 18.6694 13.3303C18.5218 13.1826 18.3215 13.0996 18.1126 13.0996C17.9037 13.0996 17.7034 13.1826 17.5557 13.3303C17.4081 13.4779 17.3251 13.6783 17.3251 13.8871V16.5121C17.3251 17.2366 16.7371 17.8246 16.0126 17.8246H4.9876C4.2631 17.8246 3.6751 17.2366 3.6751 16.5121V13.8871Z" fill="#00448A"/>
+                  </svg>
+                {% else  %}
+                  <svg width="13" height="12" viewBox="0 0 13 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M9.6044 5.52544H10.8986L9.94056 4.65531L7.13517 2.10731L7.13493 2.1071C7.08784 2.06439 7.04981 2.01266 7.02308 1.95498C6.99636 1.8973 6.98148 1.83485 6.97933 1.77131C6.97718 1.70778 6.98781 1.64446 7.01059 1.58511C7.03336 1.52576 7.06781 1.47158 7.11191 1.42579C7.156 1.38 7.20884 1.34353 7.26729 1.31853C7.32574 1.29354 7.38861 1.28053 7.45218 1.28028C7.51575 1.28003 7.57872 1.29254 7.63737 1.31707C7.69602 1.3416 7.74914 1.37766 7.79359 1.4231L7.80198 1.43167L7.81077 1.43983L12.3568 5.66111C12.4014 5.70488 12.4371 5.75705 12.4615 5.81463C12.4865 5.87339 12.4994 5.93659 12.4994 6.00044C12.4994 6.06429 12.4865 6.12748 12.4615 6.18624C12.4371 6.24383 12.4014 6.296 12.3568 6.33976L7.81077 10.561L7.80198 10.5692L7.79359 10.5778C7.74914 10.6232 7.69602 10.6593 7.63737 10.6838C7.57872 10.7083 7.51575 10.7209 7.45218 10.7206C7.38861 10.7203 7.32574 10.7073 7.26729 10.6823L7.07069 11.1421L7.26729 10.6823C7.20884 10.6573 7.156 10.6209 7.11191 10.5751C7.06781 10.5293 7.03336 10.4751 7.01059 10.4158C6.98781 10.3564 6.97718 10.2931 6.97933 10.2296C6.98148 10.166 6.99636 10.1036 7.02308 10.0459L6.56942 9.83567L7.02308 10.0459C7.04981 9.98821 7.08784 9.93649 7.13493 9.89378L7.13516 9.89356L9.94056 7.34556L10.8986 6.47544H9.6044H0.975C0.849023 6.47544 0.728204 6.42539 0.639124 6.33631C0.550044 6.24723 0.5 6.12641 0.5 6.00044C0.5 5.87446 0.550044 5.75364 0.639124 5.66456C0.728204 5.57548 0.849023 5.52544 0.975 5.52544H9.6044Z" fill="#00448A" stroke="#00448A"/>
+                  </svg>
+                {% endif %}
+              </a>
+            {% endfor %}
+          </div>
+        {% endfor %}
+      {% endblock %}
+    </div>
+  </div>
+</section>
+
+{% endblock paragraph %}

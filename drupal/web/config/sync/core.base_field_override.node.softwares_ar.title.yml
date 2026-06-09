@@ -1,0 +1,18 @@
+uuid: b00aa74f-3322-4e72-9f23-77f1df8a17d6
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.softwares_ar
+id: node.softwares_ar.title
+field_name: title
+entity_type: node
+bundle: softwares_ar
+label: Título
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

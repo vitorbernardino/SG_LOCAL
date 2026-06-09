@@ -1,0 +1,15 @@
+<?php
+
+declare(strict_types=1);
+
+use Drupal\Core\Language\LanguageInterface;
+
+function sg_multilingual_frontpage_language_insert(LanguageInterface $language): void {
+  $editable = \Drupal::configFactory()->getEditable('sg_multilingual_frontpage.settings');
+  $paths = $editable->get('paths');
+  $paths = is_array($paths) ? $paths : [];
+  if (!array_key_exists($language->getId(), $paths)) {
+    $paths[$language->getId()] = '';
+    $editable->set('paths', $paths)->save();
+  }
+}

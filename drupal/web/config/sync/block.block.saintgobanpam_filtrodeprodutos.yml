@@ -1,0 +1,36 @@
+uuid: 57c1de76-6d9f-48ea-8688-dcb71949f0f1
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - system
+    - user
+  theme:
+    - saintgobanpam
+id: saintgobanpam_filtrodeprodutos
+theme: saintgobanpam
+region: sidebar_produtos
+weight: -12
+provider: null
+plugin: 'block_content:20c888e8-4ac5-4be1-a23a-8171ecae5c5b'
+settings:
+  id: 'block_content:20c888e8-4ac5-4be1-a23a-8171ecae5c5b'
+  label: Filtro
+  label_display: '0'
+  provider: core
+  view_mode: full
+visibility:
+  user_role:
+    id: user_role
+    negate: false
+    context_mapping:
+      user: '@user.current_user_context:current_user'
+    roles:
+      anonymous: anonymous
+      authenticated: authenticated
+      content_editor: content_editor
+      administrator: administrator
+  request_path:
+    id: request_path
+    negate: false
+    pages: /produtos

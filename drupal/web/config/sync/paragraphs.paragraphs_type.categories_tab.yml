@@ -1,0 +1,10 @@
+uuid: 56629d10-9592-4d06-ac44-5ab61ef7f753
+langcode: pt-br
+status: true
+dependencies: {  }
+id: categories_tab
+label: 'Categories Tab'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

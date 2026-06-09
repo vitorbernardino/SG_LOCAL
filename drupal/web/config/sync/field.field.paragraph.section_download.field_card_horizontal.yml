@@ -1,0 +1,23 @@
+uuid: 5a6de62e-87bc-467e-8276-cc6dbfbceda9
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_card_horizontal
+    - paragraphs.paragraphs_type.section_download
+id: paragraph.section_download.field_card_horizontal
+field_name: field_card_horizontal
+entity_type: paragraph
+bundle: section_download
+label: 'Card Horizontal'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

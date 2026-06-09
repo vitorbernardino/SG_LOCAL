@@ -1,0 +1,10 @@
+pamcomplaint.settings:
+  type: config_object
+  label: PAM Complaint Form Content Type Settings
+  mapping:
+    allowed_types:
+      type: sequence
+      label: Content types the Pam Complaint From can display on
+      sequence:
+        type: string
+        label: Content Type

@@ -1,0 +1,10 @@
+uuid: df6f761d-9bdb-4f51-950c-fd66d899f56d
+langcode: pt-br
+status: true
+dependencies: {  }
+id: contact_item
+label: 'Contact Item'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

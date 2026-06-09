@@ -1,0 +1,18 @@
+<?php
+
+function pimvirtualpage_update_10001(&$sandbox) {
+  $connection = \Drupal::database();
+  $schema = $connection->schema();
+  $tables = ['router', 'pt_router'];
+
+  foreach ($tables as $table) {
+    if ($schema->tableExists($table) && !$schema->fieldExists($table, 'alias')) {
+      $schema->addField($table, 'alias', [
+        'type' => 'varchar',
+        'length' => 255,
+        'not null' => FALSE,
+        'default' => NULL,
+      ]);
+    }
+  }
+}

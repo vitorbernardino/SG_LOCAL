@@ -1,0 +1,185 @@
+{#
+/**
+ * @file
+ * Default theme implementation to display a paragraph.
+ *
+ * Available variables:
+ * - paragraph: Full paragraph entity.
+ *   Only method names starting with "get", "has", or "is" and a few common
+ *   methods such as "id", "label", and "bundle" are available. For example:
+ *   - paragraph.getCreatedTime() will return the paragraph creation timestamp.
+ *   - paragraph.id(): The paragraph ID.
+ *   - paragraph.bundle(): The type of the paragraph, for example, "image" or "text".
+ *   - paragraph.getOwnerId(): The user ID of the paragraph author.
+ *   See Drupal\paragraphs\Entity\Paragraph for a full list of public properties
+ *   and methods for the paragraph object.
+ * - content: All paragraph items. Use {{ content }} to print them all,
+ *   or print a subset such as {{ content.field_example }}. Use
+ *   {{ content|without('field_example') }} to temporarily suppress the printing
+ *   of a given child element.
+ * - attributes: HTML attributes for the containing element.
+ *   The attributes.class element may contain one or more of the following
+ *   classes:
+ *   - paragraphs: The current template type (also known as a "theming hook").
+ *   - paragraphs--type-[type]: The current paragraphs type. For example, if the paragraph is an
+ *     "Image" it would result in "paragraphs--type--image". Note that the machine
+ *     name will often be in a short form of the human readable label.
+ *   - paragraphs--view-mode--[view_mode]: The View Mode of the paragraph; for example, a
+ *     preview would result in: "paragraphs--view-mode--preview", and
+ *     default: "paragraphs--view-mode--default".
+ * - view_mode: View mode; for example, "preview" or "full".
+ * - logged_in: Flag for authenticated user status. Will be true when the
+ *   current user is a logged-in member.
+ * - is_admin: Flag for admin user status. Will be true when the current user
+ *   is an administrator.
+ *
+ * @see template_preprocess_paragraph()
+ *
+ * @ingroup themeable
+ */
+#}
+
+{{ attach_library('saintgobanpam/paragraph--contact-sidebar') }}
+
+{% block paragraph %}
+{%
+  set classes = [
+    paragraph.bundle|clean_class,
+    "block-" ~ paragraph.uuid.value,
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+    not paragraph.isPublished() ? 'paragraph--unpublished'
+  ]
+%}
+<section {{attributes.addClass(classes)}}
+  {% if paragraph.field_section_id.value %}
+    id="{{paragraph.field_section_id.value}}"
+  {% endif %}
+>
+  <div class="container">
+    <div class="row">
+      <div class="col-12 col-md-4">
+        <p class="paragraph--type--contact-sidebar__description">{{paragraph.field_resumo.value}}</p>
+        {% block content %}
+          {% set itemsLength = content.field_lista_de_contato['#items'].value|length - 1 %}
+          {% for i in 0..itemsLength %}
+            <article class="paragraph--type--contact-sidebar__item">
+              <div class="paragraph--type--contact-sidebar__item--header">
+                <h1 class="paragraph--type--contact-sidebar__item--title">
+                  {{content.field_lista_de_contato[i]['#paragraph'].field_contact_title.value}}
+                </h1>
+                <span class="paragraph--type--contact-sidebar__item--ico">
+                  <svg width="24" height="28" viewBox="0 0 24 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4.5 17.75L12 10.25L19.5 17.75" stroke="#4B5D6F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </div>
+              <div class="paragraph--type--contact-sidebar__item--content">
+                {% if content.field_lista_de_contato[i]['#paragraph'].field_telefone.value %}
+                  <p class="paragraph--type--contact-sidebar__item--text">
+                    <svg width="24" height="26" viewBox="0 0 24 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M2.25 8.75C2.25 17.034 8.966 23.75 17.25 23.75H19.5C20.0967 23.75 20.669 23.5129 21.091 23.091C21.5129 22.669 21.75 22.0967 21.75 21.5V20.128C21.75 19.612 21.399 19.162 20.898 19.037L16.475 17.931C16.035 17.821 15.573 17.986 15.302 18.348L14.332 19.641C14.05 20.017 13.563 20.183 13.122 20.021C11.4849 19.4191 9.99815 18.4686 8.76478 17.2352C7.53141 16.0018 6.58087 14.5151 5.979 12.878C5.817 12.437 5.983 11.95 6.359 11.668L7.652 10.698C8.015 10.427 8.179 9.964 8.069 9.525L6.963 5.102C6.90214 4.85869 6.76172 4.6427 6.56405 4.48834C6.36638 4.33397 6.1228 4.25008 5.872 4.25H4.5C3.90326 4.25 3.33097 4.48705 2.90901 4.90901C2.48705 5.33097 2.25 5.90326 2.25 6.5V8.75Z" stroke="#EB5340" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    {{content.field_lista_de_contato[i]['#paragraph'].field_telefone.value}}
+                  </p>
+                {% endif %}
+                {% if content.field_lista_de_contato[i]['#paragraph'].field_e_mail.value %}
+                  <p class="paragraph--type--contact-sidebar__item--text">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M21.75 6.75V17.25C21.75 17.8467 21.5129 18.419 21.091 18.841C20.669 19.2629 20.0967 19.5 19.5 19.5H4.5C3.90326 19.5 3.33097 19.2629 2.90901 18.841C2.48705 18.419 2.25 17.8467 2.25 17.25V6.75M21.75 6.75C21.75 6.15326 21.5129 5.58097 21.091 5.15901C20.669 4.73705 20.0967 4.5 19.5 4.5H4.5C3.90326 4.5 3.33097 4.73705 2.90901 5.15901C2.48705 5.58097 2.25 6.15326 2.25 6.75M21.75 6.75V6.993C21.75 7.37715 21.6517 7.75491 21.4644 8.0903C21.2771 8.42569 21.0071 8.70754 20.68 8.909L13.18 13.524C12.8252 13.7425 12.4167 13.8582 12 13.8582C11.5833 13.8582 11.1748 13.7425 10.82 13.524L3.32 8.91C2.99292 8.70854 2.72287 8.42669 2.53557 8.0913C2.34827 7.75591 2.24996 7.37815 2.25 6.994V6.75" stroke="#EB5340" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    {{content.field_lista_de_contato[i]['#paragraph'].field_e_mail.value}}
+                  </p>
+                {% endif %}
+                {% if content.field_lista_de_contato[i]['#paragraph'].field_endereco.value %}
+                  <p class="paragraph--type--contact-sidebar__item--text">
+                    <svg width="24" height="26" viewBox="0 0 24 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M15 12.5C15 13.2956 14.6839 14.0587 14.1213 14.6213C13.5587 15.1839 12.7956 15.5 12 15.5C11.2044 15.5 10.4413 15.1839 9.87868 14.6213C9.31607 14.0587 9 13.2956 9 12.5C9 11.7044 9.31607 10.9413 9.87868 10.3787C10.4413 9.81607 11.2044 9.5 12 9.5C12.7956 9.5 13.5587 9.81607 14.1213 10.3787C14.6839 10.9413 15 11.7044 15 12.5Z" stroke="#EB5340" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                      <path d="M19.5 12.5C19.5 19.642 12 23.75 12 23.75C12 23.75 4.5 19.642 4.5 12.5C4.5 10.5109 5.29018 8.60322 6.6967 7.1967C8.10322 5.79018 10.0109 5 12 5C13.9891 5 15.8968 5.79018 17.3033 7.1967C18.7098 8.60322 19.5 10.5109 19.5 12.5Z" stroke="#E14705" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    {{content.field_lista_de_contato[i]['#paragraph'].field_endereco.value}}
+                  </p>
+                {% endif %}
+              </div>
+            </article>
+          {% endfor %}
+        {% endblock %}
+        <div class="paragraph--type--contact-sidebar__social">
+          {% if paragraph.field_facebook_url.value %}
+            <a class="paragraph--type--contact-sidebar__social--item" href="{{paragraph.field_facebook_url.value}}">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20.1599 7.09077H22.6666V2.85077C21.4529 2.72457 20.2334 2.66226 19.0132 2.6641C15.3866 2.6641 12.9066 4.87744 12.9066 8.93077V12.4241H8.81323V17.1708H12.9066V29.3308H17.8132V17.1708H21.8932L22.5066 12.4241H17.8132V9.39744C17.8132 7.99744 18.1866 7.09077 20.1599 7.09077Z" fill="#00448A"/>
+              </svg>
+            </a>
+          {% endif %}
+          {% if paragraph.field_linkedin_url.value %}
+            <a class="paragraph--type--contact-sidebar__social--item" href="{{paragraph.field_linkedin_url.value}}">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g clip-path="url(#clip0_743_88923)">
+                <path d="M10.167 12.2969H4.80005V28.7969H10.167V12.2969Z" fill="#00448A"/>
+                <path d="M24.786 12.4904C24.729 12.4724 24.675 12.4529 24.615 12.4364C24.543 12.4199 24.471 12.4064 24.3975 12.3944C24.1125 12.3374 23.8005 12.2969 23.4345 12.2969C20.3055 12.2969 18.321 14.5724 17.667 15.4514V12.2969H12.3V28.7969H17.667V19.7969C17.667 19.7969 21.723 14.1479 23.4345 18.2969C23.4345 22.0004 23.4345 28.7969 23.4345 28.7969H28.8V17.6624C28.8 15.1694 27.0915 13.0919 24.786 12.4904Z" fill="#00448A"/>
+                <path d="M7.42505 10.0469C8.8748 10.0469 10.05 8.87162 10.05 7.42188C10.05 5.97213 8.8748 4.79688 7.42505 4.79688C5.9753 4.79688 4.80005 5.97213 4.80005 7.42188C4.80005 8.87162 5.9753 10.0469 7.42505 10.0469Z" fill="#00448A"/>
+                </g>
+                <defs>
+                <clipPath id="clip0_743_88923">
+                <rect width="24" height="24" fill="white" transform="translate(4.80005 4.79688)"/>
+                </clipPath>
+                </defs>
+              </svg>
+            </a>
+          {% endif %}
+          {% if paragraph.field_youtube_url.value %}
+            <a class="paragraph--type--contact-sidebar__social--item" href="{{paragraph.field_youtube_url.value}}">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M30.6666 12.9486C30.7326 11.0401 30.3152 9.14595 29.4533 7.44193C28.8685 6.74273 28.0569 6.27088 27.16 6.1086C23.45 5.77197 19.7247 5.63399 16 5.69527C12.2888 5.63121 8.5769 5.76473 4.87995 6.09527C4.14905 6.22822 3.47265 6.57105 2.93329 7.08193C1.73329 8.1886 1.59995 10.0819 1.46662 11.6819C1.27317 14.5587 1.27317 17.4452 1.46662 20.3219C1.50519 21.2225 1.63928 22.1164 1.86662 22.9886C2.02739 23.662 2.35265 24.2851 2.81329 24.8019C3.35631 25.3399 4.04847 25.7022 4.79995 25.8419C7.67451 26.1968 10.5709 26.3438 13.4666 26.2819C18.1333 26.3486 22.2266 26.2819 27.0666 25.9086C27.8366 25.7775 28.5482 25.4147 29.1066 24.8686C29.4799 24.4952 29.7587 24.0381 29.92 23.5353C30.3968 22.0721 30.631 20.5407 30.6133 19.0019C30.6666 18.2553 30.6666 13.7486 30.6666 12.9486ZM12.9866 19.8019V11.5486L20.88 15.6953C18.6666 16.9219 15.7466 18.3086 12.9866 19.8019Z" fill="#00448A"/>
+              </svg>
+            </a>
+          {% endif %}
+        </div>
+      </div>
+      <div class="col-12 col-md-8 d-flex justify-content-end position-relative">
+        <div class="paragraph--type--contact-sidebar__form-card">
+          <div class="paragraph--type--contact-sidebar__form-card--header">
+            <h3 class="paragraph--type--contact-sidebar__form-card--title">
+              Como podemos ajudar?
+            </h3>
+            <p class="paragraph--type--contact-sidebar__form-card--text">
+              Selecione abaixo o assunto de interesse. Para envio de currículos, confira as vagas disponíveis em nossa página trabalhe conosco.
+            </p>
+          </div>
+          <ul class="paragraph--type--contact-sidebar__form-card--tabs">
+            <li class="paragraph--type--contact-sidebar__form-card--tab-item active" data-id="01">
+              Dúvidas
+            </li>
+            <li class="paragraph--type--contact-sidebar__form-card--tab-item" data-id="02">
+              Solicitar cotação
+            </li>
+            <li class="paragraph--type--contact-sidebar__form-card--tab-item" data-id="03">
+              Parceria
+            </li>
+            <li class="paragraph--type--contact-sidebar__form-card--tab-item" data-id="04">
+              Outros
+            </li>
+          </ul>
+          <div class="paragraph--type--contact-sidebar__form-card--list">
+            <div class="paragraph--type--contact-sidebar__form-card--item active" data-id="01">
+              {{ render_form('PAMSacForm') }}
+            </div>
+            <div class="paragraph--type--contact-sidebar__form-card--item" data-id="02">
+               {{ render_form('PAMPriceForm') }}
+            </div>
+            <div class="paragraph--type--contact-sidebar__form-card--item" data-id="03">
+              Parceria
+            </div>
+            <div class="paragraph--type--contact-sidebar__form-card--item" data-id="04">
+              {{ render_form('PAMOtherForm') }}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock paragraph %}

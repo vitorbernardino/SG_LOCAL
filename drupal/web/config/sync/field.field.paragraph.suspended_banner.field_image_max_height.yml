@@ -1,0 +1,21 @@
+uuid: d150d8bc-3ac7-48ee-852d-44b9fc2b3db3
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_image_max_height
+    - paragraphs.paragraphs_type.suspended_banner
+id: paragraph.suspended_banner.field_image_max_height
+field_name: field_image_max_height
+entity_type: paragraph
+bundle: suspended_banner
+label: 'Image Max Height'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: unset
+default_value_callback: ''
+settings: {  }
+field_type: string

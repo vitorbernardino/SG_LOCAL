@@ -1,0 +1,32 @@
+#block-saintgobanpam-enderecos {
+    @include toRem(font-size, 14);
+
+    @media screen and (min-width: $screen-xl-min) {
+        gap: 16px 0;
+    }
+    .text {
+        @media screen and (max-width: $screen-xl-min) {
+            display: flex;
+            align-items: flex-start;
+            flex-flow: row wrap;
+            gap: 32px 28px;
+            margin-right: -28px;
+        }
+    }    
+    p {
+        padding-bottom: 16px;
+        @media screen and (max-width: $screen-xl-min) {
+            width: calc(50% - 28px);
+            padding-bottom: 0;
+            flex: 0 0 auto;
+            br {
+                &:first-child {
+                    display: none;
+                }
+            }
+        }
+    }
+    strong, b {
+        color: color(secondary, base);
+    }
+}

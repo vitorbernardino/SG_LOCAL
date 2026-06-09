@@ -1,0 +1,23 @@
+uuid: b0fd4235-0a0a-4b09-a8e3-0a701f277854
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - views.view.buscar_no_site
+  module:
+    - views
+  theme:
+    - saintgobanpam
+id: formulario_buscar_no_sitepage_mobile
+theme: saintgobanpam
+region: header_bottom
+weight: -23
+provider: null
+plugin: 'views_exposed_filter_block:buscar_no_site-page_1'
+settings:
+  id: 'views_exposed_filter_block:buscar_no_site-page_1'
+  label: ''
+  label_display: visible
+  provider: views
+  views_label: ''
+visibility: {  }

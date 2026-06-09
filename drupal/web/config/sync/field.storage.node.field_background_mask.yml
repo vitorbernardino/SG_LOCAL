@@ -1,0 +1,18 @@
+uuid: 8018ea0a-6615-4fa6-aa8f-03a75f25ca9c
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_background_mask
+field_name: field_background_mask
+entity_type: node
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

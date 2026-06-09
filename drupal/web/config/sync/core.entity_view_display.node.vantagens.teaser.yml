@@ -1,0 +1,40 @@
+uuid: 96cee11c-86dc-4e99-beeb-3fd466c98529
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.vantagens.body
+    - field.field.node.vantagens.field_detalhe_da_vantagem
+    - field.field.node.vantagens.field_icone_da_vantagem
+    - node.type.vantagens
+  module:
+    - text
+    - user
+id: node.vantagens.teaser
+targetEntityType: node
+bundle: vantagens
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+  sharing_buttons:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_detalhe_da_vantagem: true
+  field_icone_da_vantagem: true
+  langcode: true

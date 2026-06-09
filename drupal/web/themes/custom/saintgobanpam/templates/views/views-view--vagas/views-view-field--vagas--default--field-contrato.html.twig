@@ -1,0 +1,32 @@
+    {#
+    /**
+     * @file
+     * Default theme implementation for a single field in a view.
+     *
+     * Available variables:
+     * - view: The view that the field belongs to.
+     * - field: The field handler that can process the input.
+     * - row: The raw result of the database query that generated this field.
+     * - output: The processed output that will normally be used.
+     *
+     * When fetching output from the row this construct should be used:
+     * data = row[field.field_alias]
+     *
+     * The above will guarantee that you'll always get the correct data, regardless
+     * of any changes in the aliasing that might happen if the view is modified.
+     *
+     * @see template_preprocess_views_view_field()
+     *
+     * @ingroup themeable
+     */
+    #}
+    <div class="d-flex align-items-center justify-content-between">
+        <ul>
+            <li class="d-flex align-items-center">
+                <svg width="18" height="21" viewBox="0 0 18 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16.5 12.75V10.125C16.5 9.22989 16.1444 8.37145 15.5115 7.73851C14.8786 7.10558 14.0201 6.75 13.125 6.75H11.625C11.3266 6.75 11.0405 6.63147 10.8295 6.4205C10.6185 6.20952 10.5 5.92337 10.5 5.625V4.125C10.5 3.22989 10.1444 2.37145 9.51149 1.73851C8.87855 1.10558 8.02011 0.75 7.125 0.75H5.25M5.25 13.5H12.75M5.25 16.5H9M7.5 0.75H2.625C2.004 0.75 1.5 1.254 1.5 1.875V19.125C1.5 19.746 2.004 20.25 2.625 20.25H15.375C15.996 20.25 16.5 19.746 16.5 19.125V9.75C16.5 7.36305 15.5518 5.07387 13.864 3.38604C12.1761 1.69821 9.88695 0.75 7.5 0.75Z" stroke="#E14705" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+
+                {{ output -}}
+            </li>
+        </ul>

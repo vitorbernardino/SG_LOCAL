@@ -1,0 +1,19 @@
+uuid: 87a09456-7cc8-452e-a39b-e950e4cd4f98
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_section_title
+    - paragraphs.paragraphs_type.section_download
+id: paragraph.section_download.field_section_title
+field_name: field_section_title
+entity_type: paragraph
+bundle: section_download
+label: 'Section Title'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

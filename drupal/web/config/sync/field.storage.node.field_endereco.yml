@@ -1,0 +1,21 @@
+uuid: fa82f0cc-0195-4a93-bb48-a20eb13f8d19
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_endereco
+field_name: field_endereco
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

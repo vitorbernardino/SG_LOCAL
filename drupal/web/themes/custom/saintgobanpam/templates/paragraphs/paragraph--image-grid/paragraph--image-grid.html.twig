@@ -1,0 +1,40 @@
+{%
+  set classes = [
+    paragraph.bundle|clean_class,
+    "block-" ~ paragraph.uuid.value,
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+    not paragraph.isPublished() ? 'paragraph--unpublished'
+  ]
+%}
+{% block paragraph %}
+<section {{attributes.addClass(classes)}}
+  {% if paragraph.field_section_id.value %}
+    id="{{paragraph.field_section_id.value}}"
+  {% endif %}
+>
+  <div class="container container-padding-{{paragraph.uuid.value}}">
+    <div class="paragraph--type--image-grid__list">
+      {% for item in paragraph.field_tiles_images.value %}
+        <div class="paragraph--type--image-grid__item">
+          <img loading="lazy" src="{{ file_url(get_image_by_id(item.target_id)['uri'])  }}" />
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+<style>
+  .container-padding-{{paragraph.uuid.value}} {
+    padding-top: {{paragraph.field_mobile_upper_space.value ? paragraph.field_mobile_upper_space.value : '0'}} !important;
+    padding-bottom: {{paragraph.field_mobile_bottom_space.value ? paragraph.field_mobile_bottom_space.value : '0'}} !important;
+  }
+
+  @media (min-width: 768px) {
+    .container-padding-{{paragraph.uuid.value}} {
+      padding-top: {{paragraph.field_upper_space.value ? paragraph.field_upper_space.value : '0'}} !important;
+      padding-bottom:  {{paragraph.field_bottom_space.value ? paragraph.field_bottom_space.value : '0'}} !important;
+    }
+  }
+</style>
+{% endblock paragraph %}

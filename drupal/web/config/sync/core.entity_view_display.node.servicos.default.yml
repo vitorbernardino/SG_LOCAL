@@ -1,0 +1,47 @@
+uuid: 256e325b-19c5-48d7-83a9-ee8d81d99568
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.node.servicos.body
+    - field.field.node.servicos.field_conteudo
+    - field.field.node.servicos.field_imagem
+    - node.type.servicos
+  module:
+    - entity_reference_revisions
+    - image
+    - text
+    - user
+id: node.servicos.default
+targetEntityType: node
+bundle: servicos
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_conteudo:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_imagem:
+    type: image_url
+    label: hidden
+    settings:
+      image_style: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  langcode: true
+  links: true
+  sharing_buttons: true

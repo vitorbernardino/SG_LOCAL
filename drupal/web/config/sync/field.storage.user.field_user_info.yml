@@ -1,0 +1,19 @@
+uuid: 0aa4e0c3-7a7c-491e-8a7e-efdf3e3d1897
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - user
+id: user.field_user_info
+field_name: field_user_info
+entity_type: user
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

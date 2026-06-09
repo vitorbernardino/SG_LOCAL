@@ -1,0 +1,12 @@
+uuid: efa86f63-4e77-4810-81eb-0ad7b4129f52
+langcode: pt-br
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: RDCkFL0NDt75Gwioooxo1iuA1S50xTVsBOgX__c6wTw
+id: '403'
+label: '403 access denied'
+tags:
+  robots: noindex
+  canonical_url: '[site:url]'
+  shortlink: '[site:url]'

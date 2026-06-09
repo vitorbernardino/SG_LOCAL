@@ -1,0 +1,20 @@
+uuid: e83e54ca-38d4-4606-b326-4f16fb9d01f1
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.tipo_de_download
+  module:
+    - path
+id: taxonomy_term.tipo_de_download.path
+field_name: path
+entity_type: taxonomy_term
+bundle: tipo_de_download
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

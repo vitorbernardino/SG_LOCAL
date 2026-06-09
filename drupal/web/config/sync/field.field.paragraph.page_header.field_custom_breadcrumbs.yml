@@ -1,0 +1,19 @@
+uuid: 1b6d048d-efe4-4d40-b22e-1881b8214e6d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_custom_breadcrumbs
+    - paragraphs.paragraphs_type.page_header
+id: paragraph.page_header.field_custom_breadcrumbs
+field_name: field_custom_breadcrumbs
+entity_type: paragraph
+bundle: page_header
+label: 'Custom Breadcrumbs'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

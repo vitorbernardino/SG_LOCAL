@@ -1,0 +1,21 @@
+uuid: 885011f3-6890-4bf7-b72e-e58d7fffc72a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_cor
+    - taxonomy.vocabulary.produtos
+  module:
+    - color_pickr
+id: taxonomy_term.produtos.field_cor
+field_name: field_cor
+entity_type: taxonomy_term
+bundle: produtos
+label: Color
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: color_pickr_code

@@ -1,0 +1,18 @@
+uuid: 76e173b6-206f-49c8-967f-85182a5c0502
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.modulos_pam_academia
+id: node.modulos_pam_academia.title
+field_name: title
+entity_type: node
+bundle: modulos_pam_academia
+label: Título
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

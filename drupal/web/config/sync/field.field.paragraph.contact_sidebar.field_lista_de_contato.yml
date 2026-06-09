@@ -1,0 +1,154 @@
+uuid: 43c304e9-e8a2-4170-898c-30de2709cfad
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_lista_de_contato
+    - paragraphs.paragraphs_type.contact_item
+    - paragraphs.paragraphs_type.contact_sidebar
+  module:
+    - entity_reference_revisions
+id: paragraph.contact_sidebar.field_lista_de_contato
+field_name: field_lista_de_contato
+entity_type: paragraph
+bundle: contact_sidebar
+label: 'Lista de Contato'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      contact_item: contact_item
+    negate: 0
+    target_bundles_drag_drop:
+      accordion_block:
+        weight: 43
+        enabled: false
+      accordion_item:
+        weight: 44
+        enabled: false
+      basic_block:
+        weight: 45
+        enabled: false
+      cards_block:
+        weight: 46
+        enabled: false
+      cards_item:
+        weight: 47
+        enabled: false
+      carousel_block:
+        weight: 48
+        enabled: false
+      categories_tab:
+        weight: 49
+        enabled: false
+      centered_galery:
+        weight: 50
+        enabled: false
+      centered_galery_item:
+        weight: 51
+        enabled: false
+      comparison_tables_section:
+        weight: 52
+        enabled: false
+      contact_item:
+        weight: 53
+        enabled: true
+      contact_sidebar:
+        weight: 54
+        enabled: false
+      form_block:
+        weight: 55
+        enabled: false
+      header_with_slider:
+        weight: 56
+        enabled: false
+      highlights_block:
+        weight: 57
+        enabled: false
+      image_grid:
+        weight: 58
+        enabled: false
+      media_block:
+        weight: 59
+        enabled: false
+      overflowing_item:
+        weight: 60
+        enabled: false
+      overflowing_section:
+        weight: 61
+        enabled: false
+      page_header:
+        weight: 62
+        enabled: false
+      pam_module_detail:
+        weight: 63
+        enabled: false
+      post_block:
+        weight: 64
+        enabled: false
+      products_showcase:
+        weight: 65
+        enabled: false
+      repeater_block:
+        weight: 66
+        enabled: false
+      showcase:
+        weight: 67
+        enabled: false
+      side_contacts:
+        weight: 68
+        enabled: false
+      simple_header:
+        weight: 69
+        enabled: false
+      simple_info_section:
+        weight: 70
+        enabled: false
+      simple_list:
+        weight: 71
+        enabled: false
+      single_card_panel_block:
+        weight: 72
+        enabled: false
+      step_by_step:
+        weight: 73
+        enabled: false
+      step_item:
+        weight: 74
+        enabled: false
+      suspended_banner:
+        weight: 75
+        enabled: false
+      suspended_card:
+        weight: 76
+        enabled: false
+      tabbed_section:
+        weight: 77
+        enabled: false
+      tabbed_section_item:
+        weight: 78
+        enabled: false
+      temas_modulo_pam:
+        weight: 79
+        enabled: false
+      temas_modulo_pam_item:
+        weight: 80
+        enabled: false
+      testimonials:
+        weight: 81
+        enabled: false
+      tiles_section:
+        weight: 82
+        enabled: false
+      video_carousel:
+        weight: 83
+        enabled: false
+      view_block:
+        weight: 84
+        enabled: false
+field_type: entity_reference_revisions

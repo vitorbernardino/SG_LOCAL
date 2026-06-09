@@ -1,0 +1,10 @@
+uuid: 2500d081-a498-44af-b8a4-f3f6b0260769
+langcode: pt-br
+status: true
+dependencies: {  }
+id: channel_item
+label: 'Channel Item'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

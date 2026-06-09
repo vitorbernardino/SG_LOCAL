@@ -1,0 +1,29 @@
+uuid: 212da693-e7d9-4bd7-9bb9-da4d364e23e2
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_download_type
+    - paragraphs.paragraphs_type.section_download
+    - taxonomy.vocabulary.tipo_de_download
+id: paragraph.section_download.field_download_type
+field_name: field_download_type
+entity_type: paragraph
+bundle: section_download
+label: 'Download Type'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      tipo_de_download: tipo_de_download
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

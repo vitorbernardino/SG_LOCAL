@@ -1,0 +1,21 @@
+uuid: b2a4a8ca-6314-42f5-982f-5e25034dede4
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_left_table_values
+    - paragraphs.paragraphs_type.comparison_tables_section
+  module:
+    - key_value_field
+id: paragraph.comparison_tables_section.field_left_table_values
+field_name: field_left_table_values
+entity_type: paragraph
+bundle: comparison_tables_section
+label: 'Left Table Values'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: key_value_field

@@ -1,0 +1,25 @@
+uuid: 8fdb3a5e-de45-47d7-96ea-953ff4f43e97
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - saintgobanpamlanguageswitch
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanlanguageswitch
+theme: saintgobanpam
+region: topbar
+weight: -13
+provider: null
+plugin: saintgobanpamlanguageswitch_block
+settings:
+  id: saintgobanpamlanguageswitch_block
+  label: 'SaintGoban Language Switch'
+  label_display: '0'
+  provider: saintgobanpamlanguageswitch
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: /login

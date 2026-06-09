@@ -1,0 +1,28 @@
+uuid: b7075238-858b-478e-8e22-a21a690c4122
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - views.view.article
+  module:
+    - system
+    - views
+  theme:
+    - saintgobanpam
+id: saintgobanpam_formularioexpostoarticleblock_2
+theme: saintgobanpam
+region: content
+weight: -4
+provider: null
+plugin: 'views_exposed_filter_block:article-block_2'
+settings:
+  id: 'views_exposed_filter_block:article-block_2'
+  label: ''
+  label_display: visible
+  provider: views
+  views_label: ''
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /artigos-e-Noticias

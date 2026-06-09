@@ -1,0 +1,20 @@
+uuid: b13e7931-8fd9-4e27-accb-f0d2579b76bd
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.vantagens
+id: node.vantagens.menu_link
+field_name: menu_link
+entity_type: node
+bundle: vantagens
+label: 'Link de menu'
+description: 'Link de menu computado para o node (disponível apenas durante a gravação do node).'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

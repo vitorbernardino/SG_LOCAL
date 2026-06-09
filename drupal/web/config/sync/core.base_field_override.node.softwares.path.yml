@@ -1,0 +1,20 @@
+uuid: 6a1c7b2e-94bb-40fe-87f6-8954a816eb29
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.softwares
+  module:
+    - path
+id: node.softwares.path
+field_name: path
+entity_type: node
+bundle: softwares
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

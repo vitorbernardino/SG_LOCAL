@@ -1,0 +1,24 @@
+uuid: fbca634a-cf78-43f0-8e44-ed8cd15605b8
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.cases
+  module:
+    - text
+id: node.cases.body
+field_name: body
+entity_type: node
+bundle: cases
+label: Body
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

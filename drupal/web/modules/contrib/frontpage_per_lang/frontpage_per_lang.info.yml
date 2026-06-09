@@ -1,0 +1,12 @@
+name: 'Frontpage Per Language'
+description: 'Allows users to configure frontpage per languages.'
+type: module
+core_version_requirement: ^10 || ^11
+dependencies:
+  - drupal:language
+package: Multilingual
+
+# Information added by Drupal.org packaging script on 2024-06-10
+version: '1.0.6'
+project: 'frontpage_per_lang'
+datestamp: 1717986992

@@ -1,0 +1,25 @@
+uuid: ad6c7a5a-eeb7-4daa-a8dc-b4a0eabc84d3
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - system.menu.atalhos-navigation
+  module:
+    - system
+  theme:
+    - saintgobanpam
+id: atalhosheader_2
+theme: saintgobanpam
+region: header_bottom
+weight: -20
+provider: null
+plugin: 'system_menu_block:atalhos-navigation'
+settings:
+  id: 'system_menu_block:atalhos-navigation'
+  label: 'Atalhos Header'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

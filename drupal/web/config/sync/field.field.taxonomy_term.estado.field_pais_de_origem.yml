@@ -1,0 +1,29 @@
+uuid: 6a205a76-800d-46a9-9294-f721240c90b2
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_pais_de_origem
+    - taxonomy.vocabulary.estado
+    - taxonomy.vocabulary.pais
+id: taxonomy_term.estado.field_pais_de_origem
+field_name: field_pais_de_origem
+entity_type: taxonomy_term
+bundle: estado
+label: 'Pais de Origem'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      pais: pais
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

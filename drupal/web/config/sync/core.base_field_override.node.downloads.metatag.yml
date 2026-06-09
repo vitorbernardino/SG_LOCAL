@@ -1,0 +1,20 @@
+uuid: 8eb51bc7-c995-41fb-945d-3c6c50c15849
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.downloads
+  module:
+    - metatag
+id: node.downloads.metatag
+field_name: metatag
+entity_type: node
+bundle: downloads
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The computed meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag_computed

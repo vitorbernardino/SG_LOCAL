@@ -1,0 +1,131 @@
+.webform-submission-produtos-add-form {
+  padding-bottom: 28px;
+  margin-bottom: 28px;
+  border-bottom: 1px #e6e7e8 solid;
+  a[rel="clear"] {
+    @include toRem(font-size, 14);
+    color: color(secondary, base);
+    font-weight: bold;
+    text-decoration: underline;
+    background-color: transparent !important;
+    &:hover {
+      text-decoration: initial;
+    }
+  }
+  .js-form-item-keys {
+    @media screen and (min-width: $screen-md-min) {
+      gap: 0 24px;
+    }
+    .btn {
+      min-width: 180px;
+      justify-content: center;
+      align-items: center;
+      padding: 14px;
+    }
+    .keys {
+      border-radius: 12px;
+      background-color: white;
+      padding: 15px 27px;
+      gap: 0 16px;
+      box-shadow: 0px 1px 18px 0px #2c3a421a;
+      input {
+        border: 0 !important;
+        padding: 0 !important;
+        @include toRem(font-size, 16);
+        color: black;
+        &::placeholder {
+          color: color(black, medium-light);
+          font-style: italic;
+        }
+        &::-ms-input-placeholder {
+          /* Edge 12 -18 */
+          color: color(black, medium-light);
+          font-style: italic;
+        }
+      }
+    }
+  }
+}
+
+.products-search-bar {
+  &__filters {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 28px;
+    padding-bottom: 28px;
+    border-bottom: solid 1px #e6e7e8;
+  }
+
+  &__form {
+    display: flex;
+    width: 100%;
+    gap: 24px;
+  }
+
+  &__field {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background-color: #fff;
+    padding-right: 21px;
+    border-radius: 8px;
+    box-shadow: 0px 1px 18px 0px #2c3a421a;
+
+    input {
+      width: 100%;
+      background-color: unset;
+      border: unset;
+      padding-left: 27px;
+      padding-right: 5px;
+      height: 48px;
+
+      &:focus {
+        outline: none;
+      }
+    }
+  }
+
+  &__action {
+    min-width: 180px;
+    height: 48px;
+    border-radius: 11px;
+    background-color: #e14705;
+    font-family: "Roboto" !important;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+    text-align: center;
+    color: #fff;
+    border: none;
+
+    @media (max-width: 768px) {
+      display: none;
+    }
+  }
+
+  &__action-mobile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 56px;
+    height: 48px;
+    border: unset;
+    background-color: #fff;
+    border-radius: 8px;
+
+    @media (min-width: 768px) {
+      display: none;
+    }
+  }
+
+  &__clear {
+    font-family: "Ubuntu" !important;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 18px;
+    text-align: left;
+    color: #00448a;
+    text-decoration: underline;
+  }
+}

@@ -1,0 +1,28 @@
+uuid: 8a8cb48a-3f2e-4b91-bcb3-a58c06d232a2
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.media_library.field_media_description
+    - node.type.media_library
+  module:
+    - user
+id: node.media_library.teaser
+targetEntityType: node
+bundle: media_library
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+  sharing_buttons:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_media_description: true
+  langcode: true

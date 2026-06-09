@@ -1,0 +1,6 @@
+services:
+  twig_hash.twig_extension:
+    arguments: ['@renderer']
+    class: Drupal\twig_hash\TwigExtension\TwigHash
+    tags:
+      - { name: twig.extension }

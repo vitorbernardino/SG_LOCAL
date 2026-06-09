@@ -1,0 +1,9 @@
+uuid: 0c36d0ed-f005-4676-8164-f658eb18af20
+langcode: pt-br
+status: true
+dependencies: {  }
+name: Artigos
+vid: artigos
+description: null
+weight: 0
+new_revision: false

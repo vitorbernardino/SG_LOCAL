@@ -1,0 +1,30 @@
+uuid: 456842c8-a935-47f8-bfdf-67815081e760
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.menu_link_content.main.field_icone
+    - field.field.menu_link_content.main.field_layout_dos_cards
+    - field.field.menu_link_content.main.field_mostrar_destaques
+    - system.menu.main
+id: menu_link_content.main.default
+targetEntityType: menu_link_content
+bundle: main
+mode: default
+content:
+  children:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_icone:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_layout_dos_cards: true
+  field_mostrar_destaques: true
+  langcode: true

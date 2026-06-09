@@ -1,0 +1,19 @@
+uuid: 6f88f6df-f465-441e-90b4-c1bac2a28538
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_titulo_alternativo
+    - paragraphs.paragraphs_type.single_card_panel_block
+id: paragraph.single_card_panel_block.field_titulo_alternativo
+field_name: field_titulo_alternativo
+entity_type: paragraph
+bundle: single_card_panel_block
+label: Titulo
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

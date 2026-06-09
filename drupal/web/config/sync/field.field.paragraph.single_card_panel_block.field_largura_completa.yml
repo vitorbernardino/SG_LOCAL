@@ -1,0 +1,21 @@
+uuid: f8b4e049-6e23-4652-bd87-aacdd2cf19a1
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_largura_completa
+    - paragraphs.paragraphs_type.single_card_panel_block
+id: paragraph.single_card_panel_block.field_largura_completa
+field_name: field_largura_completa
+entity_type: paragraph
+bundle: single_card_panel_block
+label: 'Largura completa'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

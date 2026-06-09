@@ -1,0 +1,21 @@
+uuid: 34fbbf86-f1fe-4fd3-b70a-887e3060fa5c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_is_simple_link
+    - paragraphs.paragraphs_type.overflowing_section
+id: paragraph.overflowing_section.field_is_simple_link
+field_name: field_is_simple_link
+entity_type: paragraph
+bundle: overflowing_section
+label: 'Is Simple Link'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

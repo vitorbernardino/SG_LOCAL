@@ -1,0 +1,42 @@
+{#
+    /**
+     * @file
+     * Default theme implementation for a single field in a view.
+     *
+     * Available variables:
+     * - view: The view that the field belongs to.
+     * - field: The field handler that can process the input.
+     * - row: The raw result of the database query that generated this field.
+     * - output: The processed output that will normally be used.
+     *
+     * When fetching output from the row this construct should be used:
+     * data = row[field.field_alias]
+     *
+     * The above will guarantee that you'll always get the correct data, regardless
+     * of any changes in the aliasing that might happen if the view is modified.
+     *
+     * @see template_preprocess_views_view_field()
+     *
+     * @ingroup themeable
+     */
+    #}
+    </ul>
+    <ul class="d-flex flex-wrap align-items-center">
+        <li class="d-flex align-items-center item">
+            <svg width="24" height="25" viewbox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g clip-path="url(#clip0_2887_27915)">
+                    <path d="M15.0004 7.57692C15.0004 8.39297 14.6843 9.1756 14.1216 9.75263C13.5589 10.3297 12.7958 10.6538 12 10.6538C11.2042 10.6538 10.4411 10.3297 9.8784 9.75263C9.31571 9.1756 8.9996 8.39297 8.9996 7.57692C8.9996 6.76087 9.31571 5.97824 9.8784 5.40121C10.4411 4.82417 11.2042 4.5 12 4.5C12.7958 4.5 13.5589 4.82417 14.1216 5.40121C14.6843 5.97824 15.0004 6.76087 15.0004 7.57692ZM6 19.1609C6.02571 17.5464 6.66916 16.007 7.79158 14.8746C8.914 13.7422 10.4255 13.1076 12 13.1076C13.5745 13.1076 15.086 13.7422 16.2084 14.8746C17.3308 16.007 17.9743 17.5464 18 19.1609C16.1177 20.0461 14.0708 20.5029 12 20.5C9.85891 20.5 7.82664 20.0208 6 19.1609Z" stroke="#E14705" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M5.5 1H0.5V5.5" stroke="#E14705" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M18.5 23.5L23.5 23.5L23.5 19" stroke="#E14705" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M23.25 5.75L23.25 0.75L18.75 0.75" stroke="#E14705" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M0.750001 18.75L0.75 23.75L5.25 23.75" stroke="#E14705" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+                <defs>
+                    <clipPath id="clip0_2887_27915">
+                        <rect width="24" height="24" fill="white" transform="translate(0 0.5)"/>
+                    </clipPath>
+                </defs>
+            </svg>
+
+            {{ output -}}
+        </li>

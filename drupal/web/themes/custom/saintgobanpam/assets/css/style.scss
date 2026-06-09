@@ -1,0 +1,105 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap");
+@import url("//cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css");
+@import "breakpoints";
+@import "fonts";
+@import "colors";
+@import "util";
+@import "reset";
+@import "objects";
+@import "general";
+
+// Partials
+@import "../../templates/partials/topbar/style.scss";
+@import "../../templates/components/header/style.scss";
+@import "../../templates/components/footer/style.scss";
+
+// Menus
+@import "../../templates/navigation/menu--extras--atalhos-navigation/style.scss";
+@import "../../templates/navigation/menu--extras--main/style.scss";
+
+// Blocks
+@import "../../templates/block/form--search-block-form/style.scss";
+@import "../../templates/block/block--saintgobanpam-redessociais/style.scss";
+@import "../../templates/block/block--saintgobanpam-enderecos/style.scss";
+@import "../../templates/block/block--saintgobanpam-contatos/style.scss";
+@import "../../templates/block/block--saintgobanpam-selos/style.scss";
+@import "../../templates/block/block--saintgobanpam-copyright-2/style.scss";
+@import "../../templates/block/block--saintgobanpam-filtrodeprodutos/style.scss";
+@import "../../templates/block/block--saintgobanpam-formulariodeprodutos/style.scss";
+@import "../../templates/block/block--views-exposed-filter-block--localizacao-block-1/style.scss";
+@import "../../templates/block/block--views-exposed-filter-block--downloads-block-2/style.scss";
+@import "../../templates/block/block--views-exposed-filter-block--article-block-2/style.scss";
+
+// Paragraphs
+@import "../../templates/paragraphs/paragraph--page-header/style.scss";
+@import "../../templates/paragraphs/paragraph--media-block/style.scss";
+@import "../../templates/paragraphs/paragraph--carousel-block/style.scss";
+@import "../../templates/paragraphs/paragraph--cards-block/style.scss";
+@import "../../templates/paragraphs/paragraph--post-block/style.scss";
+@import "../../templates/paragraphs/paragraph--single-card-panel-block/style.scss";
+@import "../../templates/paragraphs/paragraph--type--basic-block/style.scss";
+@import "../../templates/paragraphs/paragraph--type--testimonials/style.scss";
+@import "../../templates/paragraphs/paragraph--suspended-card/style.scss";
+@import "../../templates/paragraphs/paragraph--accordion-block/style.scss";
+@import "../../templates/paragraphs/paragraph--form-block/style.scss";
+@import "../../templates/paragraphs/paragraph--highlights_block/style.scss";
+@import "../../templates/paragraphs/paragraph--tiles-section/style.scss";
+@import "../../templates/paragraphs/paragraph--comparison-tables-section/style.scss";
+@import "../../templates/paragraphs/paragraph--overflowing-section/style.scss";
+@import "../../templates/paragraphs/paragraph--tabbed-section/style.scss";
+@import "../../templates/paragraphs/paragraph--categories-tab/style.scss";
+@import "../../templates/paragraphs/paragraph--centered-galery/style.scss";
+@import "../../templates/paragraphs/paragraph--simple-info-section/style.scss";
+@import "../../templates/paragraphs/paragraph--step-by-step/style.scss";
+@import "../../templates/paragraphs/paragraph--suspended-banner/style.scss";
+@import "../../templates/paragraphs/paragraph--showcase/style.scss";
+@import "../../templates/paragraphs/paragraph--temas-modulo-pam/style.scss";
+@import "../../templates/paragraphs/paragraph--repeater-block/style.scss";
+@import "../../templates/paragraphs/paragraph--header-with-slider/style.scss";
+@import "../../templates/paragraphs/paragraph--products-showcase/style.scss";
+@import "../../templates/paragraphs/paragraph--pam-module-detail/style.scss";
+@import "../../templates/paragraphs/paragraph--video-carousel/style.scss";
+@import "../../templates/paragraphs/paragraph--simple-list/style.scss";
+@import "../../templates/paragraphs/paragraph--image-grid/style.scss";
+@import "../../templates/paragraphs/paragraph--simple-header/style.scss";
+@import "../../templates/paragraphs/paragraph--contact-sidebar/style.scss";
+@import "../../templates/paragraphs/paragraph--contact-channels/style.scss";
+@import "../../templates/paragraphs/paragraph--tab-form-subject/style.scss";
+@import "../../templates/paragraphs/paragraph--section-download/style.scss";
+@import "../../templates/paragraphs/paragraph--slider-hero/style.scss";
+@import "../../templates/paragraphs/paragraph--shortcut-card/style.scss";
+@import "../../templates/paragraphs/paragraph--recrut-ai-jobs/style.scss";
+
+// Pages
+@import "../../templates/page/page--a-sanintgobam-canalizacao/style.scss";
+@import "../../templates/page/page--o-grupo-saintgobain/style.scss";
+@import "../../templates/page/page--certificacoes/style.scss";
+@import "../../templates/page/page--trabalhe-conosco/style.scss";
+@import "../../templates/page/page--cases/style.scss";
+@import "../../templates/page/page--canal-de-etica/style.scss";
+@import "../../templates/page/page--produtos/style.scss";
+@import "../../templates/page/page--casos-de-sucesso/style.scss";
+@import "../../templates/page/page--buscar-no-site/style.scss";
+
+// Views
+@import "../../templates/views/views-view--timeline/style.scss";
+@import "../../templates/views/views-view--downloads/style.scss";
+@import "../../templates/views/views-view--article/style.scss";
+@import "../../templates/views/views-view--servicos/style.scss";
+@import "../../templates/views/views-view--vagas/style.scss";
+@import "../../templates/views/views-view--cases/style.scss";
+
+// Components
+@import "../../templates/components/pager/style.scss";
+@import "../../templates/components/system-breadcrumb/style.scss";
+@import "../../templates/components/better-social-sharing-buttons/style.scss";
+
+// Nodes
+@import "../../templates/node/node--cases/style.scss";
+@import "../../templates/node/node--modulos-pam-academia/style.scss";
+@import "../../templates/node/node--article/style.scss";
+
+// Fields
+@import "../../templates/fields/field--node--field-galeria/style.scss";
+@import "../../templates/fields/field--node--field-depoimentos/style.scss";
+@import "../../templates/fields/input--checkbox/style.scss";

@@ -1,0 +1,29 @@
+uuid: 9a1d672e-d652-4025-8b3c-41cfb0b03c1a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_categories_tab_background
+    - media.type.image
+    - paragraphs.paragraphs_type.categories_tab
+id: paragraph.categories_tab.field_categories_tab_background
+field_name: field_categories_tab_background
+entity_type: paragraph
+bundle: categories_tab
+label: 'Categories Tab Background'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

@@ -1,0 +1,21 @@
+uuid: c9668a77-1bb1-4ef8-9bf1-41f289c8d605
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_mobile_upper_space
+field_name: field_mobile_upper_space
+entity_type: paragraph
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

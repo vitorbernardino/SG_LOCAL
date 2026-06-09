@@ -1,0 +1,116 @@
+uuid: e6b82174-c137-4cba-87ee-f568e052618b
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.basic_block.field_bottom_space
+    - field.field.paragraph.basic_block.field_cta
+    - field.field.paragraph.basic_block.field_detalhe_de_fundo
+    - field.field.paragraph.basic_block.field_imagem
+    - field.field.paragraph.basic_block.field_largura_completa
+    - field.field.paragraph.basic_block.field_mobile_bottom_space
+    - field.field.paragraph.basic_block.field_mobile_upper_space
+    - field.field.paragraph.basic_block.field_section_id
+    - field.field.paragraph.basic_block.field_texto
+    - field.field.paragraph.basic_block.field_titulo_alternativo
+    - field.field.paragraph.basic_block.field_upper_space
+    - image.style.thumbnail
+    - paragraphs.paragraphs_type.basic_block
+  module:
+    - image
+    - link
+    - text
+id: paragraph.basic_block.default
+targetEntityType: paragraph
+bundle: basic_block
+mode: default
+content:
+  field_bottom_space:
+    type: string_textfield
+    weight: 7
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_cta:
+    type: link_default
+    weight: 5
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_detalhe_de_fundo:
+    type: boolean_checkbox
+    weight: 10
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_imagem:
+    type: image_image
+    weight: 1
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_largura_completa:
+    type: boolean_checkbox
+    weight: 3
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_mobile_bottom_space:
+    type: string_textfield
+    weight: 9
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_mobile_upper_space:
+    type: string_textfield
+    weight: 8
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_section_id:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_texto:
+    type: text_textarea
+    weight: 4
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_titulo_alternativo:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_upper_space:
+    type: string_textfield
+    weight: 6
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

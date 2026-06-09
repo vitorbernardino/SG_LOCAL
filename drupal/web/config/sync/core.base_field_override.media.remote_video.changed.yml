@@ -1,0 +1,18 @@
+uuid: c93c8f56-7763-4eee-ba54-7a2b0de51043
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - media.type.remote_video
+id: media.remote_video.changed
+field_name: changed
+entity_type: media
+bundle: remote_video
+label: Alterado
+description: 'A hora que o item de mídia foi editado pela última vez.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

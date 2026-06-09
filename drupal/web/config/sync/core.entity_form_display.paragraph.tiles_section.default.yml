@@ -1,0 +1,33 @@
+uuid: 5b36f878-714a-4d92-839b-0e855a25e925
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.tiles_section.field_section_id
+    - field.field.paragraph.tiles_section.field_tiles_images
+    - paragraphs.paragraphs_type.tiles_section
+  module:
+    - media_library
+id: paragraph.tiles_section.default
+targetEntityType: paragraph
+bundle: tiles_section
+mode: default
+content:
+  field_section_id:
+    type: string_textfield
+    weight: 4
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_tiles_images:
+    type: media_library_widget
+    weight: 0
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

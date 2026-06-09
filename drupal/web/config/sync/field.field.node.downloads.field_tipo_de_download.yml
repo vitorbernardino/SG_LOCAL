@@ -1,0 +1,31 @@
+uuid: 6830c0a4-a571-4bfb-9473-ab3fb8ac5f9d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_tipo_de_download
+    - node.type.downloads
+    - taxonomy.vocabulary.tipo_de_download
+id: node.downloads.field_tipo_de_download
+field_name: field_tipo_de_download
+entity_type: node
+bundle: downloads
+label: 'Tipo de Download'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    target_uuid: a51bcf0f-98fd-4ec6-8ba5-a1340fda8003
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      tipo_de_download: tipo_de_download
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

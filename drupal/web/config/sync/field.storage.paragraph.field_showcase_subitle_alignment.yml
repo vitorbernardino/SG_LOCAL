@@ -1,0 +1,18 @@
+uuid: 8f9e6673-df30-4bfb-b775-e33ec0211b87
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_showcase_subitle_alignment
+field_name: field_showcase_subitle_alignment
+entity_type: paragraph
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

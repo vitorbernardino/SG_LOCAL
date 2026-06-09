@@ -1,0 +1,127 @@
+.paragraph--type--contact-channels {
+  .container {
+    padding-top: 66px;
+    padding-bottom: 83px;
+  }
+
+  &__title {
+    position: relative;
+    font-family: "Ubuntu" !important;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 44px;
+    text-align: left;
+    color: #fff;
+    margin-bottom: 43px;
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 24px;
+      height: 3px;
+      background-color: #fff;
+    }
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    max-height: 316px;
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 32px 24px;
+    gap: 20px;
+    @media (max-width: 768px) {
+      max-height: unset;
+    }
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+
+    @media (max-width: 768px) {
+      padding-bottom: 12px;
+      border-bottom: 1px solid #b2c5d7;
+    }
+
+    &--header {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+    }
+
+    &--ico {
+      display: none;
+      @media (max-width: 768px) {
+        transform: rotate(180deg);
+        display: flex;
+        margin-left: 8px;
+        transition: all ease 0.5s;
+      }
+    }
+
+    &--content {
+      display: flex;
+      flex-direction: column;
+      @media (max-width: 768px) {
+        overflow: hidden;
+        height: 0;
+        transition: all ease 0.5s;
+      }
+    }
+
+    @media (max-width: 768px) {
+      &.active &--content {
+        height: unset;
+        transition: all ease 0.5s;
+      }
+
+      &.active &--ico {
+        transform: rotate(0deg);
+        transition: all ease 0.5s;
+      }
+    }
+
+    &--title {
+      font-family: "Ubuntu" !important;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 28px;
+      text-align: left;
+      color: #4b5d6f;
+    }
+
+    &--subtitle {
+      //styleName: Body/Bold;
+      font-family: "Roboto" !important;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 20px;
+      text-align: left;
+      color: #4b5d6f;
+      margin-top: 20px;
+    }
+
+    &--info {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      font-family: "Roboto" !important;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 24px;
+      text-align: left;
+      margin-top: 12px;
+
+      svg {
+        margin-right: 8px;
+      }
+    }
+  }
+}

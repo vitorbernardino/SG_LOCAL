@@ -1,0 +1,93 @@
+uuid: 7601077c-222b-45e2-83bb-e01719b2af6c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.segmentos.field_cor
+    - field.field.taxonomy_term.segmentos.field_cor_do_texto
+    - taxonomy.vocabulary.segmentos
+  module:
+    - color_pickr
+    - field_group
+    - path
+    - text
+third_party_settings:
+  field_group:
+    group_cor_do_texto:
+      children:
+        - field_cor_do_texto
+      label: 'Cor do Texto'
+      region: content
+      parent_name: ''
+      weight: 4
+      format_type: fieldset
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        description: ''
+        required_fields: true
+    group_cor_da_categoria:
+      children:
+        - field_cor
+      label: 'Cor da Categoria'
+      region: content
+      parent_name: ''
+      weight: 2
+      format_type: fieldset
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        description: ''
+        required_fields: true
+id: taxonomy_term.segmentos.default
+targetEntityType: taxonomy_term
+bundle: segmentos
+mode: default
+content:
+  description:
+    type: text_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_cor:
+    type: color_pickr_default
+    weight: 3
+    region: content
+    settings:
+      theme: nano
+    third_party_settings: {  }
+  field_cor_do_texto:
+    type: color_pickr_default
+    weight: 4
+    region: content
+    settings:
+      theme: classic
+    third_party_settings: {  }
+  name:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 5
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 6
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  langcode: true

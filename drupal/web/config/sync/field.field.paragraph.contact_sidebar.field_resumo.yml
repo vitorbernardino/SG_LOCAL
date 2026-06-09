@@ -1,0 +1,19 @@
+uuid: 84f261e3-30a3-4782-8eff-0bfa1ea22243
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_resumo
+    - paragraphs.paragraphs_type.contact_sidebar
+id: paragraph.contact_sidebar.field_resumo
+field_name: field_resumo
+entity_type: paragraph
+bundle: contact_sidebar
+label: Descrição
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

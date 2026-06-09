@@ -1,0 +1,21 @@
+uuid: 67f37f27-fc3a-4961-b45b-e4173ef742e5
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_dark_mode
+    - paragraphs.paragraphs_type.categories_tab
+id: paragraph.categories_tab.field_dark_mode
+field_name: field_dark_mode
+entity_type: paragraph
+bundle: categories_tab
+label: 'Dark Mode'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

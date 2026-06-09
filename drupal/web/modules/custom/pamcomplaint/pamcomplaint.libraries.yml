@@ -1,0 +1,9 @@
+pamcomplaint:
+  dependencies:
+    - core/jquery
+    - core/drupal
+  js:
+    assets/js/scripts.js: {}
+  css:
+    theme:
+      assets/css/main.css: {}

@@ -1,0 +1,21 @@
+uuid: 79d3b2e3-d3c3-4fb4-98de-7f840d027e9c
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_detalhe_da_vantagem
+field_name: field_detalhe_da_vantagem
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

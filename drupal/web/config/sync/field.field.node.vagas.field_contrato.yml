@@ -1,0 +1,21 @@
+uuid: d5c3d89c-00c4-4f1d-b8b2-0966317f14a6
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_contrato
+    - node.type.vagas
+  module:
+    - options
+id: node.vagas.field_contrato
+field_name: field_contrato
+entity_type: node
+bundle: vagas
+label: Contrato
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

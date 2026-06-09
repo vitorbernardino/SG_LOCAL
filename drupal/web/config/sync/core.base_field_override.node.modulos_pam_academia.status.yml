@@ -1,0 +1,22 @@
+uuid: 1091bcbf-1e93-4102-8ecf-b00520088fc8
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.modulos_pam_academia
+id: node.modulos_pam_academia.status
+field_name: status
+entity_type: node
+bundle: modulos_pam_academia
+label: Publicado
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

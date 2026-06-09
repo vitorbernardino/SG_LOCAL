@@ -1,0 +1,21 @@
+uuid: 045f2865-88ed-43fe-b278-f820ae90068a
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_lighten_title
+    - paragraphs.paragraphs_type.carousel_block
+id: paragraph.carousel_block.field_lighten_title
+field_name: field_lighten_title
+entity_type: paragraph
+bundle: carousel_block
+label: 'Lighten Title'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

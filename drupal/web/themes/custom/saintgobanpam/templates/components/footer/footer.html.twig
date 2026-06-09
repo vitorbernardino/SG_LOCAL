@@ -1,0 +1,43 @@
+<footer class="footer">
+    {% if newsletter %}
+        {{newsletter}}
+    {% endif %}
+
+    {% if footer_col_1 or footer_col_2 or footer_col_3 or footer_col_4 %}
+        <div class="footer-top overflow-hidden">
+            <div class="container d-flex flex-wrap flex-column flex-xl-row">
+                {% if footer_col_1 %}
+                    <div class="d-flex flex-row flex-wrap flex-xl-column col-auto  col-xl-2 footer_col_1">
+                        {{footer_col_1}}
+                    </div>
+                {% endif %}
+
+                {% if footer_col_2 %}
+                    <div class="d-none d-xl-flex flex-fill flex-column footer_col_2">
+                        {{footer_col_2}}
+                    </div>
+                {% endif %}
+
+                {% if footer_col_3 %}
+                    <div class="d-flex flex-column footer_col_3">
+                        {{footer_col_3}}
+                    </div>
+                {% endif %}
+
+                {% if footer_col_4 %}
+                    <div class="d-flex flex-column col-auto  col-xl-2 footer_col_4">
+                        {{footer_col_4}}
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+    {% endif %}
+
+    {% if footer_bottom %}
+        <div{{ attributes.addClass("d-block footer-bottom") }}>
+            <div class="container d-flex flex-column flex-xl-row flex-wrap align-items-center justify-content-between">
+                {{ drupal_region('footer_bottom') }}
+            </div>
+        </div>
+    {% endif %}
+</footer>

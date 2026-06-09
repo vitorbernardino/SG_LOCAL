@@ -1,0 +1,18 @@
+uuid: 96cfc957-6b29-4783-b470-81eae91bd523
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: Downloads
+type: downloads
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

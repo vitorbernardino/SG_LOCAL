@@ -1,0 +1,22 @@
+uuid: 89daf185-9ccd-4bac-9e3b-a21355ddca2c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.timeline_2
+id: node.timeline_2.promote
+field_name: promote
+entity_type: node
+bundle: timeline_2
+label: 'Promovido para a página inicial'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

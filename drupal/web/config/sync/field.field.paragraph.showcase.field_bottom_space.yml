@@ -1,0 +1,21 @@
+uuid: 4b86745b-cd16-45f9-92e5-0ea827be46e6
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_bottom_space
+    - paragraphs.paragraphs_type.showcase
+id: paragraph.showcase.field_bottom_space
+field_name: field_bottom_space
+entity_type: paragraph
+bundle: showcase
+label: 'Bottom Space'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 80px
+default_value_callback: ''
+settings: {  }
+field_type: string

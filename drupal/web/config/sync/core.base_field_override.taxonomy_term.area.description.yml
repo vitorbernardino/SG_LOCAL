@@ -1,0 +1,21 @@
+uuid: 5cdab013-63b7-4ff0-b529-5aaf4ee6cfc9
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.area
+  module:
+    - text
+id: taxonomy_term.area.description
+field_name: description
+entity_type: taxonomy_term
+bundle: area
+label: Descrição
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

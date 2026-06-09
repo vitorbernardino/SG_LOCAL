@@ -1,0 +1,7 @@
+scss.admin:
+  path: '/admin/config/development/scss'
+  defaults:
+    _form: '\Drupal\scss\Form\ScssSettingsForm'
+    _title: 'SCSS Compiler'
+  requirements:
+    _permission: 'administer site configuration'

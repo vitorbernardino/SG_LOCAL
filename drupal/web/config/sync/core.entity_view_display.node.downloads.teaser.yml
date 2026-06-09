@@ -1,0 +1,54 @@
+uuid: daa4babf-f57b-464a-b21c-f0101f008164
+langcode: pt-br
+status: false
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.downloads.body
+    - field.field.node.downloads.field_arquivo
+    - field.field.node.downloads.field_image
+    - field.field.node.downloads.field_tipo_de_download
+    - image.style.medium
+    - node.type.downloads
+  module:
+    - image
+    - text
+    - user
+id: node.downloads.teaser
+targetEntityType: node
+bundle: downloads
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: content
+      image_style: medium
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+  sharing_buttons:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_arquivo: true
+  field_tipo_de_download: true
+  langcode: true

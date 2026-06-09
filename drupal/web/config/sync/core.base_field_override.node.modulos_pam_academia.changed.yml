@@ -1,0 +1,18 @@
+uuid: a2c5f280-fca8-474c-a33d-104248b786cf
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.modulos_pam_academia
+id: node.modulos_pam_academia.changed
+field_name: changed
+entity_type: node
+bundle: modulos_pam_academia
+label: Alterado
+description: 'A hora em que node foi editado pela última vez.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

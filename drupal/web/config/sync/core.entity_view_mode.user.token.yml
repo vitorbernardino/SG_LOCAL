@@ -1,0 +1,11 @@
+uuid: 03c96fe2-7adb-4332-8e2b-3079f85492f9
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - user
+id: user.token
+label: Token
+description: ''
+targetEntityType: user
+cache: true

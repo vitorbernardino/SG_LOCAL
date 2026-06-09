@@ -1,0 +1,25 @@
+uuid: 2974dfed-d813-484f-8ea8-49ff281ce879
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_form
+    - paragraphs.paragraphs_type.form_block
+  module:
+    - webform
+id: paragraph.form_block.field_form
+field_name: field_form
+entity_type: paragraph
+bundle: form_block
+label: Form
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:webform'
+  handler_settings:
+    target_bundles: null
+    auto_create: false
+field_type: webform

@@ -1,0 +1,5 @@
+name: Admin Host Guard
+type: module
+description: "Rewrites redirects to keep admin host."
+core_version_requirement: ^10 || ^11
+package: Saintgobain

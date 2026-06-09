@@ -1,0 +1,22 @@
+uuid: ed93c3cf-5433-431e-a4c9-e08aa4c8d96d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.aplicacoes
+id: taxonomy_term.aplicacoes.status
+field_name: status
+entity_type: taxonomy_term
+bundle: aplicacoes
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

@@ -1,0 +1,15 @@
+services:
+  frontpage_per_lang.language_front_page:
+    class: Drupal\frontpage_per_lang\LanguageFrontPage
+    arguments: ['@config.factory', '@config.typed', '@language_manager', '@path.validator', '@path_alias.manager']
+  frontpage_per_lang.path_preprocessor_alter:
+    class: Drupal\frontpage_per_lang\PathProcessor\PathProcessorAlter
+    public: false
+    decorates: path_processor_front
+    decoration_priority: 10
+    arguments: ['@config.factory', '@language_manager']
+  frontpage_per_lang.path_matcher_alter:
+    class: Drupal\frontpage_per_lang\Path\PathMatcherAlter
+    public: false
+    decorates: path.matcher
+    arguments: ['@config.factory', '@current_route_match', '@language_manager']

@@ -1,0 +1,19 @@
+uuid: 1e5b50e4-6070-4ae2-aebe-6e662bdda00b
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_showcase_title
+    - paragraphs.paragraphs_type.showcase
+id: paragraph.showcase.field_showcase_title
+field_name: field_showcase_title
+entity_type: paragraph
+bundle: showcase
+label: 'Showcase Title'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,9 @@
+uuid: 0b04c92f-8501-46eb-8df2-76586fe13f50
+langcode: pt-br
+status: true
+dependencies: {  }
+name: 'Tipo de Download'
+vid: tipo_de_download
+description: null
+weight: 0
+new_revision: false

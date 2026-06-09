@@ -1,0 +1,23 @@
+uuid: a8998d84-f547-4c5f-8ecd-6c0b9dd097ce
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_cta
+    - paragraphs.paragraphs_type.post_block
+  module:
+    - link
+id: paragraph.post_block.field_cta
+field_name: field_cta
+entity_type: paragraph
+bundle: post_block
+label: CTA
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

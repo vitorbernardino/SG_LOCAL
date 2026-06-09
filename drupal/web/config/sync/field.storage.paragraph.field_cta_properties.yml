@@ -1,0 +1,21 @@
+uuid: 6572b61b-66b1-4cfd-875f-d0f02a7f38ce
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_cta_properties
+field_name: field_cta_properties
+entity_type: paragraph
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

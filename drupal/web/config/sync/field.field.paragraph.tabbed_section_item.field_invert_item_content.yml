@@ -1,0 +1,21 @@
+uuid: c6e7b980-8697-4af2-8616-b4283842e5eb
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_invert_item_content
+    - paragraphs.paragraphs_type.tabbed_section_item
+id: paragraph.tabbed_section_item.field_invert_item_content
+field_name: field_invert_item_content
+entity_type: paragraph
+bundle: tabbed_section_item
+label: 'Invert Item Content'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

@@ -1,0 +1,18 @@
+uuid: b48bb76f-658a-496a-b2d3-a69720882863
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.tabbed_section_item
+id: paragraph.tabbed_section_item.created
+field_name: created
+entity_type: paragraph
+bundle: tabbed_section_item
+label: 'Escrito em'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

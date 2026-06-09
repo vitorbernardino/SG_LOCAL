@@ -1,0 +1,22 @@
+uuid: 5c0cb7a6-aba6-47be-9d60-e0b03f0bd8e0
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - media.type.document
+id: media.document.status
+field_name: status
+entity_type: media
+bundle: document
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

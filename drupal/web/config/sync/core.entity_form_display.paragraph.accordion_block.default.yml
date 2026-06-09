@@ -1,0 +1,72 @@
+uuid: 2e2012aa-7152-42b3-84a7-3964266f8709
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.accordion_block.field_imagem
+    - field.field.paragraph.accordion_block.field_items
+    - field.field.paragraph.accordion_block.field_largura_completa
+    - field.field.paragraph.accordion_block.field_section_id
+    - field.field.paragraph.accordion_block.field_titulo_alternativo
+    - image.style.thumbnail
+    - paragraphs.paragraphs_type.accordion_block
+  module:
+    - image
+    - paragraphs
+id: paragraph.accordion_block.default
+targetEntityType: paragraph
+bundle: accordion_block
+mode: default
+content:
+  field_imagem:
+    type: image_image
+    weight: 0
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_items:
+    type: paragraphs
+    weight: 3
+    region: content
+    settings:
+      title: Parágrafo
+      title_plural: Paragraphs
+      edit_mode: open
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
+      features:
+        collapse_edit_all: collapse_edit_all
+        duplicate: duplicate
+    third_party_settings: {  }
+  field_largura_completa:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_section_id:
+    type: string_textfield
+    weight: 4
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_titulo_alternativo:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

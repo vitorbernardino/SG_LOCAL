@@ -1,0 +1,31 @@
+@mixin toRem($property, $value) {
+    #{$property}: ($value / 16) + rem;
+}
+
+$palettes: (
+    black: (base: #000, dark: #1D1D1D, medium: #424242, medium-light: #A6A6A6, light: #E6E7E8, lightest: #F1F3F6),
+    white: (base: #fff, medium: #F9F9F9),
+    green: (base: #05753A),
+    gray: (base: #1B232C, dark: #232F3C, medium: #4B5D6F, light: #8095AA, lightest: #8095AA),
+    secondary: (base: #00448A, medium: #1F6795, light: #2A8BBA, lightest: #8CADDC),
+    primary: (base: #E14705, hover: #CB4309, dark: #902C01, medium: #F26F1F, light: #F28212, lightest: #FEB258),
+);
+
+@function color($color,$tone){
+
+    @if map-has-key($palettes,$color){
+        $color: map-get($palettes,$color);
+
+            @if map-has-key($color,$tone){
+                $tone: map-get($color,$tone);
+                @return $tone;
+            }
+
+            @warn "unknown tone `#{$tone}` in color";
+            @return null;        
+    }
+
+    @warn "unknown color `#{$color}` in palette";
+    @return null;
+   
+}

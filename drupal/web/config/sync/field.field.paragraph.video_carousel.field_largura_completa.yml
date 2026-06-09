@@ -1,0 +1,21 @@
+uuid: af786c58-6f82-4ba9-b35a-19dd6a25aa7e
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_largura_completa
+    - paragraphs.paragraphs_type.video_carousel
+id: paragraph.video_carousel.field_largura_completa
+field_name: field_largura_completa
+entity_type: paragraph
+bundle: video_carousel
+label: 'Largura completa'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

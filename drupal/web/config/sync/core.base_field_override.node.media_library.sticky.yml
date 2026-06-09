@@ -1,0 +1,22 @@
+uuid: d835986f-4514-406e-9a37-010eaca536fe
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.media_library
+id: node.media_library.sticky
+field_name: sticky
+entity_type: node
+bundle: media_library
+label: 'Destacado no topo da página'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

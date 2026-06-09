@@ -1,0 +1,20 @@
+uuid: 4f47a01a-164e-40b0-a530-1a07f4acd767
+langcode: pt-br
+status: true
+dependencies:
+  enforced:
+    module:
+      - webform
+_core:
+  default_config_hash: mII4acOv33s-j8PINywrCag4OITbeJGxdPO373dnHHw
+id: education
+label: Educação
+category: Demográfico
+likert: false
+options: |
+  Segundo grau: Segundo grau
+  Profissionalizante: Profissionalizante
+  Graduação: Graduação
+  Especialização: Especialização
+  Mestrado: Mestrado
+  Doutorado: Doutorado

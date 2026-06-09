@@ -1,0 +1,18 @@
+services:
+  sg_multilingual_frontpage.path_processor_front:
+    class: Drupal\sg_multilingual_frontpage\PathProcessor\MultilingualFrontPathProcessor
+    public: false
+    decorates: path_processor_front
+    decoration_priority: 10
+    arguments:
+      - '@config.factory'
+      - '@language_manager'
+  sg_multilingual_frontpage.path_matcher:
+    class: Drupal\sg_multilingual_frontpage\Path\MultilingualPathMatcher
+    public: false
+    decorates: path.matcher
+    decoration_priority: 10
+    arguments:
+      - '@config.factory'
+      - '@current_route_match'
+      - '@language_manager'

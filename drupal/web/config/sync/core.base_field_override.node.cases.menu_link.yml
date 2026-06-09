@@ -1,0 +1,20 @@
+uuid: d2511126-d5ae-493a-8f89-5bb462f6c5b6
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.cases
+id: node.cases.menu_link
+field_name: menu_link
+entity_type: node
+bundle: cases
+label: 'Link de menu'
+description: 'Link de menu computado para o node (disponível apenas durante a gravação do node).'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

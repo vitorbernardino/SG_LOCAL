@@ -1,0 +1,120 @@
+{#
+/**
+ * @file
+ * Default theme implementation to display a paragraph.
+ *
+ * Available variables:
+ * - paragraph: Full paragraph entity.
+ *   Only method names starting with "get", "has", or "is" and a few common
+ *   methods such as "id", "label", and "bundle" are available. For example:
+ *   - paragraph.getCreatedTime() will return the paragraph creation timestamp.
+ *   - paragraph.id(): The paragraph ID.
+ *   - paragraph.bundle(): The type of the paragraph, for example, "image" or "text".
+ *   - paragraph.getOwnerId(): The user ID of the paragraph author.
+ *   See Drupal\paragraphs\Entity\Paragraph for a full list of public properties
+ *   and methods for the paragraph object.
+ * - content: All paragraph items. Use {{ content }} to print them all,
+ *   or print a subset such as {{ content.field_example }}. Use
+ *   {{ content|without('field_example') }} to temporarily suppress the printing
+ *   of a given child element.
+ * - attributes: HTML attributes for the containing element.
+ *   The attributes.class element may contain one or more of the following
+ *   classes:
+ *   - paragraphs: The current template type (also known as a "theming hook").
+ *   - paragraphs--type-[type]: The current paragraphs type. For example, if the paragraph is an
+ *     "Image" it would result in "paragraphs--type--image". Note that the machine
+ *     name will often be in a short form of the human readable label.
+ *   - paragraphs--view-mode--[view_mode]: The View Mode of the paragraph; for example, a
+ *     preview would result in: "paragraphs--view-mode--preview", and
+ *     default: "paragraphs--view-mode--default".
+ * - view_mode: View mode; for example, "preview" or "full".
+ * - logged_in: Flag for authenticated user status. Will be true when the
+ *   current user is a logged-in member.
+ * - is_admin: Flag for admin user status. Will be true when the current user
+ *   is an administrator.
+ *
+ * @see template_preprocess_paragraph()
+ *
+ * @ingroup themeable
+ */
+#}
+{%
+  set classes = [
+    paragraph.bundle|clean_class,
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+    paragraph.field_showcase_backgorund.value[0].target_id == '' ? 'section-detail-'~paragraph.uuid.value : '',
+    not paragraph.isPublished() ? 'paragraph--unpublished'
+  ]
+%}
+{% block paragraph %}
+    <style>
+		.container-padding-{{paragraph.uuid.value}} {
+			padding-top: {{paragraph.field_mobile_upper_space.value ? paragraph.field_mobile_upper_space.value : '48px'}} !important;
+			padding-bottom: {{paragraph.field_mobile_bottom_space.value ? paragraph.field_mobile_bottom_space.value : '56px'}} !important;
+		}
+
+		@media (min-width: 768px) {
+			.container-padding-{{paragraph.uuid.value}} {
+				padding-top: {{paragraph.field_upper_space.value ? paragraph.field_upper_space.value : '90px'}} !important;
+				padding-bottom: {{paragraph.field_bottom_space.value ? paragraph.field_bottom_space.value : '90px'}} !important;
+			}
+		}
+
+    .section-detail-{{paragraph.uuid.value}}::after  {
+      position: absolute;
+      content: '';
+      width: 50%;
+      height: 276px;
+      top: 0;
+      right: 0;
+
+      background-size: cover;
+      background-repeat: no-repeat;
+      z-index: -1;
+      background-image: url('{{ base_path }}{{ directory }}/assets/img/showcase-detail-mobiel.png');
+    }
+
+    @media (min-width: 768px) {
+      .section-detail-{{paragraph.uuid.value}}::after  {
+        width: 60%;
+        height: 100%;
+        top: unset;
+        right: unset;
+        bottom: 0;
+        left: 0;
+        background-image: url('{{ base_path }}{{ directory }}/assets/img/showcase-detail.png');
+      }
+    }
+
+  	</style>
+    <section {{attributes.addClass(classes)}}
+    {# {% if paragraph.field_showcase_backgorund.value[0].target_id %}
+      style="background-image: url({{ file_url(get_image_by_id(paragraph.field_showcase_backgorund.value[0].target_id)['uri'])  }}); {{paragraph.field_full_background.value ? '' : 'background-size: 100% 60%;' }};"
+    {% endif %} #}
+    {% if paragraph.field_section_id.value %}
+      id="{{paragraph.field_section_id.value}}"
+    {% endif %}
+    >
+      <div class="paragraph--type--showcase__bg">
+        {{content.field_showcase_backgorund}}
+      </div>
+        <div class="container container-padding-{{paragraph.uuid.value}} ">
+            <h1 class="paragraph--type--showcase__title {{paragraph.field_showcase_title_alignment.value == 1 ? 'center':''}} {{paragraph.field_lighten_title.value == 1 ? 'light':''}}">{{paragraph.field_showcase_title.value}}</h1>
+            {% if paragraph.field_showcase_description.value %}
+              <p class="paragraph--type--showcase__subtitle {{paragraph.field_lighten_title.value == 1 ? 'light':''}} {{paragraph.field_showcase_subitle_alignment.value == 1 ? 'center':''}}" >{{paragraph.field_showcase_description.value}}</p>
+            {% endif %}
+            <div class="paragraph--type--showcase__container {{paragraph.field_it_s_a_stack_on_mobile.value ? 'stack' : '' }}">
+                {% block content %}
+                    {{content.field_showcase_content}}
+                {% endblock %}
+            </div>
+            {% if paragraph.field_showcase_cta.value %}
+              <div class="paragraph--type--showcase__cta">
+                  <a class="cta-item" href="{{handle_cta_uri(paragraph.field_showcase_cta.value[0].uri)}}">{{paragraph.field_showcase_cta.value[0].title}}</a>
+              </div>
+            {% endif %}
+        </div>
+    </section>
+{% endblock paragraph %}

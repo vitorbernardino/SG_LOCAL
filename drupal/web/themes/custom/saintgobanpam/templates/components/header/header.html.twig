@@ -1,0 +1,37 @@
+<header class="header d-flex flex-column">
+	{% if topbar %}
+        {% include directory ~ '/templates/partials/topbar/topbar.html.twig' with {
+            topbar: topbar,
+        } %}
+	{% endif %}
+
+	{% if header_top %}
+		<div class="header-top col-12">
+			<div class="container d-flex align-items-center justify-content-end flex-wrap">
+				{{ header_top }}
+
+				<button class="hamburger hamburger--collapse p-0 me-0 mt-0 mb-0 d-flex align-items-center justify-content-center d-xl-none" type="button">
+					<span class="hamburger-box">
+						<span class="hamburger-inner"></span>
+					</span>
+				</button>
+			</div>
+		</div>
+	{% endif %}
+
+	{% if header_main_navigation %}
+		<nav class="header-main-navigation col-12 d-none d-xl-block">
+			<div class="container">
+				{{header_main_navigation}}
+			</div>
+		</nav>
+	{% endif %}
+
+	{% if header_bottom %}
+		<div class="header-bottom d-flex d-xl-none flex-column col-12" tabindex="-1">
+			<div class="container-fluid">
+				{{ header_bottom }}
+			</div>
+		</div>
+	{% endif %}
+</header>

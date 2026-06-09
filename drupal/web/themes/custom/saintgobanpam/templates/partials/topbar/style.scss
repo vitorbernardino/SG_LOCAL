@@ -1,0 +1,9 @@
+.topbar {
+    background-color: color(white, medium);
+    z-index: 80;
+    position: relative;
+    > [class*="container"] {
+        padding-top: 9px;
+        padding-bottom: 9px;
+    }
+}

@@ -1,0 +1,32 @@
+{#
+/**
+ * @file
+ * Default theme implementation for a select element.
+ *
+ * Available variables:
+ * - attributes: HTML attributes for the <select> tag.
+ * - options: The <option> element children.
+ *
+ * @see template_preprocess_select()
+ *
+ * @ingroup themeable
+ */
+#}
+{% apply spaceless %}
+<select{{attributes}}>
+	{% for option in options %}
+		{% if option.type == 'optgroup' %}
+			<optgroup label="{{ option.label }}">
+				{% for sub_option in option.options %}
+					<option value="{{ sub_option.value }}" {{ sub_option.selected ? ' selected="selected"' }}>{{ sub_option.label }}</option>
+				{% endfor %}
+			</optgroup>
+		{% elseif option.type == 'option' %}
+			<option value="{{ option.value }}" {{ option.selected ? ' selected="selected"' }}>{{ option.label }}</option>
+		{% endif %}
+	{% endfor %}
+</select>
+<svg width="18" height="10" viewbox="0 0 18 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+	<path fill-rule="evenodd" clip-rule="evenodd" d="M9.93024 9.27918C9.78961 9.41963 9.59899 9.49852 9.40024 9.49852C9.20149 9.49852 9.01086 9.41963 8.87024 9.27918L1.37024 1.77918C1.23776 1.637 1.16563 1.44896 1.16906 1.25465C1.17249 1.06035 1.2512 0.874968 1.38862 0.737555C1.52603 0.600142 1.71141 0.52143 1.90571 0.518002C2.10002 0.514574 2.28806 0.586697 2.43024 0.719177L9.40024 7.68918L16.3702 0.719177C16.4389 0.64549 16.5217 0.586388 16.6137 0.545396C16.7057 0.504404 16.805 0.482362 16.9057 0.480585C17.0064 0.478809 17.1064 0.497333 17.1998 0.535054C17.2932 0.572775 17.3781 0.62892 17.4493 0.700138C17.5205 0.771357 17.5766 0.856191 17.6144 0.949579C17.6521 1.04297 17.6706 1.143 17.6688 1.2437C17.6671 1.3444 17.645 1.44372 17.604 1.53571C17.563 1.62771 17.5039 1.71051 17.4302 1.77918L9.93024 9.27918Z" fill="#4B5D6F" stroke="#4B5D6F" stroke-width="0.5"/>
+</svg>
+{% endapply %}

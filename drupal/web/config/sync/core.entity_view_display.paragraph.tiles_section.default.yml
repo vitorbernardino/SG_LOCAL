@@ -1,0 +1,31 @@
+uuid: 544c6aec-6218-4fc9-acf7-49b447265262
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.tiles_section.field_section_id
+    - field.field.paragraph.tiles_section.field_tiles_images
+    - paragraphs.paragraphs_type.tiles_section
+id: paragraph.tiles_section.default
+targetEntityType: paragraph
+bundle: tiles_section
+mode: default
+content:
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_tiles_images:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

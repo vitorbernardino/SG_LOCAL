@@ -1,0 +1,14 @@
+#block-saintgobanpam-redessociais {
+  gap: 10px;
+  color: color(secondary, base);
+  // @extend .flex-fill;
+  @include toRem(font-size, 18);
+  ul {
+    gap: 16px;
+    .item {
+      &-link {
+        color: inherit;
+      }
+    }
+  }
+}

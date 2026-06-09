@@ -1,0 +1,23 @@
+uuid: 40fd9348-9c3d-4bb7-b08b-26cd4153760d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_nota
+    - paragraphs.paragraphs_type.testimonials
+id: paragraph.testimonials.field_nota
+field_name: field_nota
+entity_type: paragraph
+bundle: testimonials
+label: Nota
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: 1
+  max: 5
+  prefix: ''
+  suffix: ''
+field_type: integer

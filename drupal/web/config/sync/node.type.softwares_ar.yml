@@ -1,0 +1,18 @@
+uuid: 4a20fdd2-c79f-4a3d-b79c-bb92c585e1dc
+langcode: es
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - menu-principal-es
+    parent: 'menu-principal-es:'
+name: 'Softwares AR'
+type: softwares_ar
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

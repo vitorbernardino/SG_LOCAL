@@ -1,0 +1,18 @@
+uuid: 2eec2dc0-dd59-4df5-9bf5-d6b11df3b447
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.downloads_ar
+id: taxonomy_term.downloads_ar.name
+field_name: name
+entity_type: taxonomy_term
+bundle: downloads_ar
+label: Nome
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,43 @@
+{# {% if multisites %} #}
+{% if languages['current'].getId() == 'pt-br' %}
+  {%
+    set countryList = [
+      {'lang':'pt-br', 'country':'Brasil', 'url':'https://www.sgpam.com.br/' },
+      {'lang':'ar', 'country':'Argentina', 'url':'https://www.sgpam.com.ar'},
+    ]
+  %}
+{% else %}
+  {%
+    set countryList = [
+      {'lang':'ar', 'country':'Argentina', 'url':'https://www.sgpam.com.ar'},
+      {'lang':'pt-br', 'country':'Brasil', 'url':'https://www.sgpam.com.br/' },
+    ]
+  %}
+{% endif %}
+
+<div class="language-switch__wrapper">
+  <div class="language-switch__label">{{ 'Encontre o site da sua região.'|t }}</div>
+  <nav class="language-switch">
+      <span class="current-lang d-flex align-items-center justify-content-end">
+          <img alt="{{ countryList[0].country }}" height="22" loading="lazy" src="{{baseUrl ~ '/' ~ path ~ '/assets/img/' ~ countryList[0].lang ~ '.svg' }}" />
+          {{ countryList[0].country }}
+          <i class="fa-solid fa-angle-down"></i>
+      </span>
+      <ul class="languages d-none flex-column">
+          {% for country in countryList %}
+              {% if country.lang != countryList[0].lang %}
+                  <li class="nav-item d-block">
+                      <a
+                          title="{{country.lang}}"
+                          class="d-flex align-items-center nav-link"
+                          href="{{country.url}}">
+                          <img alt="{{country.lang}}" height="22" loading="lazy" src="{{baseUrl ~ '/' ~ path ~ '/assets/img/' ~ country.lang ~ '.svg' }}" />
+                          {{country.country}}
+                      </a>
+                  </li>
+              {% endif %}
+          {% endfor %}
+      </ul>
+  </nav>
+</div>
+{# {% endif %} #}

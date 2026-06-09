@@ -1,0 +1,21 @@
+uuid: 55450735-09b9-44a5-886a-671c7fb79e64
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.downloads_ar
+  module:
+    - text
+id: taxonomy_term.downloads_ar.description
+field_name: description
+entity_type: taxonomy_term
+bundle: downloads_ar
+label: Descrição
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

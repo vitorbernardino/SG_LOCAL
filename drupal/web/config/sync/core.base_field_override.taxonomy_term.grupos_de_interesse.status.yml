@@ -1,0 +1,22 @@
+uuid: 659fbc86-6a77-4c0c-b93c-fdac2f4a6019
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.grupos_de_interesse
+id: taxonomy_term.grupos_de_interesse.status
+field_name: status
+entity_type: taxonomy_term
+bundle: grupos_de_interesse
+label: Publicado
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

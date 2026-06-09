@@ -1,0 +1,5 @@
+services:
+  scss.commands:
+    class: \Drupal\scss\Commands\ScssCommands
+    tags:
+    - { name: drush.command }

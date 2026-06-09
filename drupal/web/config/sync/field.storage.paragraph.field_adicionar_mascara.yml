@@ -1,0 +1,18 @@
+uuid: 5c8a6fd4-c822-440f-a72f-38747b800010
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_adicionar_mascara
+field_name: field_adicionar_mascara
+entity_type: paragraph
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

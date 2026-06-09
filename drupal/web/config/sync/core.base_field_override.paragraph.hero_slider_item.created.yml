@@ -1,0 +1,18 @@
+uuid: e92e1710-538d-4ea7-97f4-c4d2a1a21899
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.hero_slider_item
+id: paragraph.hero_slider_item.created
+field_name: created
+entity_type: paragraph
+bundle: hero_slider_item
+label: 'Escrito em'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

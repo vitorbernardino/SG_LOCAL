@@ -1,0 +1,22 @@
+uuid: 95ee877e-ef48-4926-825a-500a75975342
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.media_library
+id: node.media_library.status
+field_name: status
+entity_type: node
+bundle: media_library
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

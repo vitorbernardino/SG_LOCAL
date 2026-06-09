@@ -1,0 +1,60 @@
+uuid: 49442386-8b36-456d-9349-6429c2955135
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.localizacoes.field_cep
+    - field.field.node.localizacoes.field_cidade
+    - field.field.node.localizacoes.field_email
+    - field.field.node.localizacoes.field_endereco
+    - field.field.node.localizacoes.field_estado
+    - field.field.node.localizacoes.field_fax
+    - field.field.node.localizacoes.field_imagem_fundo
+    - field.field.node.localizacoes.field_latitude
+    - field.field.node.localizacoes.field_logo_distribuidor
+    - field.field.node.localizacoes.field_longitude
+    - field.field.node.localizacoes.field_pais
+    - field.field.node.localizacoes.field_responsavel
+    - field.field.node.localizacoes.field_site
+    - field.field.node.localizacoes.field_subtitulo
+    - field.field.node.localizacoes.field_telefone
+    - field.field.node.localizacoes.field_tipo
+    - field.field.node.localizacoes.field_titulo_do_fundo
+    - node.type.localizacoes
+  module:
+    - user
+id: node.localizacoes.teaser
+targetEntityType: node
+bundle: localizacoes
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+  sharing_buttons:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_cep: true
+  field_cidade: true
+  field_email: true
+  field_endereco: true
+  field_estado: true
+  field_fax: true
+  field_imagem_fundo: true
+  field_latitude: true
+  field_logo_distribuidor: true
+  field_longitude: true
+  field_pais: true
+  field_responsavel: true
+  field_site: true
+  field_subtitulo: true
+  field_telefone: true
+  field_tipo: true
+  field_titulo_do_fundo: true
+  langcode: true

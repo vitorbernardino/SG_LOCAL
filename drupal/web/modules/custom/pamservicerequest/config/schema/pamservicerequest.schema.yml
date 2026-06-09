@@ -1,0 +1,10 @@
+pamservicerequest.settings:
+  type: config_object
+  label: PAM Service Request Form Content Type Settings
+  mapping:
+    allowed_types:
+      type: sequence
+      label: Content types the Pam Service Request Form can display on
+      sequence:
+        type: string
+        label: Content Type

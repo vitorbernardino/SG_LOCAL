@@ -1,0 +1,112 @@
+{#
+/**
+ * @file
+ * Default theme implementation to display a pager.
+ *
+ * Available variables:
+ * - heading_id: Pagination heading ID.
+ * - items: List of pager items.
+ *   The list is keyed by the following elements:
+ *   - first: Item for the first page; not present on the first page of results.
+ *   - previous: Item for the previous page; not present on the first page
+ *     of results.
+ *   - next: Item for the next page; not present on the last page of results.
+ *   - last: Item for the last page; not present on the last page of results.
+ *   - pages: List of pages, keyed by page number.
+ *   Sub-sub elements:
+ *   items.first, items.previous, items.next, items.last, and each item inside
+ *   items.pages contain the following elements:
+ *   - href: URL with appropriate query parameters for the item.
+ *   - attributes: A keyed list of HTML attributes for the item.
+ *   - text: The visible text used for the item link, such as "‹ Previous"
+ *     or "Next ›".
+ * - current: The page number of the current page.
+ * - ellipses: If there are more pages than the quantity allows, then an
+ *   ellipsis before or after the listed pages may be present.
+ *   - previous: Present if the currently visible list of pages does not start
+ *     at the first page.
+ *   - next: Present if the visible list of pages ends before the last page.
+ *
+ * @see template_preprocess_pager()
+ *
+ * @ingroup themeable
+ */
+#}
+{% if items %}
+	<nav class="pager" role="navigation" aria-labelledby="{{ heading_id }}">
+		<div class="container d-flex flex-column flex-md-row align-items-md-center justify-content-md-between g-2">
+			<p class="counter pe-1">
+        <strong>{{total_items}}</strong> Resultados
+      </p>
+
+			<ul class="pager__items js-pager__items ps-1 d-flex align-items-center justify-content-md-end g-2">
+				{# Print first item if we are not on the first page. #}
+				{# {% if items.first %}
+					<li class="pager__item pager__item--first ms-1 me-1">
+						<a href="{{ items.first.href }}" title="{{ 'Go to first page'|t }}" {{ items.first.attributes|without('href', 'title') }}>
+							<span class="visually-hidden">{{ 'First page'|t }}</span>
+							<span aria-hidden="true">{{ items.first.text|default('« First'|t) }}</span>
+						</a>
+					</li>
+				{% endif %} #}
+				{# Print previous item if we are not on the first page. #}
+				{% if items.previous %}
+					<li class="pager__item pager__item--previous">
+            <svg xmlns="http://www.w3.org/2000/svg" width="7" height="12" viewBox="0 0 7 12" fill="none">
+                <path d="M2.67791 5.9997L6.13227 2.4597C6.31401 2.27234 6.41603 2.01889 6.41603 1.7547C6.41603 1.49052 6.31401 1.23707 6.13227 1.0497C6.04155 0.955976 5.93363 0.881582 5.81472 0.830813C5.69581 0.780044 5.56826 0.753906 5.43944 0.753906C5.31063 0.753906 5.18308 0.780044 5.06417 0.830813C4.94526 0.881582 4.83734 0.955976 4.74662 1.0497L0.609199 5.2897C0.517738 5.38267 0.445144 5.49327 0.395603 5.61513C0.346063 5.73699 0.320557 5.86769 0.320557 5.9997C0.320557 6.13172 0.346063 6.26242 0.395603 6.38428C0.445144 6.50614 0.517738 6.61674 0.609199 6.7097L4.74662 10.9997C4.8378 11.0924 4.94594 11.1657 5.06483 11.2155C5.18372 11.2652 5.31102 11.2905 5.43944 11.2897C5.56787 11.2905 5.69517 11.2652 5.81406 11.2155C5.93295 11.1657 6.04109 11.0924 6.13227 10.9997C6.31401 10.8123 6.41603 10.5589 6.41603 10.2947C6.41603 10.0305 6.31401 9.77707 6.13227 9.5897L2.67791 5.9997Z" fill="#E14705"/>
+            </svg>
+						<a href="{{ items.previous.href }}" title="{{ 'Go to previous page'|t }}" rel="prev" {{ items.previous.attributes|without('href', 'title', 'rel') }}>
+							<span class="visually-hidden">{{ 'Previous page'|t }}</span>
+							<span aria-hidden="true">{{ items.previous.text|default('‹ Previous'|t) }}</span>
+						</a>
+					</li>
+				{% endif %}
+				{# Add an ellipsis if there are further previous pages. #}
+				{% if ellipses.previous %}
+					<li class="pager__item pager__item--ellipsis" role="presentation">&hellip;</li>
+				{% endif %}
+				{# Now generate the actual pager piece. #}
+				{% for key, item in items.pages %}
+					<li class="pager__item{{ current == key ? ' is-active' : '' }}">
+						{% if current == key %}
+							{% set title = 'Current page'|t %}
+						{% else %}
+							{% set title = 'Go to page @key'|t({'@key': key}) %}
+						{% endif %}
+						<a href="{{ item.href }}" title="{{ title }}" {{ item.attributes|without('href', 'title') }}>
+							<span class="visually-hidden">
+								{{ current == key ? 'Current page'|t : 'Page'|t }}
+							</span>
+							{{- key -}}
+						</a>
+					</li>
+				{% endfor %}
+				{# Add an ellipsis if there are further next pages. #}
+				{% if ellipses.next %}
+					<li class="pager__item pager__item--ellipsis" role="presentation">&hellip;</li>
+				{% endif %}
+				{# Print next item if we are not on the last page. #}
+				{% if items.next %}
+					<li class="pager__item pager__item--next">
+						<a href="{{ items.next.href }}" title="{{ 'Go to next page'|t }}" rel="next" {{ items.next.attributes|without('href', 'title', 'rel') }}>
+							<span class="visually-hidden">{{ 'Next page'|t }}</span>
+							<span aria-hidden="true">{{ items.next.text|default('Next ›'|t) }}</span>
+						</a>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M14.5517 11.2897L10.4143 7.0497C10.3236 6.95598 10.2156 6.88158 10.0967 6.83081C9.97782 6.78004 9.85027 6.75391 9.72145 6.75391C9.59264 6.75391 9.46509 6.78004 9.34618 6.83081C9.22727 6.88158 9.11934 6.95598 9.02863 7.0497C8.84689 7.23707 8.74487 7.49052 8.74487 7.7547C8.74487 8.01889 8.84689 8.27234 9.02863 8.4597L12.483 11.9997L9.02863 15.5397C8.84689 15.7271 8.74487 15.9805 8.74487 16.2447C8.74487 16.5089 8.84689 16.7623 9.02863 16.9497C9.11981 17.0424 9.22795 17.1157 9.34684 17.1655C9.46572 17.2152 9.59303 17.2405 9.72145 17.2397C9.84988 17.2405 9.97718 17.2152 10.0961 17.1655C10.215 17.1157 10.3231 17.0424 10.4143 16.9497L14.5517 12.7097C14.6432 12.6167 14.7158 12.5061 14.7653 12.3843C14.8148 12.2624 14.8403 12.1317 14.8403 11.9997C14.8403 11.8677 14.8148 11.737 14.7653 11.6151C14.7158 11.4933 14.6432 11.3827 14.5517 11.2897Z" fill="#E14705"/>
+            </svg>
+					</li>
+				{% endif %}
+				{# Print last item if we are not on the last page. #}
+				{# {% if items.last %}
+					<li class="pager__item pager__item--last">
+						<a href="{{ items.last.href }}" title="{{ 'Go to last page'|t }}" {{ items.last.attributes|without('href', 'title') }}>
+							<span class="visually-hidden">{{ 'Last page'|t }}</span>
+							<span aria-hidden="true">{{ items.last.text|default('Last »'|t) }}</span>
+						</a>
+					</li>
+				{% endif %} #}
+			</ul>
+		</div>
+	</nav>
+{% endif %}

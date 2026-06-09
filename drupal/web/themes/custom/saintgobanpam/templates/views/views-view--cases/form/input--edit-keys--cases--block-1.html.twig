@@ -1,0 +1,22 @@
+{#
+/**
+ * @file
+ * Theme override for an 'input' #type form element.
+ *
+ * Available variables:
+ * - attributes: A list of HTML attributes for the input element.
+ * - children: Optional additional rendered elements.
+ *
+ * @see template_preprocess_input()
+ */
+ /**
+  * @TODO: Add templating to add the correct classes via a preprocess function.
+  * They need to be based on the eventual output of this, such as a button
+  * (.au-btn), or a text field (.au-text-input).
+#}
+
+<input{{ attributes.addClass(classes) }} />{{ children }}
+
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M8.33268 15.0013C9.86694 15.0013 11.2801 14.483 12.4068 13.612L16.8852 18.0904C17.2106 18.4158 17.7383 18.4158 18.0637 18.0904L18.0884 18.0657C18.4138 17.7403 18.4138 17.2127 18.0884 16.8872L13.61 12.4088C14.481 11.2822 14.9993 9.86893 14.9993 8.33464C14.9993 4.65274 12.0146 1.66797 8.33268 1.66797C4.65078 1.66797 1.66602 4.65274 1.66602 8.33464C1.66602 12.0165 4.65078 15.0013 8.33268 15.0013ZM13.999 8.33421C13.999 11.4638 11.462 14.0009 8.33236 14.0009C5.20274 14.0009 2.66569 11.4638 2.66569 8.33421C2.66569 5.20459 5.20274 2.66754 8.33236 2.66754C11.462 2.66754 13.999 5.20459 13.999 8.33421Z" fill="#424242"/>
+</svg>

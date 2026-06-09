@@ -1,0 +1,25 @@
+uuid: 5e37cdc4-3853-4a3a-bd92-768c6bb6b6f9
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - pamservicerequest
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_pamservicerequestblock
+theme: saintgobanpam
+region: content
+weight: -14
+provider: null
+plugin: pamservicerequest_block
+settings:
+  id: pamservicerequest_block
+  label: 'PAM Service Request Block'
+  label_display: visible
+  provider: pamservicerequest
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "/servico/servicos-sob-demanda\r\n/PAM-servicos\r\n/servico/Solucoes-faturadas"

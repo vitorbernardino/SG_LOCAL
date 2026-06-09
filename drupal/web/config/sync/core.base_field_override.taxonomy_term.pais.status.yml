@@ -1,0 +1,22 @@
+uuid: f2dfbb0b-3b0d-4a65-84c0-43f86354c3cd
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.pais
+id: taxonomy_term.pais.status
+field_name: status
+entity_type: taxonomy_term
+bundle: pais
+label: Publicado
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

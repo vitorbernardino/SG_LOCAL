@@ -1,0 +1,18 @@
+uuid: f45e5e1a-e995-4f7f-b64f-aa5b8b8a0cf6
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.overflowing_item
+id: paragraph.overflowing_item.created
+field_name: created
+entity_type: paragraph
+bundle: overflowing_item
+label: 'Escrito em'
+description: 'The time that the Paragraph was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

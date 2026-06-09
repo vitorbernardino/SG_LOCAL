@@ -1,0 +1,40 @@
+<article data-country="{{item.country|trim}}" data-state="{{item.state|trim}}"
+data-city="{{item.city|trim}}" data-title="{{item.title|trim}}"
+class="paragraph--type--recrut-ai-jobs__jobitem">
+  <div class="paragraph--type--recrut-ai-jobs__jobitem--line">
+    <h1 class="paragraph--type--recrut-ai-jobs__jobitem--title">
+      {{item.title}}
+    </h1>
+  </div>
+  <div class="paragraph--type--recrut-ai-jobs__jobitem--line">
+    <div class="paragraph--type--recrut-ai-jobs__jobitem--detail">
+      <svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M15 11C15 11.7956 14.6839 12.5587 14.1213 13.1213C13.5587 13.6839 12.7956 14 12 14C11.2044 14 10.4413 13.6839 9.87868 13.1213C9.31607 12.5587 9 11.7956 9 11C9 10.2044 9.31607 9.44129 9.87868 8.87868C10.4413 8.31607 11.2044 8 12 8C12.7956 8 13.5587 8.31607 14.1213 8.87868C14.6839 9.44129 15 10.2044 15 11Z" stroke="#E14705" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M19.5 11C19.5 18.142 12 22.25 12 22.25C12 22.25 4.5 18.142 4.5 11C4.5 9.01088 5.29018 7.10322 6.6967 5.6967C8.10322 4.29018 10.0109 3.5 12 3.5C13.9891 3.5 15.8968 4.29018 17.3033 5.6967C18.7098 7.10322 19.5 9.01088 19.5 11Z" stroke="#E14705" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      {{item.location}}
+    </div>
+  </div>
+  <div class="paragraph--type--recrut-ai-jobs__jobitem--line">
+    <div class="paragraph--type--recrut-ai-jobs__jobitem--detail">
+      <svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M19.5 14.75V12.125C19.5 11.2299 19.1444 10.3715 18.5115 9.73851C17.8786 9.10558 17.0201 8.75 16.125 8.75H14.625C14.3266 8.75 14.0405 8.63147 13.8295 8.4205C13.6185 8.20952 13.5 7.92337 13.5 7.625V6.125C13.5 5.22989 13.1444 4.37145 12.5115 3.73851C11.8785 3.10558 11.0201 2.75 10.125 2.75H8.25M8.25 15.5H15.75M8.25 18.5H12M10.5 2.75H5.625C5.004 2.75 4.5 3.254 4.5 3.875V21.125C4.5 21.746 5.004 22.25 5.625 22.25H18.375C18.996 22.25 19.5 21.746 19.5 21.125V11.75C19.5 9.36305 18.5518 7.07387 16.864 5.38604C15.1761 3.69821 12.8869 2.75 10.5 2.75Z" stroke="#E14705" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      {{item.jobtype}}
+    </div>
+    <a href="{{item.applyUrl}}">
+      <svg width="32" height="33" viewBox="0 0 32 33" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g clip-path="url(#clip0_7899_27934)">
+          <rect x="-0.5" y="-0.5" width="31" height="31" transform="matrix(4.37114e-08 -1 -1 -4.37114e-08 31 31.5)" fill="#E14705"/>
+          <rect x="-0.5" y="-0.5" width="31" height="31" transform="matrix(4.37114e-08 -1 -1 -4.37114e-08 31 31.5)" stroke="#E14705"/>
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M20.2798 17.0292C20.4203 16.8886 20.4992 16.6979 20.4992 16.4992C20.4992 16.3004 20.4203 16.1098 20.2798 15.9692L12.7798 8.46918C12.6377 8.33669 12.4496 8.26457 12.2553 8.268C12.061 8.27143 11.8756 8.35014 11.7382 8.48755C11.6008 8.62497 11.5221 8.81035 11.5187 9.00465C11.5152 9.19896 11.5874 9.387 11.7198 9.52918L18.6898 16.4992L11.7198 23.4692C11.5874 23.6114 11.5152 23.7994 11.5187 23.9937C11.5221 24.188 11.6008 24.3734 11.7382 24.5108C11.8756 24.6482 12.061 24.7269 12.2553 24.7304C12.4496 24.7338 12.6377 24.6617 12.7798 24.5292L20.2798 17.0292Z" fill="white" stroke="white"/>
+        </g>
+        <defs>
+          <clipPath id="clip0_7899_27934">
+            <rect width="32" height="32" fill="white" transform="translate(0 0.5)"/>
+          </clipPath>
+        </defs>
+      </svg>
+    </a>
+  </div>
+</article>

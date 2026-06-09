@@ -1,0 +1,9 @@
+services:
+  scss.compiler:
+    class: Drupal\scss\Services\ScssCompiler
+    arguments: ['@config.factory', '@request_stack', '@state']
+  scss.monitor:
+    class: Drupal\scss\Services\ScssMonitor
+    arguments: ['@config.factory', '@scss.compiler']
+    tags:
+      - { name: event_subscriber }

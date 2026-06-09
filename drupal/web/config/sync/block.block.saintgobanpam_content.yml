@@ -1,0 +1,22 @@
+uuid: c33c3060-6376-4887-b19a-68d36849c0e3
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - saintgobanpam
+_core:
+  default_config_hash: erQSEZF2XUjNmgTl0uNRBzmg18ZGXwUcw2FhApoeuHk
+id: saintgobanpam_content
+theme: saintgobanpam
+region: content
+weight: -21
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Conteúdo da página principal'
+  label_display: '0'
+  provider: system
+visibility: {  }

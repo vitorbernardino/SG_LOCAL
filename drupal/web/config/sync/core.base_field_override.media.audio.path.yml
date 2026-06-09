@@ -1,0 +1,20 @@
+uuid: f27fc05e-2955-42f0-96ae-7bdf6e80b04e
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - media.type.audio
+  module:
+    - path
+id: media.audio.path
+field_name: path
+entity_type: media
+bundle: audio
+label: 'Apelido de URL'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

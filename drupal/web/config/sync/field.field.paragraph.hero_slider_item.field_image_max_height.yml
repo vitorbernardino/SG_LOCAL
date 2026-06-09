@@ -1,0 +1,21 @@
+uuid: aa77028c-b9e6-45a2-bf96-9f277a0cf5d3
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_image_max_height
+    - paragraphs.paragraphs_type.hero_slider_item
+id: paragraph.hero_slider_item.field_image_max_height
+field_name: field_image_max_height
+entity_type: paragraph
+bundle: hero_slider_item
+label: 'Image Max Height'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: unset
+default_value_callback: ''
+settings: {  }
+field_type: string

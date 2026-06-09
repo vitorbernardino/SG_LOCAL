@@ -1,0 +1,10 @@
+uuid: db94e37d-052d-45c3-8d9a-36028f9e8403
+langcode: pt-br
+status: true
+dependencies: {  }
+id: simple_header
+label: 'Simple Header'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,31 @@
+uuid: 20f8839c-5bcf-4121-ad46-48c363a40165
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.accordion_item.field_texto
+    - field.field.paragraph.accordion_item.field_titulo
+    - paragraphs.paragraphs_type.accordion_item
+  module:
+    - text
+id: paragraph.accordion_item.default
+targetEntityType: paragraph
+bundle: accordion_item
+mode: default
+content:
+  field_texto:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_titulo:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

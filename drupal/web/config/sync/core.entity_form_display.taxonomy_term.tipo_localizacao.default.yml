@@ -1,0 +1,73 @@
+uuid: 07e7714b-a6cc-4242-bcb2-1d8b464dde02
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.tipo_localizacao.field_cor
+    - field.field.taxonomy_term.tipo_localizacao.field_cor_do_texto
+    - taxonomy.vocabulary.tipo_localizacao
+  module:
+    - color_pickr
+    - path
+    - text
+id: taxonomy_term.tipo_localizacao.default
+targetEntityType: taxonomy_term
+bundle: tipo_localizacao
+mode: default
+content:
+  description:
+    type: text_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_cor:
+    type: color_pickr_default
+    weight: 3
+    region: content
+    settings:
+      theme: nano
+    third_party_settings: {  }
+  field_cor_do_texto:
+    type: color_pickr_default
+    weight: 5
+    region: content
+    settings:
+      theme: classic
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  name:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 30
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 100
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  translation:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden: {  }

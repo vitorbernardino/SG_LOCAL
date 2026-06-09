@@ -1,0 +1,10 @@
+uuid: 6e273e84-3fdd-4fd8-a261-e6ef3c1044ed
+langcode: pt-br
+status: true
+dependencies: {  }
+id: step_item
+label: 'Step Item'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

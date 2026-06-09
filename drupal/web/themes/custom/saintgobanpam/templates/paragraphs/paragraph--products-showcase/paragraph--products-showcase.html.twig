@@ -1,0 +1,117 @@
+{#
+/**
+ * @file
+ * Default theme implementation to display a paragraph.
+ *
+ * Available variables:
+ * - paragraph: Full paragraph entity.
+ *   Only method names starting with "get", "has", or "is" and a few common
+ *   methods such as "id", "label", and "bundle" are available. For example:
+ *   - paragraph.getCreatedTime() will return the paragraph creation timestamp.
+ *   - paragraph.id(): The paragraph ID.
+ *   - paragraph.bundle(): The type of the paragraph, for example, "image" or "text".
+ *   - paragraph.getOwnerId(): The user ID of the paragraph author.
+ *   See Drupal\paragraphs\Entity\Paragraph for a full list of public properties
+ *   and methods for the paragraph object.
+ * - content: All paragraph items. Use {{ content }} to print them all,
+ *   or print a subset such as {{ content.field_example }}. Use
+ *   {{ content|without('field_example') }} to temporarily suppress the printing
+ *   of a given child element.
+ * - attributes: HTML attributes for the containing element.
+ *   The attributes.class element may contain one or more of the following
+ *   classes:
+ *   - paragraphs: The current template type (also known as a "theming hook").
+ *   - paragraphs--type-[type]: The current paragraphs type. For example, if the paragraph is an
+ *     "Image" it would result in "paragraphs--type--image". Note that the machine
+ *     name will often be in a short form of the human readable label.
+ *   - paragraphs--view-mode--[view_mode]: The View Mode of the paragraph; for example, a
+ *     preview would result in: "paragraphs--view-mode--preview", and
+ *     default: "paragraphs--view-mode--default".
+ * - view_mode: View mode; for example, "preview" or "full".
+ * - logged_in: Flag for authenticated user status. Will be true when the
+ *   current user is a logged-in member.
+ * - is_admin: Flag for admin user status. Will be true when the current user
+ *   is an administrator.
+ *
+ * @see template_preprocess_paragraph()
+ *
+ * @ingroup themeable
+ */
+#}
+
+{{ attach_library('saintgobanpam/paragraph--products-showcase') }}
+
+{%
+  set classes = [
+    paragraph.bundle|clean_class,
+    "block-" ~ paragraph.uuid.value,
+    'paragraph',
+    'paragraph--type--' ~ paragraph.bundle|clean_class,
+    view_mode ? 'paragraph--view-mode--' ~ view_mode|clean_class,
+    not paragraph.isPublished() ? 'paragraph--unpublished'
+  ]
+%}
+{% block paragraph %}
+
+<section {{attributes.addClass(classes)}}
+  {% if paragraph.field_section_id.value %}
+    id="{{paragraph.field_section_id.value}}"
+  {% endif %}
+>
+    <div class="container">
+        <h1 class="paragraph--type--products-showcase__title">
+            {{paragraph.field_showcase_product_title.value}}
+        </h1>
+        <div class="paragraph--type--products-showcase__form">
+            <div class="generic-input-search">
+                <input id="search-string" placeholder="{{'Pesquise'|t}}"/>
+                <svg width="21" height="20" viewBox="0 0 21 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M8.51432 15.0013C10.0486 15.0013 11.4618 14.483 12.5884 13.612L17.0668 18.0904C17.3923 18.4158 17.9199 18.4158 18.2454 18.0904L18.27 18.0657C18.5955 17.7403 18.5955 17.2127 18.27 16.8872L13.7916 12.4088C14.6627 11.2822 15.181 9.86893 15.181 8.33464C15.181 4.65274 12.1962 1.66797 8.51432 1.66797C4.83242 1.66797 1.84766 4.65274 1.84766 8.33464C1.84766 12.0165 4.83242 15.0013 8.51432 15.0013ZM14.1807 8.33421C14.1807 11.4638 11.6436 14.0009 8.514 14.0009C5.38438 14.0009 2.84733 11.4638 2.84733 8.33421C2.84733 5.20459 5.38438 2.66754 8.514 2.66754C11.6436 2.66754 14.1807 5.20459 14.1807 8.33421Z" fill="#424242"/>
+                </svg>
+            </div>
+            {% set segments = get_product_segment() %}
+            <select id="filter-one" class="form-select generic-input-select">
+                <option value="" selected="selected">Segmento</option>
+                {% for item in segments %}
+                  <option value="{{item.id ~ '-' ~ item.name}}">{{item.name}}</option>
+                {% endfor %}
+            </select>
+            {% set lines = get_product_line() %}
+            <select id="filter-two"  class="form-select generic-input-select">
+                <option value="" selected="selected">Linha</option>
+                {% for item in lines %}
+                  <option value="{{item.id ~ '-' ~ item.name}}">{{item.name|replace({'_' : ' '})}}</option>
+                {% endfor %}
+            </select>
+            <button id="submit-action"  class="paragraph--type--products-showcase__form--submit">Buscar</button>
+        </div>
+        {% set products = get_product_list('',12) %}
+        <div class="paragraph--type--products-showcase__filter">
+            <div id="filter-list"  class="paragraph--type--products-showcase__filter--list">
+
+            </div>
+            <a id="clean-filter" href="#">Limpar filtros</a>
+        </div>
+        <div class="paragraph--type--products-showcase__result" id="resultCounter">Mostrando {{ products.page * 12}} resultados de {{ products.totalItems }}</div>
+        <div id="list-of-products" class="paragraph--type--products-showcase__list">
+            {% for item in products.data %}
+                {{ include("@saintgobanpam/templates/paragraphs/paragraph--products-showcase/_product-item.html.twig", { 'item' : item }) }}
+            {% endfor %}
+        </div>
+        <div class="paragraph--type--products-showcase__paginate">
+            <span class="paragraph--type--products-showcase__paginate--count" id="resultMax"> <strong> {{ products.totalItems }} </strong> Resultados </span>
+            <ul id="navigator" data-max="{{ products['totalPages'] }}" data-current="1" class="paragraph--type--products-showcase__paginate--nav">
+					  </ul>
+        </div>
+        <div class="paragraph--type--products-showcase__action">
+            <a class="paragraph--type--products-showcase__download" href="#">
+                <svg width="21" height="20" viewBox="0 0 21 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M11.2501 2.75C11.2501 2.55109 11.1711 2.36032 11.0304 2.21967C10.8898 2.07902 10.699 2 10.5001 2C10.3012 2 10.1104 2.07902 9.96979 2.21967C9.82914 2.36032 9.75012 2.55109 9.75012 2.75V11.364L6.79512 8.235C6.7281 8.16102 6.64699 8.10116 6.55654 8.05893C6.46609 8.0167 6.36812 7.99295 6.26838 7.98907C6.16863 7.9852 6.06911 8.00127 5.97566 8.03636C5.88221 8.07144 5.7967 8.12483 5.72414 8.19339C5.65159 8.26195 5.59345 8.3443 5.55314 8.43562C5.51283 8.52694 5.49115 8.62539 5.48938 8.72519C5.4876 8.825 5.50577 8.92416 5.54282 9.01685C5.57987 9.10954 5.63504 9.19391 5.70512 9.265L9.95512 13.765C10.0252 13.8391 10.1097 13.8982 10.2034 13.9386C10.2971 13.9789 10.3981 13.9998 10.5001 13.9998C10.6022 13.9998 10.7031 13.9789 10.7968 13.9386C10.8905 13.8982 10.975 13.8391 11.0451 13.765L15.2951 9.265C15.4268 9.11961 15.4963 8.9284 15.4887 8.73237C15.4811 8.53635 15.397 8.35111 15.2544 8.21637C15.1118 8.08163 14.9221 8.00813 14.7259 8.01161C14.5298 8.01509 14.3428 8.09529 14.2051 8.235L11.2501 11.364V2.75Z" fill="white"/>
+                    <path d="M4 12.75C4 12.5511 3.92098 12.3603 3.78033 12.2197C3.63968 12.079 3.44891 12 3.25 12C3.05109 12 2.86032 12.079 2.71967 12.2197C2.57902 12.3603 2.5 12.5511 2.5 12.75V15.25C2.5 15.9793 2.78973 16.6788 3.30546 17.1945C3.82118 17.7103 4.52065 18 5.25 18H15.75C16.4793 18 17.1788 17.7103 17.6945 17.1945C18.2103 16.6788 18.5 15.9793 18.5 15.25V12.75C18.5 12.5511 18.421 12.3603 18.2803 12.2197C18.1397 12.079 17.9489 12 17.75 12C17.5511 12 17.3603 12.079 17.2197 12.2197C17.079 12.3603 17 12.5511 17 12.75V15.25C17 15.94 16.44 16.5 15.75 16.5H5.25C4.56 16.5 4 15.94 4 15.25V12.75Z" fill="white"/>
+                </svg>
+                Baixar Selecionados
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock paragraph %}

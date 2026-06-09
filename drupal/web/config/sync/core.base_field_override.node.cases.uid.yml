@@ -1,0 +1,20 @@
+uuid: 6a231789-8d75-4eb7-8689-d86dc20dfb82
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.cases
+id: node.cases.uid
+field_name: uid
+entity_type: node
+bundle: cases
+label: 'Escrito por'
+description: 'O nome de usuário do autor do conteúdo.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: 'Drupal\node\Entity\Node::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

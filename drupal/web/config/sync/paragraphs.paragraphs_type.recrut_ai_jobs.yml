@@ -1,0 +1,10 @@
+uuid: d3f2fb8c-de4a-493b-a2b3-c80cbca8ac2a
+langcode: pt-br
+status: true
+dependencies: {  }
+id: recrut_ai_jobs
+label: 'Recrut.ai Jobs'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

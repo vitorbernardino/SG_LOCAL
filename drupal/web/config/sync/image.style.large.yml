@@ -1,0 +1,23 @@
+uuid: c260bec8-a0cd-4010-a159-645c543ab712
+langcode: pt-br
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: J2n0RpFzS0-bgSyxjs6rSdgxB1rb-bTAgqywNx_964M
+name: large
+label: 'Grande (480×480)'
+effects:
+  ddd73aa7-4bd6-4c85-b600-bdf2b1628d1d:
+    uuid: ddd73aa7-4bd6-4c85-b600-bdf2b1628d1d
+    id: image_scale
+    weight: 0
+    data:
+      width: 480
+      height: 480
+      upscale: false
+  760aba80-3ec6-412b-92c3-1172203f7481:
+    uuid: 760aba80-3ec6-412b-92c3-1172203f7481
+    id: image_convert
+    weight: 2
+    data:
+      extension: webp

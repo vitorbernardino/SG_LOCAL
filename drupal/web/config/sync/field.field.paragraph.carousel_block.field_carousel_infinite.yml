@@ -1,0 +1,21 @@
+uuid: fd8009d6-e671-4fce-b581-75cc2f8cd44d
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_carousel_infinite
+    - paragraphs.paragraphs_type.carousel_block
+id: paragraph.carousel_block.field_carousel_infinite
+field_name: field_carousel_infinite
+entity_type: paragraph
+bundle: carousel_block
+label: Infinite
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

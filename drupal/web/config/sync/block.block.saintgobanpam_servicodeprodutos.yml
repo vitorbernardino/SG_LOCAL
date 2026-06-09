@@ -1,0 +1,28 @@
+uuid: 244e9e07-0131-4d5e-8a47-20a638b7540d
+langcode: pt-br
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:a802e9e0-db16-4d97-b5b3-8cd919b7f24a'
+  module:
+    - block_content
+    - system
+  theme:
+    - saintgobanpam
+id: saintgobanpam_servicodeprodutos
+theme: saintgobanpam
+region: content
+weight: -8
+provider: null
+plugin: 'block_content:a802e9e0-db16-4d97-b5b3-8cd919b7f24a'
+settings:
+  id: 'block_content:a802e9e0-db16-4d97-b5b3-8cd919b7f24a'
+  label: 'Serviço de Produtos'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '/produto/item/*'

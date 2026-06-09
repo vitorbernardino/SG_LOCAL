@@ -1,0 +1,29 @@
+uuid: dde50a1d-e5f0-4f20-a543-17d425b1f982
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_cidade
+    - node.type.localizacoes
+    - taxonomy.vocabulary.cidade
+id: node.localizacoes.field_cidade
+field_name: field_cidade
+entity_type: node
+bundle: localizacoes
+label: Cidade
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      cidade: cidade
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

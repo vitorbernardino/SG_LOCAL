@@ -1,0 +1,20 @@
+uuid: 450b1888-1beb-40e6-b4f1-d23450528370
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - media.type.document
+id: media.document.uid
+field_name: uid
+entity_type: media
+bundle: document
+label: 'Escrito por'
+description: 'O ID do usuário do autor.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: 'Drupal\media\Entity\Media::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

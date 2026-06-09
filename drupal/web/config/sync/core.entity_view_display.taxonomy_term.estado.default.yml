@@ -1,0 +1,31 @@
+uuid: b9fe720d-d072-45cb-a381-8e01eb178aac
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.estado.field_pais_de_origem
+    - taxonomy.vocabulary.estado
+  module:
+    - text
+id: taxonomy_term.estado.default
+targetEntityType: taxonomy_term
+bundle: estado
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_pais_de_origem:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  langcode: true

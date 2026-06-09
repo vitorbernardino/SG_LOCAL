@@ -1,0 +1,10 @@
+view pamservicerequest:
+  title: "View Pam Service Request Form"
+  description: "View and submit Pam Service Request Forms"
+access pamservicerequest report:
+  title: "Access Pam Service Request List"
+  description: "Access List of Pam Service Request subscriptions"
+administer pamservicerequest:
+  title: "Administer Pam Service Request Subscriptions"
+  description: "Access the Pam Service Request Form administrative settings page."
+  restrict access: true

@@ -1,0 +1,21 @@
+uuid: 5ede9f43-78b8-40e2-9ade-8e74de9368ca
+langcode: pt-br
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_tabbed_item_tab_title
+field_name: field_tabbed_item_tab_title
+entity_type: paragraph
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

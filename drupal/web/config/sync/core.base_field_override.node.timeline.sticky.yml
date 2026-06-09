@@ -1,0 +1,22 @@
+uuid: 43f51a65-69e3-4cf5-9400-3009ffbcc8fb
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - node.type.timeline
+id: node.timeline.sticky
+field_name: sticky
+entity_type: node
+bundle: timeline
+label: 'Destacado no topo da página'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Habilitado
+  off_label: Desligado
+field_type: boolean

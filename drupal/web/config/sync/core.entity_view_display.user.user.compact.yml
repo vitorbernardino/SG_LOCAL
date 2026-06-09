@@ -1,0 +1,26 @@
+uuid: f7039291-3679-4943-83f0-ab3549826f16
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.user.compact
+    - field.field.user.user.field_display_name
+    - field.field.user.user.field_user_info
+    - field.field.user.user.field_user_occupation
+    - field.field.user.user.field_user_picture
+  module:
+    - user
+_core:
+  default_config_hash: 00zr_RBdTjPjBGITD3h4c1ESQZimjdVCcHGt1trLqIY
+id: user.user.compact
+targetEntityType: user
+bundle: user
+mode: compact
+content: {  }
+hidden:
+  field_display_name: true
+  field_user_info: true
+  field_user_occupation: true
+  field_user_picture: true
+  langcode: true
+  member_for: true

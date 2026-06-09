@@ -1,0 +1,21 @@
+uuid: 26b3a94a-56c8-411b-b9e3-242118b8b71c
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_bottom_space
+    - paragraphs.paragraphs_type.image_grid
+id: paragraph.image_grid.field_bottom_space
+field_name: field_bottom_space
+entity_type: paragraph
+bundle: image_grid
+label: 'Bottom Space'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0px
+default_value_callback: ''
+settings: {  }
+field_type: string

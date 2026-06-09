@@ -1,0 +1,20 @@
+.paragraph--type--simple-header {
+  height: 334px;
+
+  .container {
+    display: flex;
+    align-items: flex-end;
+    padding-top: 0;
+    padding-bottom: 60px;
+    height: 100%;
+
+    h1 {
+      font-family: "Ubuntu" !important;
+      font-size: 60px;
+      font-weight: 700;
+      line-height: 70px;
+      text-align: left;
+      color: #fff;
+    }
+  }
+}

@@ -1,0 +1,97 @@
+uuid: da1e694c-d496-4572-b9a2-d219b37f9174
+langcode: pt-br
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.highlights_block.field_first_highlight_card_backg
+    - field.field.paragraph.highlights_block.field_first_highlight_cta
+    - field.field.paragraph.highlights_block.field_first_highlight_title
+    - field.field.paragraph.highlights_block.field_highlight_backgroud
+    - field.field.paragraph.highlights_block.field_second_highlight_card_back
+    - field.field.paragraph.highlights_block.field_second_highlight_cta
+    - field.field.paragraph.highlights_block.field_second_highlight_title
+    - field.field.paragraph.highlights_block.field_section_id
+    - paragraphs.paragraphs_type.highlights_block
+  module:
+    - link
+id: paragraph.highlights_block.default
+targetEntityType: paragraph
+bundle: highlights_block
+mode: default
+content:
+  field_first_highlight_card_backg:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_first_highlight_cta:
+    type: link_separate
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_first_highlight_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_highlight_backgroud:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_second_highlight_card_back:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_second_highlight_cta:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_second_highlight_title:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_section_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }
