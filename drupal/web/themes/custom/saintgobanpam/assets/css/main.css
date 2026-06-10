@@ -6192,9 +6192,10 @@ table ul {
       color: #424242;
       -webkit-box-orient: vertical;
       display: -webkit-box;
-      -webkit-line-clamp: 1;
+      -webkit-line-clamp: 3;
       overflow: hidden;
-      text-overflow: ellipsis; }
+      text-overflow: ellipsis;
+      word-break: break-word; }
     .paragraph--type--section-download .document-card__text {
       margin-top: 3px;
       font-family: "Roboto" !important;
@@ -6273,9 +6274,10 @@ table ul {
       color: #424242;
       -webkit-box-orient: vertical;
       display: -webkit-box;
-      -webkit-line-clamp: 1;
+      -webkit-line-clamp: 3;
       overflow: hidden;
-      text-overflow: ellipsis; }
+      text-overflow: ellipsis;
+      word-break: break-word; }
     .paragraph--type--section-download .document-card-software__text {
       margin-top: 3px;
       font-family: "Roboto" !important;

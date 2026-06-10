@@ -114,9 +114,10 @@
       color: #424242;
       -webkit-box-orient: vertical;
       display: -webkit-box;
-      -webkit-line-clamp: 1;
+      -webkit-line-clamp: 3;
       overflow: hidden;
       text-overflow: ellipsis;
+      word-break: break-word;
     }
 
     &__text {
@@ -213,9 +214,10 @@
       color: #424242;
       -webkit-box-orient: vertical;
       display: -webkit-box;
-      -webkit-line-clamp: 1;
+      -webkit-line-clamp: 3;
       overflow: hidden;
       text-overflow: ellipsis;
+      word-break: break-word;
     }
 
     &__text {
