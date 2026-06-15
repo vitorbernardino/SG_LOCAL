@@ -533,7 +533,7 @@
       ) {
         url = `https://saint-gobain-drupal-frontend.ddev.site:511/localizacoes/estados`;
       } else {
-        url = `${window.location.protocol}//${window.location.hostname}/localizacoes/estados`;
+        url = `${window.location.protocol}//${window.location.host}/localizacoes/estados`;
       }
 
       return new Promise((resolve, reject) => {
