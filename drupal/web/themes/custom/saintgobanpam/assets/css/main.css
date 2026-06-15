@@ -2232,7 +2232,10 @@ table ul {
     #views-exposed-form-localizacao-block-1 .location-modal__head-logo {
       width: 95px;
       height: 36px;
-      background-image: url(d6680ea48b5cae0876a9.png); }
+      background-image: url(d6680ea48b5cae0876a9.png);
+      background-size: contain;
+      background-repeat: no-repeat;
+    }
   #views-exposed-form-localizacao-block-1 .location-modal__title {
     font-family: "Ubuntu" !important;
     font-size: 24px;
