@@ -119,6 +119,10 @@ import renderDownloadView from "./views.js";
         resultado.items.forEach((item) => {
           wrapper.append(renderDownloadView(item, view));
         });
+        wrapper.find('.document-card-software__title[data-title]').each(function () {
+            $(this).attr('title', $(this).data('title'));
+        });
+        
       });
     }
 

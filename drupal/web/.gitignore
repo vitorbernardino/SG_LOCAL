@@ -1,0 +1,28 @@
+# .gitignore file
+*
+!sgpam_com_br.zip
+!settings.php
+!composer.*
+!.gitignore
+!config
+!config/*
+!config/*/**
+!themes
+!themes/*
+!themes/*/**
+!libraries
+!libraries/*
+!libraries/*/**
+!dumps
+!dumps/*
+!modules
+!modules/*
+!modules/contrib/**
+!modules/custom/**
+!sites
+!sites/*
+!sites/*/**
+sites/default/files/
+sites/default/files/*
+# Ignore .env files as they are personal
+.env

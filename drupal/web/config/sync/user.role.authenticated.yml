@@ -8,6 +8,7 @@ dependencies:
   module:
     - comment
     - contact
+    - eu_cookie_compliance
     - filter
     - media
     - pamacademyform
@@ -25,6 +26,7 @@ permissions:
   - 'access comments'
   - 'access content'
   - 'access site-wide contact form'
+  - 'display eu cookie compliance popup'
   - 'post comments'
   - 'search content'
   - 'skip comment approval'
