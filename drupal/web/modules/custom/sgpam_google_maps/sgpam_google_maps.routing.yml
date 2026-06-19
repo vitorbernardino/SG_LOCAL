@@ -1,0 +1,7 @@
+sgpam_google_maps.settings:
+  path: '/admin/config/services/google-maps'
+  defaults:
+    _form: '\Drupal\sgpam_google_maps\Form\GoogleMapsSettingsForm'
+    _title: 'Google Maps API'
+  requirements:
+    _permission: 'administer site configuration'

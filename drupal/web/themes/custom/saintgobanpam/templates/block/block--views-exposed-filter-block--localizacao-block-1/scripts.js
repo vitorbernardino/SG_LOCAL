@@ -4,19 +4,60 @@
  *
  */
 
-(function ($, Drupal) {
+(function ($, Drupal, drupalSettings) {
   "use strict";
   jQuery(document).ready(function () {
     const properties = [];
     let map;
+    let AdvancedMarkerElement;
+
+    function loadGoogleMaps(apiKey) {
+      return new Promise(function (resolve, reject) {
+        if (window.google && window.google.maps && window.google.maps.importLibrary) {
+          resolve();
+          return;
+        }
+        var callbackName = '__sgpamMapsReady';
+        window[callbackName] = function () {
+          resolve();
+          delete window[callbackName];
+        };
+        var script = document.createElement('script');
+        script.src =
+          'https://maps.googleapis.com/maps/api/js' +
+          '?key=' + encodeURIComponent(apiKey) +
+          '&v=beta' +
+          '&libraries=marker' +
+          '&loading=async' +
+          '&callback=' + callbackName;
+        script.async = true;
+        script.onerror = function () {
+          reject(new Error('Falha ao carregar a Google Maps API. Verifique a chave em Configurações → Serviços → Google Maps API.'));
+        };
+        document.head.appendChild(script);
+      });
+    }
 
     async function initMap() {
+      var settings = (drupalSettings && drupalSettings.sgpamGoogleMaps) ? drupalSettings.sgpamGoogleMaps : {};
+      var apiKey = settings.apiKey || '';
+      var mapId  = settings.mapId  || '';
+
+      if (!apiKey) {
+        console.warn('Google Maps: API key não configurada. Acesse Configurações → Serviços → Google Maps API no painel admin.');
+        return;
+      }
+
+      await loadGoogleMaps(apiKey);
+
       const { Map } = await google.maps.importLibrary("maps");
+      const markerLib = await google.maps.importLibrary("marker");
+      AdvancedMarkerElement = markerLib.AdvancedMarkerElement;
 
       map = new Map(document.getElementById("map"), {
         center: { lat: -22.5413904, lng: -44.1578127 },
         zoom: 3,
-        mapId: "b8fa18d4b9df8819",
+        mapId: mapId,
       });
 
       map.addListener("click", function () {
@@ -322,16 +363,15 @@
           break;
       }
 
-      const AdvancedMarkerElement =
-        new google.maps.marker.AdvancedMarkerElement({
-          map,
-          position: { lat: markerData.lat, lng: markerData.long },
-          content: markerType,
-          title: markerData.title,
-          zIndex: -2,
-        });
+      const markerInstance = new AdvancedMarkerElement({
+        map,
+        position: { lat: markerData.lat, lng: markerData.long },
+        content: markerType,
+        title: markerData.title,
+        zIndex: -2,
+      });
 
-      AdvancedMarkerElement.addListener("click", function () {
+      markerInstance.addListener("click", function () {
         $(".custom-marker").each(function () {
           $(this).removeClass("highlight");
         });
@@ -358,12 +398,12 @@
       ) {
         url = `https://saint-gobain-drupal-frontend.ddev.site:511/localizacao-list`;
       } else {
-        url = `${window.location.protocol}//${window.location.hostname}/localizacao-list`;
+        url = `${window.location.protocol}//${window.location.host}/localizacao-list`;
       }
 
+      const queryPais = id !== undefined && id !== null ? `?pais=${id}` : '';
       return new Promise((resolve, reject) => {
-        map;
-        fetch(`${url}?pais=${id}`, { method: "GET" })
+        fetch(`${url}${queryPais}`, { method: "GET" })
           .then((response) => {
             return response.json();
           })
@@ -428,7 +468,9 @@
 
     const observer = new MutationObserver(callback);
 
-    observer.observe(targetNode, config);
+    if (targetNode) {
+      observer.observe(targetNode, config);
+    }
 
     $(document).on("click", "#handleLocalization", function () {
       $("#locationModal").addClass("active");
@@ -450,8 +492,7 @@
 
     function getAddressFromCoordinates(lat, lng) {
       smoothPanAndZoom(map, lat, lng, 12);
-      const apiKey = "AIzaSyDdM0nAsRIZSl3Yr9V5ceXCAVHQ-hFCCX8";
-      // const apiKey = "AIzaSyBUVhMR8etnAPJgKuPdzrHU2tTvtQhHz-E";
+      const apiKey = ((drupalSettings && drupalSettings.sgpamGoogleMaps) ? drupalSettings.sgpamGoogleMaps : {}).apiKey || '';
       const url = `https://maps.googleapis.com/maps/api/geocode/json?latlng=${lat},${lng}&key=${apiKey}`;
       fetch(url)
         .then((response) => response.json())
@@ -635,4 +676,4 @@
       }
     });
   });
-})(jQuery, Drupal);
+})(jQuery, Drupal, drupalSettings);

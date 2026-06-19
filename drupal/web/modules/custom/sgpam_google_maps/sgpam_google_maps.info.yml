@@ -1,0 +1,7 @@
+name: 'SGPAM Google Maps'
+type: module
+description: 'Gerencia a chave de API do Google Maps via painel administrativo.'
+package: Saintgobain
+core_version_requirement: ^10.3 || ^11
+dependencies:
+  - drupal:system

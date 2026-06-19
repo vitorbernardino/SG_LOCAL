@@ -1,0 +1,10 @@
+sgpam_google_maps.settings:
+  type: config_object
+  label: 'SGPAM Google Maps settings'
+  mapping:
+    api_key:
+      type: string
+      label: 'Google Maps API Key'
+    map_id:
+      type: string
+      label: 'Google Maps Map ID'

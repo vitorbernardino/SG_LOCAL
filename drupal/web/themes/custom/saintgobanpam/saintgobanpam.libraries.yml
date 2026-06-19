@@ -240,6 +240,7 @@ paragraph--tab-form-subject:
 map-location:
   dependencies:
     - core/jquery
+    - core/drupalSettings
   js:
     templates/block/block--views-exposed-filter-block--localizacao-block-1/scripts.js:
       {}

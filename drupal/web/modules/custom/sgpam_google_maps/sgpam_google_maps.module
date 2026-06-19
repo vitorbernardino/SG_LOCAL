@@ -1,0 +1,22 @@
+<?php
+
+/**
+ * @file
+ * SGPAM Google Maps module hooks.
+ */
+
+/**
+ * Implements hook_preprocess_block().
+ *
+ * Injects the Google Maps API key and Map ID into drupalSettings exclusively
+ * for the location map block, avoiding global exposure of the credentials.
+ */
+function sgpam_google_maps_preprocess_block(array &$variables): void {
+  if ($variables['plugin_id'] === 'views_exposed_filter_block:localizacao-block_1') {
+    $config = \Drupal::config('sgpam_google_maps.settings');
+    $variables['#attached']['drupalSettings']['sgpamGoogleMaps'] = [
+      'apiKey' => $config->get('api_key') ?? '',
+      'mapId'  => $config->get('map_id') ?? '',
+    ];
+  }
+}

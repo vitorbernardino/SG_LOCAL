@@ -1,0 +1,6 @@
+sgpam_google_maps.settings:
+  title: 'Google Maps API'
+  description: 'Configure a chave de API e o Map ID do Google Maps.'
+  route_name: sgpam_google_maps.settings
+  parent: system.admin_config_services
+  weight: 10
