@@ -419,23 +419,32 @@
       }
     };
 
-    $("#locationModal").addClass("active");
+    const urlParams = new URLSearchParams(window.location.search);
+    const paisParam = urlParams.get("field_pais_target_id");
+    const hasActiveFilter = paisParam && paisParam !== "All" && paisParam !== "";
+    if (!hasActiveFilter) {
+      $("#locationModal").addClass("active");
+    }
 
-    // Create an observer instance linked to the callback function
     const observer = new MutationObserver(callback);
 
-    // Start observing the target node for configured mutations
     observer.observe(targetNode, config);
 
-    $("#handleLocalization").on("click", function () {
+    $(document).on("click", "#handleLocalization", function () {
       $("#locationModal").addClass("active");
     });
 
-    $("#submitModal > input").on("click", function () {
-      $("#locationModal").removeClass("active");
-    });
+    document.addEventListener(
+      "click",
+      function (e) {
+        if (e.target.closest && e.target.closest("#submitModal")) {
+          document.getElementById("locationModal").classList.remove("active");
+        }
+      },
+      true
+    );
 
-    $("#closeModal").on("click", function () {
+    $(document).on("click", "#closeModal", function () {
       $("#locationModal").removeClass("active");
     });
 
